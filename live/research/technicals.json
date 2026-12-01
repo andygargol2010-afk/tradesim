@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T06:03:04.487485+00:00",
+ "generated_at": "2026-12-01T06:20:46.534451+00:00",
  "symbols": {
   "SPY": {
    "symbol": "SPY",
@@ -240,7 +240,7 @@
      "bars_since_touch": 5
     },
     {
-     "price": 469.25,
+     "price": 469.26,
      "touches": 4,
      "bars_since_touch": 172
     }
@@ -792,9 +792,9 @@
      "bars_since_touch": 17
     },
     {
-     "price": 78.143,
-     "touches": 12,
-     "bars_since_touch": 48
+     "price": 78.132,
+     "touches": 11,
+     "bars_since_touch": 49
     },
     {
      "price": 78.772,
@@ -846,8 +846,8 @@
      "bars_since_touch": 20
     },
     {
-     "price": 107.82,
-     "touches": 12,
+     "price": 107.79,
+     "touches": 13,
      "bars_since_touch": 67
     }
    ],
@@ -6635,7 +6635,7 @@
    },
    "support": [
     {
-     "price": 58277.0,
+     "price": 58264.0,
      "touches": 3,
      "bars_since_touch": 152
     },
@@ -6647,17 +6647,17 @@
    ],
    "resistance": [
     {
-     "price": 64104.0,
+     "price": 64103.0,
      "touches": 8,
      "bars_since_touch": 7
     },
     {
-     "price": 67820.0,
+     "price": 67825.0,
      "touches": 3,
      "bars_since_touch": 132
     },
     {
-     "price": 75546.0,
+     "price": 75542.0,
      "touches": 4,
      "bars_since_touch": 31
     }
@@ -6865,7 +6865,7 @@
    },
    "support": [
     {
-     "price": 0.8756,
+     "price": 0.87575,
      "touches": 2,
      "bars_since_touch": 9
     }
@@ -6882,21 +6882,21 @@
      "bars_since_touch": 31
     },
     {
-     "price": 1.2839,
+     "price": 1.2841,
      "touches": 10,
      "bars_since_touch": 37
     }
    ],
    "indicators": {
-    "rsi_14": 34.7,
-    "atr_pct": 5.7,
-    "sma_20": 0.95644,
+    "rsi_14": 34.8,
+    "atr_pct": 5.69,
+    "sma_20": 0.95643,
     "sma_50": 1.1437,
     "sma_200": 1.2187,
-    "dist_sma200_pct": -22.72,
+    "dist_sma200_pct": -22.71,
     "high_52w": 1.6996,
-    "low_52w": 0.859,
-    "volume_ratio_20": 0.7
+    "low_52w": 0.8593,
+    "volume_ratio_20": 0.69
    },
    "patterns": [
     {
@@ -7124,7 +7124,7 @@
    "symbol": "LINK-USD",
    "as_of": "2026-11-30T00:00:00+00:00",
    "close": 9.198,
-   "score": 0.016,
+   "score": -0.158,
    "trend": {
     "direction": "bearish",
     "change_pct": -38.65,
@@ -7134,29 +7134,29 @@
    },
    "support": [
     {
-     "price": 8.8109,
+     "price": 8.8114,
      "touches": 9,
      "bars_since_touch": 16
     },
     {
-     "price": 7.9797,
+     "price": 7.9802,
      "touches": 6,
      "bars_since_touch": 9
     },
     {
-     "price": 7.0243,
+     "price": 7.0233,
      "touches": 3,
      "bars_since_touch": 152
     }
    ],
    "resistance": [
     {
-     "price": 9.5475,
+     "price": 9.5458,
      "touches": 4,
      "bars_since_touch": 196
     },
     {
-     "price": 10.135,
+     "price": 10.136,
      "touches": 2,
      "bars_since_touch": 31
     },
@@ -7168,8 +7168,8 @@
    ],
    "indicators": {
     "rsi_14": 42.7,
-    "atr_pct": 6.19,
-    "sma_20": 9.1847,
+    "atr_pct": 6.23,
+    "sma_20": 9.184,
     "sma_50": 10.62,
     "sma_200": 10.035,
     "dist_sma200_pct": -8.34,
@@ -7187,6 +7187,16 @@
      "status": "confirmed",
      "levels": {},
      "note": "lower low in price, higher low in RSI: selling momentum fading"
+    },
+    {
+     "name": "bearish_engulfing",
+     "kind": "candlestick",
+     "direction": "bearish",
+     "strength": 0.35,
+     "bars_ago": 2,
+     "status": "confirmed",
+     "levels": {},
+     "note": "bearish body engulfs the previous bullish body"
     },
     {
      "name": "inside_bar",
@@ -7301,7 +7311,7 @@
    ],
    "resistance": [
     {
-     "price": 7.016,
+     "price": 7.0135,
      "touches": 8,
      "bars_since_touch": 7
     },
@@ -7311,7 +7321,7 @@
      "bars_since_touch": 22
     },
     {
-     "price": 8.9953,
+     "price": 9.001,
      "touches": 7,
      "bars_since_touch": 21
     }
@@ -7321,8 +7331,8 @@
     "atr_pct": 7.02,
     "sma_20": 7.0125,
     "sma_50": 8.2271,
-    "sma_200": 7.8588,
-    "dist_sma200_pct": -16.32,
+    "sma_200": 7.858,
+    "dist_sma200_pct": -16.31,
     "high_52w": 12.002,
     "low_52w": 5.68,
     "volume_ratio_20": 0.72
@@ -7356,11 +7366,11 @@
   "DOT-USD": {
    "symbol": "DOT-USD",
    "as_of": "2026-11-30T00:00:00+00:00",
-   "close": 0.6602,
+   "close": 0.6601,
    "score": -0.001,
    "trend": {
     "direction": "bearish",
-    "change_pct": -51.85,
+    "change_pct": -51.87,
     "r2": 0.939,
     "quality": 0.939,
     "ma_alignment": "bearish stack (price < SMA20 < SMA50 < SMA200)"
@@ -7379,23 +7389,23 @@
      "bars_since_touch": 15
     },
     {
-     "price": 0.7334,
+     "price": 0.73355,
      "touches": 2,
      "bars_since_touch": 104
     },
     {
-     "price": 0.80707,
+     "price": 0.80607,
      "touches": 3,
      "bars_since_touch": 92
     }
    ],
    "indicators": {
     "rsi_14": 32.9,
-    "atr_pct": 7.39,
-    "sma_20": 0.70384,
-    "sma_50": 0.89448,
-    "sma_200": 0.95628,
-    "dist_sma200_pct": -30.96,
+    "atr_pct": 7.38,
+    "sma_20": 0.70387,
+    "sma_50": 0.89465,
+    "sma_200": 0.95629,
+    "dist_sma200_pct": -30.97,
     "high_52w": 1.437,
     "low_52w": 0.614,
     "volume_ratio_20": 0.92
@@ -7566,8 +7576,8 @@
      "bars_since_touch": 9
     },
     {
-     "price": 3.7089,
-     "touches": 8,
+     "price": 3.6997,
+     "touches": 7,
      "bars_since_touch": 118
     }
    ],
@@ -7593,10 +7603,10 @@
     "atr_pct": 9.2,
     "sma_20": 5.024,
     "sma_50": 6.2741,
-    "sma_200": 5.0554,
+    "sma_200": 5.0553,
     "dist_sma200_pct": -4.58,
     "high_52w": 10.932,
-    "low_52w": 2.316,
+    "low_52w": 2.32,
     "volume_ratio_20": 0.56
    },
    "patterns": [
@@ -7646,24 +7656,24 @@
    },
    "support": [
     {
-     "price": 84.712,
+     "price": 84.746,
      "touches": 12,
      "bars_since_touch": 108
     },
     {
-     "price": 70.51,
+     "price": 70.7,
      "touches": 1,
      "bars_since_touch": 160
     },
     {
-     "price": 57.82,
+     "price": 57.85,
      "touches": 1,
      "bars_since_touch": 177
     }
    ],
    "resistance": [
     {
-     "price": 98.826,
+     "price": 98.793,
      "touches": 9,
      "bars_since_touch": 15
     },
@@ -7684,9 +7694,9 @@
     "sma_20": 101.99,
     "sma_50": 124.52,
     "sma_200": 110.17,
-    "dist_sma200_pct": -13.22,
+    "dist_sma200_pct": -13.21,
     "high_52w": 187.65,
-    "low_52w": 57.82,
+    "low_52w": 57.85,
     "volume_ratio_20": 0.62
    },
    "patterns": [
@@ -7736,10 +7746,10 @@
    "symbol": "XLM-USD",
    "as_of": "2026-11-30T00:00:00+00:00",
    "close": 0.12415,
-   "score": 0.298,
+   "score": 0.18,
    "trend": {
     "direction": "bearish",
-    "change_pct": -43.33,
+    "change_pct": -43.32,
     "r2": 0.972,
     "quality": 0.972,
     "ma_alignment": "bearish stack (price < SMA20 < SMA50 < SMA200)"
@@ -7763,7 +7773,7 @@
      "bars_since_touch": 191
     },
     {
-     "price": 0.15518,
+     "price": 0.15516,
      "touches": 5,
      "bars_since_touch": 31
     }
@@ -7771,13 +7781,13 @@
    "indicators": {
     "rsi_14": 33.4,
     "atr_pct": 6.22,
-    "sma_20": 0.13282,
-    "sma_50": 0.15477,
+    "sma_20": 0.1328,
+    "sma_50": 0.15476,
     "sma_200": 0.17951,
     "dist_sma200_pct": -30.84,
     "high_52w": 0.29761,
     "low_52w": 0.1198,
-    "volume_ratio_20": 1.08
+    "volume_ratio_20": 1.09
    },
    "patterns": [
     {
@@ -7802,6 +7812,16 @@
       "lower": 0.11067
      },
      "note": "price coiling between converging trendlines"
+    },
+    {
+     "name": "bearish_engulfing",
+     "kind": "candlestick",
+     "direction": "bearish",
+     "strength": 0.25,
+     "bars_ago": 2,
+     "status": "confirmed",
+     "levels": {},
+     "note": "bearish body engulfs the previous bullish body"
     }
    ]
   }
