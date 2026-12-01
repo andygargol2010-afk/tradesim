@@ -1,6 +1,8 @@
 {
- "started_at": "2026-12-01T11:20:42.219976+00:00",
- "errors": {},
+ "started_at": "2026-12-01T12:20:42.129827+00:00",
+ "errors": {
+  "news:google:geopolitics": "https://news.google.com/rss/search?q=geopolitical+risk+markets+OR+election+markets+when%3A2d&hl=en-US&gl=US&ceid=US:en: HTTP 429 for https://news.google.com/rss/search?q=geopolitical+risk+markets+OR+e"
+ },
  "llm": "local",
  "engines": [
   "local (gratis, sin IA)"
@@ -13,13 +15,13 @@
   "researched_at": null
  },
  "news_engines": {
-  "local": 85
+  "local": 128
  },
  "news": {
-  "fetched": 1530,
-  "new": 60,
-  "stored": 8990,
-  "triaged": 60,
+  "fetched": 1483,
+  "new": 103,
+  "stored": 8991,
+  "triaged": 103,
   "deep_analyses": 25,
   "untriaged_backlog": 0
  },
@@ -30,7 +32,7 @@
   "by_model": {},
   "cost_usd_estimate": 0.0
  },
- "duration_s": 43.1,
+ "duration_s": 40.7,
  "llm_usage_total": {
   "by_model": {},
   "cost_usd_estimate": 0.0
