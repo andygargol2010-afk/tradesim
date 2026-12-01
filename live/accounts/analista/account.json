@@ -9968,6 +9968,27 @@
     "87.08093624316770000000000000000000",
     "5.9986613990841064453125",
     "5.9986613990841064453125"
+   ],
+   [
+    "2026-12-01T06:04:37.237263+00:00",
+    "93.07959764225180644531250000000000",
+    "87.08093624316770000000000000000000",
+    "5.9986613990841064453125",
+    "5.9986613990841064453125"
+   ],
+   [
+    "2026-12-01T06:04:38.881187+00:00",
+    "93.07959764225180644531250000000000",
+    "87.08093624316770000000000000000000",
+    "5.9986613990841064453125",
+    "5.9986613990841064453125"
+   ],
+   [
+    "2026-12-01T06:04:38.882292+00:00",
+    "93.07959764225180644531250000000000",
+    "87.08093624316770000000000000000000",
+    "5.9986613990841064453125",
+    "5.9986613990841064453125"
    ]
   ],
   "total_fees": "0.11623280",
@@ -21431,14 +21452,14 @@
    "limit_price": null,
    "stop_price": "1310.63",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-11-29T22:18:13.942337+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-01T06:04:38.882082+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: Puntuaci\u00f3n +0.37: t\u00e9cnico +0.21, noticias +0.41 (7 relevantes), tendencia alcista. Titular: \u00abThe Bull Case for Eli Lilly",
    "reduce_only": true,
    "oco_group": "exits-LLY-546"
@@ -21452,24 +21473,66 @@
    "limit_price": "1555.88",
    "stop_price": null,
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-11-29T22:18:13.942412+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-01T06:04:38.882132+00:00",
+   "reject_reason": "exits replaced",
    "tag": "take-profit: Puntuaci\u00f3n +0.37: t\u00e9cnico +0.21, noticias +0.41 (7 relevantes), tendencia alcista. Titular: \u00abThe Bull Case for Eli Lilly",
    "reduce_only": true,
    "oco_group": "exits-LLY-546"
+  },
+  {
+   "id": "O00000548",
+   "symbol": "LLY",
+   "side": "sell",
+   "quantity": "0.004302213",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "1310.72",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-01T06:04:38.882187+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: Puntuaci\u00f3n +0.31: t\u00e9cnico +0.21, noticias +0.22 (9 relevantes), tendencia alcista. Titular: \u00abDirect Relief CEO discusses",
+   "reduce_only": true,
+   "oco_group": "exits-LLY-548"
+  },
+  {
+   "id": "O00000549",
+   "symbol": "LLY",
+   "side": "sell",
+   "quantity": "0.004302213",
+   "order_type": "limit",
+   "limit_price": "1561.52",
+   "stop_price": null,
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-01T06:04:38.882257+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "take-profit: Puntuaci\u00f3n +0.31: t\u00e9cnico +0.21, noticias +0.22 (9 relevantes), tendencia alcista. Titular: \u00abDirect Relief CEO discusses",
+   "reduce_only": true,
+   "oco_group": "exits-LLY-548"
   }
  ],
  "open_order_ids": [
-  "O00000546",
-  "O00000547"
+  "O00000548",
+  "O00000549"
  ],
- "order_id_counter": 548,
+ "order_id_counter": 550,
  "fill_id_counter": 138,
  "rng_exec": {
   "bit_generator": "PCG64",
@@ -21480,7 +21543,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-01T05:21:44.604290+00:00",
+ "last_sync": "2026-12-01T06:04:38.882292+00:00",
  "bankrupt": false,
  "path_checked": {
   "ABBV": "2026-11-18T21:00:00+00:00",
