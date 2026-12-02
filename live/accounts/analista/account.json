@@ -10115,6 +10115,27 @@
     "87.08093624316770000000000000000000",
     "5.92388891613720703125",
     "5.92388891613720703125"
+   ],
+   [
+    "2026-12-02T13:16:26.941788+00:00",
+    "93.00482515930490703125000000000000",
+    "87.08093624316770000000000000000000",
+    "5.92388891613720703125",
+    "5.92388891613720703125"
+   ],
+   [
+    "2026-12-02T13:16:44.692252+00:00",
+    "93.00482515930490703125000000000000",
+    "87.08093624316770000000000000000000",
+    "5.92388891613720703125",
+    "5.92388891613720703125"
+   ],
+   [
+    "2026-12-02T13:16:44.693490+00:00",
+    "93.00482515930490703125000000000000",
+    "87.08093624316770000000000000000000",
+    "5.92388891613720703125",
+    "5.92388891613720703125"
    ]
   ],
   "total_fees": "0.11623280",
@@ -21620,14 +21641,14 @@
    "limit_price": null,
    "stop_price": "1310.72",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-01T06:04:38.882187+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-02T13:16:44.693250+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: Puntuaci\u00f3n +0.31: t\u00e9cnico +0.21, noticias +0.22 (9 relevantes), tendencia alcista. Titular: \u00abDirect Relief CEO discusses",
    "reduce_only": true,
    "oco_group": "exits-LLY-548"
@@ -21641,24 +21662,66 @@
    "limit_price": "1561.52",
    "stop_price": null,
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-01T06:04:38.882257+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-02T13:16:44.693322+00:00",
+   "reject_reason": "exits replaced",
    "tag": "take-profit: Puntuaci\u00f3n +0.31: t\u00e9cnico +0.21, noticias +0.22 (9 relevantes), tendencia alcista. Titular: \u00abDirect Relief CEO discusses",
    "reduce_only": true,
    "oco_group": "exits-LLY-548"
+  },
+  {
+   "id": "O00000550",
+   "symbol": "LLY",
+   "side": "sell",
+   "quantity": "0.004302213",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "1310.72",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-02T13:16:44.693366+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: Puntuaci\u00f3n +0.23: t\u00e9cnico +0.21, noticias -0.06 (18 relevantes), tendencia alcista. Titular: \u00abSpaceX-Tesla Merger Rumors",
+   "reduce_only": true,
+   "oco_group": "exits-LLY-550"
+  },
+  {
+   "id": "O00000551",
+   "symbol": "LLY",
+   "side": "sell",
+   "quantity": "0.004302213",
+   "order_type": "limit",
+   "limit_price": "1509.61",
+   "stop_price": null,
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-02T13:16:44.693443+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "take-profit: Puntuaci\u00f3n +0.23: t\u00e9cnico +0.21, noticias -0.06 (18 relevantes), tendencia alcista. Titular: \u00abSpaceX-Tesla Merger Rumors",
+   "reduce_only": true,
+   "oco_group": "exits-LLY-550"
   }
  ],
  "open_order_ids": [
-  "O00000548",
-  "O00000549"
+  "O00000550",
+  "O00000551"
  ],
- "order_id_counter": 550,
+ "order_id_counter": 552,
  "fill_id_counter": 138,
  "rng_exec": {
   "bit_generator": "PCG64",
@@ -21669,7 +21732,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-02T07:21:44.962918+00:00",
+ "last_sync": "2026-12-02T13:16:44.693490+00:00",
  "bankrupt": false,
  "path_checked": {
   "ABBV": "2026-11-18T21:00:00+00:00",
