@@ -40,7 +40,7 @@
  },
  "portfolio": {
   "initial_cash": "100",
-  "cash": "11.64803766881000000000000000000000",
+  "cash": "3.067871178530000000000000000000000",
   "margin": {
    "max_leverage": "1",
    "maintenance_margin": "0.25",
@@ -58,7 +58,7 @@
     "opened_at": "2026-10-26T16:03:47.613000+00:00",
     "realized_pnl": "0",
     "fees_paid": "0.00875374",
-    "mark_price": "51731.555",
+    "mark_price": "53420.465",
     "entry_order_id": "O00000001"
    },
    {
@@ -69,7 +69,7 @@
     "opened_at": "2026-10-26T16:03:22.931330+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "59.959999084472656",
+    "mark_price": "60.425",
     "entry_order_id": "O00000002"
    },
    {
@@ -80,7 +80,7 @@
     "opened_at": "2026-10-26T16:03:47.433000+00:00",
     "realized_pnl": "0",
     "fees_paid": "0.00375197",
-    "mark_price": "1506.135",
+    "mark_price": "1602.915",
     "entry_order_id": "O00000003"
    },
    {
@@ -91,7 +91,7 @@
     "opened_at": "2026-10-26T16:03:21.937243+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "335.4100036621094",
+    "mark_price": "342.97",
     "entry_order_id": "O00000004"
    },
    {
@@ -102,7 +102,7 @@
     "opened_at": "2026-10-26T16:03:35.398931+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "94.58000183105469",
+    "mark_price": "94.545",
     "entry_order_id": "O00000005"
    },
    {
@@ -113,7 +113,7 @@
     "opened_at": "2026-10-26T16:03:44.427424+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "142.72000122070312",
+    "mark_price": "141.385",
     "entry_order_id": "O00000006"
    },
    {
@@ -124,7 +124,7 @@
     "opened_at": "2026-10-26T16:03:40.519357+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "719.510009765625",
+    "mark_price": "766.9500122070312",
     "entry_order_id": "O00000007"
    },
    {
@@ -135,29 +135,29 @@
     "opened_at": "2026-10-26T16:03:20.980282+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "666.260009765625",
+    "mark_price": "673.6900024414062",
     "entry_order_id": "O00000008"
    },
    {
     "symbol": "SPY",
-    "quantity": "0.023984891",
-    "avg_price": "765.26",
+    "quantity": "0.031762939",
+    "avg_price": "758.8956183059760307445101349091153",
     "open_fees": "0",
     "opened_at": "2026-10-26T16:03:20.681411+00:00",
     "realized_pnl": "-0.42628481678",
     "fees_paid": "0.00017433",
-    "mark_price": "738.8599853515625",
+    "mark_price": "739.25",
     "entry_order_id": "O00000009"
    },
    {
     "symbol": "TLT",
-    "quantity": "0.141382673",
-    "avg_price": "81.64",
+    "quantity": "0.176909775",
+    "avg_price": "81.24237549360966628327914610710460",
     "open_fees": "0",
     "opened_at": "2026-10-26T16:03:22.576094+00:00",
     "realized_pnl": "-0.01186143644",
     "fees_paid": "0.00010285",
-    "mark_price": "79.80000305175781",
+    "mark_price": "79.65249633789062",
     "entry_order_id": "O00000010"
    },
    {
@@ -168,7 +168,7 @@
     "opened_at": "2026-10-26T16:03:33.009833+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "163.05999755859375",
+    "mark_price": "161.6699981689453",
     "entry_order_id": "O00000011"
    }
   ],
@@ -424,6 +424,34 @@
     "slippage_cost": "0.00020846",
     "realized_pnl": "-0.00389117456",
     "timestamp": "2026-11-23T14:59:05.657851+00:00"
+   },
+   {
+    "id": "F00000019",
+    "order_id": "O00000067",
+    "symbol": "SPY",
+    "side": "buy",
+    "quantity": "0.007778048",
+    "price": "739.27",
+    "notional": "5.75007754",
+    "fee": "0",
+    "liquidity": "taker",
+    "slippage_cost": "-0.00361668",
+    "realized_pnl": "0",
+    "timestamp": "2026-12-03T17:29:07.688543+00:00"
+   },
+   {
+    "id": "F00000020",
+    "order_id": "O00000068",
+    "symbol": "TLT",
+    "side": "buy",
+    "quantity": "0.035527102",
+    "price": "79.66",
+    "notional": "2.83008895",
+    "fee": "0",
+    "liquidity": "taker",
+    "slippage_cost": "0.00026658",
+    "realized_pnl": "0",
+    "timestamp": "2026-12-03T17:29:10.080936+00:00"
    }
   ],
   "closed_trades": [
@@ -7190,10 +7218,24 @@
     "11.64803766881000000000000000000000",
     "81.636186732175003091604232",
     "81.636186732175003091604232"
+   ],
+   [
+    "2026-12-03T17:30:22.872841+00:00",
+    "93.96717923404030154403486000000000",
+    "11.64803766881000000000000000000000",
+    "82.31914156523030154403486",
+    "82.31914156523030154403486"
+   ],
+   [
+    "2026-12-03T17:30:22.950354+00:00",
+    "93.96675708971116806561810000000000",
+    "3.067871178530000000000000000000000",
+    "90.89888591118116806561810",
+    "90.89888591118116806561810"
    ]
   ],
   "total_fees": "0.01278289",
-  "total_slippage": "0.01288547",
+  "total_slippage": "0.00953537",
   "total_financing": "0E-48",
   "peak_equity": "101.0950685387844744474423700000000",
   "max_drawdown": "0.1166614582141153079013706692994384"
@@ -8584,11 +8626,53 @@
    "tag": "reducci\u00f3n por ca\u00edda (exposici\u00f3n m\u00e1x. 89%)",
    "reduce_only": false,
    "oco_group": null
+  },
+  {
+   "id": "O00000067",
+   "symbol": "SPY",
+   "side": "buy",
+   "quantity": "0.007778048",
+   "order_type": "market",
+   "limit_price": null,
+   "stop_price": null,
+   "time_in_force": "gtc",
+   "status": "filled",
+   "filled_quantity": "0.007778048",
+   "avg_fill_price": "739.27",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-03T17:30:22.950177+00:00",
+   "updated_at": "2026-12-03T17:29:07.688543+00:00",
+   "reject_reason": null,
+   "tag": "rebalanceo: core fuera de banda (37.2% vs objetivo 43.0%)",
+   "reduce_only": false,
+   "oco_group": null
+  },
+  {
+   "id": "O00000068",
+   "symbol": "TLT",
+   "side": "buy",
+   "quantity": "0.035527102",
+   "order_type": "market",
+   "limit_price": null,
+   "stop_price": null,
+   "time_in_force": "gtc",
+   "status": "filled",
+   "filled_quantity": "0.035527102",
+   "avg_fill_price": "79.66",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-03T17:30:22.950298+00:00",
+   "updated_at": "2026-12-03T17:29:10.080936+00:00",
+   "reject_reason": null,
+   "tag": "rebalanceo: core fuera de banda (37.2% vs objetivo 43.0%)",
+   "reduce_only": false,
+   "oco_group": null
   }
  ],
  "open_order_ids": [],
- "order_id_counter": 67,
- "fill_id_counter": 19,
+ "order_id_counter": 69,
+ "fill_id_counter": 21,
  "rng_exec": {
   "bit_generator": "PCG64",
   "state": {
@@ -8598,7 +8682,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-03T12:21:43.207421+00:00",
+ "last_sync": "2026-12-03T17:30:22.950354+00:00",
  "bankrupt": false,
  "path_checked": {}
 }
