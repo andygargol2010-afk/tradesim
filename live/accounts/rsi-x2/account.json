@@ -40,7 +40,7 @@
  },
  "portfolio": {
   "initial_cash": "100",
-  "cash": "17.14926381741794000000000000000000",
+  "cash": "64.79785289444923400000000000000000",
   "margin": {
    "max_leverage": "1",
    "maintenance_margin": "0.25",
@@ -96,36 +96,36 @@
    },
    {
     "symbol": "BTC-USD",
-    "quantity": "0.00033860",
-    "avg_price": "53403.8",
-    "open_fees": "0.04520632",
-    "opened_at": "2026-12-03T17:29:40.090000+00:00",
-    "realized_pnl": "-2.478753464",
-    "fees_paid": "0.13600996",
+    "quantity": "0",
+    "avg_price": "0",
+    "open_fees": "0",
+    "opened_at": null,
+    "realized_pnl": "-5.035962244",
+    "fees_paid": "0.17482325",
     "mark_price": "47329.425",
-    "entry_order_id": "O00000022"
+    "entry_order_id": null
    },
    {
     "symbol": "ETH-USD",
-    "quantity": "0.01170463",
-    "avg_price": "1644.23",
-    "open_fees": "0.04811276",
-    "opened_at": "2026-11-28T15:41:35.638000+00:00",
-    "realized_pnl": "0",
-    "fees_paid": "0.04811276",
+    "quantity": "0",
+    "avg_price": "0",
+    "open_fees": "0",
+    "opened_at": null,
+    "realized_pnl": "-2.3746353344",
+    "fees_paid": "0.09028893",
     "mark_price": "1478.425",
-    "entry_order_id": "O00000017"
+    "entry_order_id": null
    },
    {
     "symbol": "XLM-USD",
-    "quantity": "155.22119858",
-    "avg_price": "0.116510",
-    "open_fees": "0.04521205",
-    "opened_at": "2026-12-03T17:29:42.321000+00:00",
-    "realized_pnl": "0",
-    "fees_paid": "0.04521205",
+    "quantity": "0",
+    "avg_price": "0",
+    "open_fees": "0",
+    "opened_at": null,
+    "realized_pnl": "-2.712599100024506",
+    "fees_paid": "0.08364261",
     "mark_price": "0.1089145",
-    "entry_order_id": "O00000023"
+    "entry_order_id": null
    },
    {
     "symbol": "NOW",
@@ -335,6 +335,48 @@
     "slippage_cost": "0.00296735",
     "realized_pnl": "0",
     "timestamp": "2026-12-04T15:41:43.580297+00:00"
+   },
+   {
+    "id": "F00000015",
+    "order_id": "O00000021",
+    "symbol": "ETH-USD",
+    "side": "sell",
+    "quantity": "0.01170463",
+    "price": "1441.35",
+    "notional": "16.87046845",
+    "fee": "0.04217617",
+    "liquidity": "taker",
+    "slippage_cost": "0.00105342",
+    "realized_pnl": "-2.3746353344",
+    "timestamp": "2026-12-04T22:50:00+00:00"
+   },
+   {
+    "id": "F00000016",
+    "order_id": "O00000024",
+    "symbol": "BTC-USD",
+    "side": "sell",
+    "quantity": "0.0003386",
+    "price": "45851.5",
+    "notional": "15.5253179",
+    "fee": "0.03881329",
+    "liquidity": "taker",
+    "slippage_cost": "0.0008465",
+    "realized_pnl": "-2.55720878",
+    "timestamp": "2026-12-04T22:50:00+00:00"
+   },
+   {
+    "id": "F00000017",
+    "order_id": "O00000025",
+    "symbol": "XLM-USD",
+    "side": "sell",
+    "quantity": "155.22119858",
+    "price": "0.0990343",
+    "notional": "15.37222275",
+    "fee": "0.03843056",
+    "liquidity": "taker",
+    "slippage_cost": "0.00380292",
+    "realized_pnl": "-2.712599100025",
+    "timestamp": "2026-12-04T23:10:00+00:00"
    }
   ],
   "closed_trades": [
@@ -407,6 +449,48 @@
     "closed_at": "2026-12-03T19:25:00+00:00",
     "entry_order_id": "O00000010",
     "exit_order_id": "O00000012"
+   },
+   {
+    "symbol": "ETH-USD",
+    "direction": "long",
+    "quantity": "0.01170463",
+    "entry_price": "1644.23",
+    "exit_price": "1441.35",
+    "pnl": "-2.4649242644",
+    "fees": "0.09028893",
+    "return_pct": -0.12808059088431714,
+    "opened_at": "2026-11-28T15:41:35.638000+00:00",
+    "closed_at": "2026-12-04T22:50:00+00:00",
+    "entry_order_id": "O00000017",
+    "exit_order_id": "O00000021"
+   },
+   {
+    "symbol": "BTC-USD",
+    "direction": "long",
+    "quantity": "0.0003386",
+    "entry_price": "53403.8",
+    "exit_price": "45851.5",
+    "pnl": "-2.64122839",
+    "fees": "0.08401961",
+    "return_pct": -0.14606522842415073,
+    "opened_at": "2026-12-03T17:29:40.090000+00:00",
+    "closed_at": "2026-12-04T22:50:00+00:00",
+    "entry_order_id": "O00000022",
+    "exit_order_id": "O00000024"
+   },
+   {
+    "symbol": "XLM-USD",
+    "direction": "long",
+    "quantity": "155.22119858",
+    "entry_price": "0.11651",
+    "exit_price": "0.0990343",
+    "pnl": "-2.796241710025",
+    "fees": "0.08364261",
+    "return_pct": -0.15461815072051938,
+    "opened_at": "2026-12-03T17:29:42.321000+00:00",
+    "closed_at": "2026-12-04T23:10:00+00:00",
+    "entry_order_id": "O00000023",
+    "exit_order_id": "O00000025"
    }
   ],
   "equity_curve": [
@@ -7444,13 +7528,20 @@
     "17.14926381741794000000000000000000",
     "66.94006083932315970405790",
     "66.94006083932315970405790"
+   ],
+   [
+    "2026-12-04T23:21:50.437690+00:00",
+    "81.50191358828098370405790000000000",
+    "64.79785289444923400000000000000000",
+    "16.70406069383174970405790",
+    "16.70406069383174970405790"
    ]
   ],
-  "total_fees": "0.41870630",
-  "total_slippage": "0.08686723",
+  "total_fees": "0.53812632",
+  "total_slippage": "0.09257007",
   "total_financing": "0E-47",
   "peak_equity": "100.9981026293879760742187500000000",
-  "max_drawdown": "0.1674167883598125713642875309537567"
+  "max_drawdown": "0.1930352009943014365287522928448727"
  },
  "orders": [
   {
@@ -7882,13 +7973,13 @@
    "limit_price": null,
    "stop_price": "1441.44",
    "time_in_force": "gtc",
-   "status": "new",
-   "filled_quantity": "0",
-   "avg_fill_price": "0",
-   "fees_paid": "0",
-   "triggered": false,
+   "status": "filled",
+   "filled_quantity": "0.01170463",
+   "avg_fill_price": "1441.35",
+   "fees_paid": "0.04217617",
+   "triggered": true,
    "created_at": "2026-12-01T02:21:54.874166+00:00",
-   "updated_at": null,
+   "updated_at": "2026-12-04T22:50:00+00:00",
    "reject_reason": null,
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
@@ -7945,13 +8036,13 @@
    "limit_price": null,
    "stop_price": "45854",
    "time_in_force": "gtc",
-   "status": "new",
-   "filled_quantity": "0",
-   "avg_fill_price": "0",
-   "fees_paid": "0",
-   "triggered": false,
+   "status": "filled",
+   "filled_quantity": "0.0003386",
+   "avg_fill_price": "45851.5",
+   "fees_paid": "0.03881329",
+   "triggered": true,
    "created_at": "2026-12-03T17:30:21.334529+00:00",
-   "updated_at": null,
+   "updated_at": "2026-12-04T22:50:00+00:00",
    "reject_reason": null,
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
@@ -7966,13 +8057,13 @@
    "limit_price": null,
    "stop_price": "0.0990588",
    "time_in_force": "gtc",
-   "status": "new",
-   "filled_quantity": "0",
-   "avg_fill_price": "0",
-   "fees_paid": "0",
-   "triggered": false,
+   "status": "filled",
+   "filled_quantity": "155.22119858",
+   "avg_fill_price": "0.0990343",
+   "fees_paid": "0.03843056",
+   "triggered": true,
    "created_at": "2026-12-03T17:30:21.336558+00:00",
-   "updated_at": null,
+   "updated_at": "2026-12-04T23:10:00+00:00",
    "reject_reason": null,
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
@@ -8022,13 +8113,10 @@
   }
  ],
  "open_order_ids": [
-  "O00000021",
-  "O00000024",
-  "O00000025",
   "O00000027"
  ],
  "order_id_counter": 28,
- "fill_id_counter": 15,
+ "fill_id_counter": 18,
  "rng_exec": {
   "bit_generator": "PCG64",
   "state": {
@@ -8038,16 +8126,16 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-04T22:44:12.418339+00:00",
+ "last_sync": "2026-12-04T23:21:50.437690+00:00",
  "bankrupt": false,
  "path_checked": {
   "BAC": "2026-11-18T21:00:00+00:00",
   "GOOGL": "2026-11-19T21:00:00+00:00",
   "SOL-USD": "2026-12-03T10:20:00+00:00",
   "XRP-USD": "2026-12-03T20:15:00+00:00",
-  "BTC-USD": "2026-12-04T22:40:00+00:00",
-  "ETH-USD": "2026-12-04T22:40:00+00:00",
-  "XLM-USD": "2026-12-04T22:40:00+00:00",
+  "BTC-USD": "2026-12-04T23:20:00+00:00",
+  "ETH-USD": "2026-12-04T23:20:00+00:00",
+  "XLM-USD": "2026-12-04T23:20:00+00:00",
   "NOW": "2026-12-04T21:00:00+00:00"
  }
 }
