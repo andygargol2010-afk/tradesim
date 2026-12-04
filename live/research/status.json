@@ -1,9 +1,7 @@
 {
- "started_at": "2026-12-04T15:40:43.886272+00:00",
+ "started_at": "2026-12-04T16:20:37.384107+00:00",
  "errors": {
-  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/",
-  "news:google:oil": "https://news.google.com/rss/search?q=oil+prices+OR+OPEC+OR+crude+when%3A2d&hl=en-US&gl=US&ceid=US:en: HTTP 429 for https://news.google.com/rss/search?q=oil+prices+OR+OPEC+OR+crude+when%3A2d&hl=en-US&g",
-  "news:google:crypto_policy": "https://news.google.com/rss/search?q=SEC+crypto+OR+bitcoin+ETF+OR+stablecoin+regulation+when%3A2d&hl=en-US&gl=US&ceid=US:en: HTTP 429 for https://news.google.com/rss/search?q=SEC+crypto+OR+bitcoin+ETF"
+  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/"
  },
  "llm": "local",
  "engines": [
@@ -17,13 +15,13 @@
   "researched_at": null
  },
  "news_engines": {
-  "local": 80
+  "local": 135
  },
  "news": {
-  "fetched": 1759,
-  "new": 55,
-  "stored": 8540,
-  "triaged": 55,
+  "fetched": 1934,
+  "new": 110,
+  "stored": 8586,
+  "triaged": 110,
   "deep_analyses": 25,
   "untriaged_backlog": 0
  },
@@ -34,7 +32,7 @@
   "by_model": {},
   "cost_usd_estimate": 0.0
  },
- "duration_s": 48.2,
+ "duration_s": 74.8,
  "llm_usage_total": {
   "by_model": {},
   "cost_usd_estimate": 0.0
