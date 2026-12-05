@@ -40,7 +40,7 @@
  },
  "portfolio": {
   "initial_cash": "100",
-  "cash": "64.79785289444923400000000000000000",
+  "cash": "32.09623825764923400000000000000000",
   "margin": {
    "max_leverage": "1",
    "maintenance_margin": "0.25",
@@ -96,25 +96,25 @@
    },
    {
     "symbol": "BTC-USD",
-    "quantity": "0",
-    "avg_price": "0",
-    "open_fees": "0",
-    "opened_at": null,
+    "quantity": "0.00037320",
+    "avg_price": "43706.6",
+    "open_fees": "0.04077826",
+    "opened_at": "2026-12-05T22:28:33.921000+00:00",
     "realized_pnl": "-5.035962244",
-    "fees_paid": "0.17482325",
-    "mark_price": "47329.425",
-    "entry_order_id": null
+    "fees_paid": "0.21560151",
+    "mark_price": "43676.665",
+    "entry_order_id": "O00000028"
    },
    {
     "symbol": "ETH-USD",
-    "quantity": "0",
-    "avg_price": "0",
-    "open_fees": "0",
-    "opened_at": null,
+    "quantity": "0.01215104",
+    "avg_price": "1342.17",
+    "open_fees": "0.04077190",
+    "opened_at": "2026-12-05T22:28:33.914000+00:00",
     "realized_pnl": "-2.3746353344",
-    "fees_paid": "0.09028893",
-    "mark_price": "1478.425",
-    "entry_order_id": null
+    "fees_paid": "0.13106083",
+    "mark_price": "1341.3600000000001",
+    "entry_order_id": "O00000029"
    },
    {
     "symbol": "XLM-USD",
@@ -377,6 +377,34 @@
     "slippage_cost": "0.00380292",
     "realized_pnl": "-2.712599100025",
     "timestamp": "2026-12-04T23:10:00+00:00"
+   },
+   {
+    "id": "F00000018",
+    "order_id": "O00000028",
+    "symbol": "BTC-USD",
+    "side": "buy",
+    "quantity": "0.0003732",
+    "price": "43706.6",
+    "notional": "16.31130312",
+    "fee": "0.04077826",
+    "liquidity": "taker",
+    "slippage_cost": "0.0092479",
+    "realized_pnl": "0",
+    "timestamp": "2026-12-05T22:28:33.921000+00:00"
+   },
+   {
+    "id": "F00000019",
+    "order_id": "O00000029",
+    "symbol": "ETH-USD",
+    "side": "buy",
+    "quantity": "0.01215104",
+    "price": "1342.17",
+    "notional": "16.30876136",
+    "fee": "0.0407719",
+    "liquidity": "taker",
+    "slippage_cost": "0.0105714",
+    "realized_pnl": "0",
+    "timestamp": "2026-12-05T22:28:33.914000+00:00"
    }
   ],
   "closed_trades": [
@@ -7696,13 +7724,34 @@
     "64.79785289444923400000000000000000",
     "16.70406069383174970405790",
     "16.70406069383174970405790"
+   ],
+   [
+    "2026-12-05T22:29:04.817426+00:00",
+    "81.50191358828098370405790000000000",
+    "64.79785289444923400000000000000000",
+    "16.70406069383174970405790",
+    "16.70406069383174970405790"
+   ],
+   [
+    "2026-12-05T22:29:05.103217+00:00",
+    "81.50191358828098370405790000000000",
+    "64.79785289444923400000000000000000",
+    "16.70406069383174970405790",
+    "16.70406069383174970405790"
+   ],
+   [
+    "2026-12-05T22:29:05.105650+00:00",
+    "81.39934934388098491916190000000000",
+    "32.09623825764923400000000000000000",
+    "49.30311108623175091916190",
+    "49.30311108623175091916190"
    ]
   ],
-  "total_fees": "0.53812632",
-  "total_slippage": "0.09257007",
+  "total_fees": "0.61967648",
+  "total_slippage": "0.11238937",
   "total_financing": "0E-47",
   "peak_equity": "100.9981026293879760742187500000000",
-  "max_drawdown": "0.1930352009943014365287522928448727"
+  "max_drawdown": "0.1940507076397713792472179680686059"
  },
  "orders": [
   {
@@ -8271,13 +8320,99 @@
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-NOW-27"
+  },
+  {
+   "id": "O00000028",
+   "symbol": "BTC-USD",
+   "side": "buy",
+   "quantity": "0.0003732",
+   "order_type": "market",
+   "limit_price": null,
+   "stop_price": null,
+   "time_in_force": "gtc",
+   "status": "filled",
+   "filled_quantity": "0.0003732",
+   "avg_fill_price": "43706.6",
+   "fees_paid": "0.04077826",
+   "triggered": false,
+   "created_at": "2026-12-05T22:29:05.105413+00:00",
+   "updated_at": "2026-12-05T22:28:33.921000+00:00",
+   "reject_reason": null,
+   "tag": "RSI 11.7",
+   "reduce_only": false,
+   "oco_group": null
+  },
+  {
+   "id": "O00000029",
+   "symbol": "ETH-USD",
+   "side": "buy",
+   "quantity": "0.01215104",
+   "order_type": "market",
+   "limit_price": null,
+   "stop_price": null,
+   "time_in_force": "gtc",
+   "status": "filled",
+   "filled_quantity": "0.01215104",
+   "avg_fill_price": "1342.17",
+   "fees_paid": "0.0407719",
+   "triggered": false,
+   "created_at": "2026-12-05T22:29:05.105557+00:00",
+   "updated_at": "2026-12-05T22:28:33.914000+00:00",
+   "reject_reason": null,
+   "tag": "RSI 16.6",
+   "reduce_only": false,
+   "oco_group": null
+  },
+  {
+   "id": "O00000030",
+   "symbol": "BTC-USD",
+   "side": "sell",
+   "quantity": "0.0003732",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "33769.6",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-05T22:29:05.314792+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-BTC-USD-30"
+  },
+  {
+   "id": "O00000031",
+   "symbol": "ETH-USD",
+   "side": "sell",
+   "quantity": "0.01215104",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "1059.44",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-05T22:29:05.316480+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-ETH-USD-31"
   }
  ],
  "open_order_ids": [
-  "O00000027"
+  "O00000027",
+  "O00000030",
+  "O00000031"
  ],
- "order_id_counter": 28,
- "fill_id_counter": 18,
+ "order_id_counter": 32,
+ "fill_id_counter": 20,
  "rng_exec": {
   "bit_generator": "PCG64",
   "state": {
@@ -8287,7 +8422,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-05T22:25:02.849570+00:00",
+ "last_sync": "2026-12-05T22:29:05.105650+00:00",
  "bankrupt": false,
  "path_checked": {
   "BAC": "2026-11-18T21:00:00+00:00",

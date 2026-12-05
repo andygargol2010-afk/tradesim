@@ -40,7 +40,7 @@
  },
  "portfolio": {
   "initial_cash": "100",
-  "cash": "64.62241808388950000000000000000000",
+  "cash": "66.53442670154890000000000000000000",
   "margin": {
    "max_leverage": "1",
    "maintenance_margin": "0.25",
@@ -223,7 +223,7 @@
     "opened_at": "2026-11-12T15:42:01.894000+00:00",
     "realized_pnl": "-0.00835425591",
     "fees_paid": "0.01452268",
-    "mark_price": "7.3065",
+    "mark_price": "7.3385",
     "entry_order_id": "O00000019"
    },
    {
@@ -256,7 +256,7 @@
     "opened_at": "2026-11-17T15:42:04.371000+00:00",
     "realized_pnl": "-0.1242213115",
     "fees_paid": "0.01037752",
-    "mark_price": "56.894999999999996",
+    "mark_price": "57.065",
     "entry_order_id": "O00000025"
    },
    {
@@ -289,7 +289,7 @@
     "opened_at": "2026-11-27T00:00:34.987000+00:00",
     "realized_pnl": "0",
     "fees_paid": "0.00520489",
-    "mark_price": "43569.675",
+    "mark_price": "43676.665",
     "entry_order_id": "O00000028"
    },
    {
@@ -300,19 +300,19 @@
     "opened_at": "2026-12-03T17:29:40.503000+00:00",
     "realized_pnl": "0",
     "fees_paid": "0.00572285",
-    "mark_price": "1338.53",
+    "mark_price": "1341.3600000000001",
     "entry_order_id": "O00000037"
    },
    {
     "symbol": "XLM-USD",
-    "quantity": "16.90479255",
-    "avg_price": "0.11651",
-    "open_fees": "0.00492394",
-    "opened_at": "2026-12-03T17:29:42.321000+00:00",
-    "realized_pnl": "0",
-    "fees_paid": "0.00492394",
-    "mark_price": "0.112173",
-    "entry_order_id": "O00000038"
+    "quantity": "0",
+    "avg_price": "0",
+    "open_fees": "0",
+    "opened_at": null,
+    "realized_pnl": "-0.05277676234110",
+    "fees_paid": "0.00971594",
+    "mark_price": "0.11345150000000001",
+    "entry_order_id": null
    },
    {
     "symbol": "LMT",
@@ -872,6 +872,20 @@
     "slippage_cost": "0.00051415",
     "realized_pnl": "0",
     "timestamp": "2026-12-04T15:41:47.538520+00:00"
+   },
+   {
+    "id": "F00000040",
+    "order_id": "O00000040",
+    "symbol": "XLM-USD",
+    "side": "sell",
+    "quantity": "16.90479255",
+    "price": "0.113388",
+    "notional": "1.91680062",
+    "fee": "0.004792",
+    "liquidity": "taker",
+    "slippage_cost": "0.00213",
+    "realized_pnl": "-0.052776762341",
+    "timestamp": "2026-12-05T22:28:35.257000+00:00"
    }
   ],
   "closed_trades": [
@@ -1056,6 +1070,20 @@
     "closed_at": "2026-12-03T17:29:15.743768+00:00",
     "entry_order_id": "O00000006",
     "exit_order_id": "O00000036"
+   },
+   {
+    "symbol": "XLM-USD",
+    "direction": "long",
+    "quantity": "16.90479255",
+    "entry_price": "0.11651",
+    "exit_price": "0.113388",
+    "pnl": "-0.062492702341",
+    "fees": "0.00971594",
+    "return_pct": -0.031728990683820776,
+    "opened_at": "2026-12-03T17:29:42.321000+00:00",
+    "closed_at": "2026-12-05T22:28:35.257000+00:00",
+    "entry_order_id": "O00000038",
+    "exit_order_id": "O00000040"
    }
   ],
   "equity_curve": [
@@ -8072,10 +8100,31 @@
     "64.62241808388950000000000000000000",
     "32.32462329869183086444478",
     "32.32462329869183086444478"
+   ],
+   [
+    "2026-12-05T22:29:08.409585+00:00",
+    "96.97702703137650618211470550000000",
+    "64.62241808388950000000000000000000",
+    "32.3546089474870061821147055",
+    "32.3546089474870061821147055"
+   ],
+   [
+    "2026-12-05T22:29:08.640798+00:00",
+    "96.97116157704958101306678000000000",
+    "66.53442670154890000000000000000000",
+    "30.43673487550068101306678",
+    "30.43673487550068101306678"
+   ],
+   [
+    "2026-12-05T22:29:08.777036+00:00",
+    "96.97116157704958101306678000000000",
+    "66.53442670154890000000000000000000",
+    "30.43673487550068101306678",
+    "30.43673487550068101306678"
    ]
   ],
-  "total_fees": "0.05172780",
-  "total_slippage": "0.02043063",
+  "total_fees": "0.05651980",
+  "total_slippage": "0.02256063",
   "total_financing": "0E-48",
   "peak_equity": "100.0837805049300000000000000000000",
   "max_drawdown": "0.04630965528400328435579245338485134"
@@ -8899,11 +8948,32 @@
    "tag": "Hedge: m\u00e1s peso",
    "reduce_only": false,
    "oco_group": null
+  },
+  {
+   "id": "O00000040",
+   "symbol": "XLM-USD",
+   "side": "sell",
+   "quantity": "16.90479255",
+   "order_type": "market",
+   "limit_price": null,
+   "stop_price": null,
+   "time_in_force": "gtc",
+   "status": "filled",
+   "filled_quantity": "16.90479255",
+   "avg_fill_price": "0.113388",
+   "fees_paid": "0.004792",
+   "triggered": false,
+   "created_at": "2026-12-05T22:29:08.640706+00:00",
+   "updated_at": "2026-12-05T22:28:35.257000+00:00",
+   "reject_reason": null,
+   "tag": "Hedge: menos peso",
+   "reduce_only": false,
+   "oco_group": null
   }
  ],
  "open_order_ids": [],
- "order_id_counter": 40,
- "fill_id_counter": 40,
+ "order_id_counter": 41,
+ "fill_id_counter": 41,
  "rng_exec": {
   "bit_generator": "PCG64",
   "state": {
@@ -8913,7 +8983,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-05T22:25:03.007400+00:00",
+ "last_sync": "2026-12-05T22:29:08.777036+00:00",
  "bankrupt": false,
  "path_checked": {}
 }
