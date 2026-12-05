@@ -10415,6 +10415,13 @@
     "8.404317228530000000000000000000000",
     "90.32990370264321552084565",
     "90.32990370264321552084565"
+   ],
+   [
+    "2026-12-05T00:22:01.759692+00:00",
+    "98.73422093117321552084565000000000",
+    "8.404317228530000000000000000000000",
+    "90.32990370264321552084565",
+    "90.32990370264321552084565"
    ]
   ],
   "total_fees": "0.01724682",
@@ -38195,14 +38202,14 @@
    "limit_price": null,
    "stop_price": "557.03",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-04T15:41:57.802735+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-05T00:22:05.095251+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: 4.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-LMT-1323"
@@ -38731,6 +38738,27 @@
    "tag": "stop-loss: 4.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-HON-1348"
+  },
+  {
+   "id": "O00001349",
+   "symbol": "LMT",
+   "side": "sell",
+   "quantity": "0.002342448",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "561.7",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-05T00:22:05.095335+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 4.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-LMT-1349"
   }
  ],
  "open_order_ids": [
@@ -38750,7 +38778,6 @@
   "O00001320",
   "O00001321",
   "O00001322",
-  "O00001323",
   "O00001324",
   "O00001325",
   "O00001326",
@@ -38772,9 +38799,10 @@
   "O00001345",
   "O00001346",
   "O00001347",
-  "O00001348"
+  "O00001348",
+  "O00001349"
  ],
- "order_id_counter": 1349,
+ "order_id_counter": 1350,
  "fill_id_counter": 124,
  "rng_exec": {
   "bit_generator": "PCG64",
@@ -38785,7 +38813,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-04T23:21:48.287457+00:00",
+ "last_sync": "2026-12-05T00:22:01.759692+00:00",
  "bankrupt": false,
  "path_checked": {
   "AAPL": "2026-12-04T21:00:00+00:00",
