@@ -40,7 +40,7 @@
  },
  "portfolio": {
   "initial_cash": "100",
-  "cash": "32.09623825764923400000000000000000",
+  "cash": "15.17284052356923400000000000000000",
   "margin": {
    "max_leverage": "1",
    "maintenance_margin": "0.25",
@@ -102,7 +102,7 @@
     "opened_at": "2026-12-05T22:28:33.921000+00:00",
     "realized_pnl": "-5.035962244",
     "fees_paid": "0.21560151",
-    "mark_price": "47235.795",
+    "mark_price": "47755.845",
     "entry_order_id": "O00000028"
    },
    {
@@ -113,7 +113,7 @@
     "opened_at": "2026-12-05T22:28:33.914000+00:00",
     "realized_pnl": "-2.3746353344",
     "fees_paid": "0.13106083",
-    "mark_price": "1458.295",
+    "mark_price": "1477.47",
     "entry_order_id": "O00000029"
    },
    {
@@ -135,8 +135,19 @@
     "opened_at": "2026-12-04T15:41:43.580297+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "84.95999908447266",
+    "mark_price": "84.66000366210938",
     "entry_order_id": "O00000026"
+   },
+   {
+    "symbol": "MSFT",
+    "quantity": "0.037147744",
+    "avg_price": "455.57",
+    "open_fees": "0",
+    "opened_at": "2026-12-07T15:41:30.292604+00:00",
+    "realized_pnl": "0",
+    "fees_paid": "0",
+    "mark_price": "454.89",
+    "entry_order_id": "O00000038"
    }
   ],
   "fills": [
@@ -405,6 +416,20 @@
     "slippage_cost": "0.0105714",
     "realized_pnl": "0",
     "timestamp": "2026-12-05T22:28:33.914000+00:00"
+   },
+   {
+    "id": "F00000020",
+    "order_id": "O00000038",
+    "symbol": "MSFT",
+    "side": "buy",
+    "quantity": "0.037147744",
+    "price": "455.57",
+    "notional": "16.92339773",
+    "fee": "0",
+    "liquidity": "taker",
+    "slippage_cost": "0.028789",
+    "realized_pnl": "0",
+    "timestamp": "2026-12-07T15:41:30.292604+00:00"
    }
   ],
   "closed_trades": [
@@ -7962,10 +7987,38 @@
     "32.09623825764923400000000000000000",
     "52.15114767213174970405790",
     "52.15114767213174970405790"
+   ],
+   [
+    "2026-12-07T15:42:09.862124+00:00",
+    "84.61513324262223913926470000000000",
+    "32.09623825764923400000000000000000",
+    "52.51889498497300513926470",
+    "52.51889498497300513926470"
+   ],
+   [
+    "2026-12-07T15:42:10.646012+00:00",
+    "84.61513324262223913926470000000000",
+    "32.09623825764923400000000000000000",
+    "52.51889498497300513926470",
+    "52.51889498497300513926470"
+   ],
+   [
+    "2026-12-07T15:42:10.650686+00:00",
+    "84.58987277670223913926470000000000",
+    "15.17284052356923400000000000000000",
+    "69.41703225313300513926470",
+    "69.41703225313300513926470"
+   ],
+   [
+    "2026-12-07T15:42:10.659973+00:00",
+    "84.58987277670223913926470000000000",
+    "15.17284052356923400000000000000000",
+    "69.41703225313300513926470",
+    "69.41703225313300513926470"
    ]
   ],
   "total_fees": "0.61967648",
-  "total_slippage": "0.11238937",
+  "total_slippage": "0.14117837",
   "total_financing": "0E-47",
   "peak_equity": "100.9981026293879760742187500000000",
   "max_drawdown": "0.2001559939050262198704757201887976"
@@ -8747,15 +8800,142 @@
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-ETH-USD-37"
+  },
+  {
+   "id": "O00000038",
+   "symbol": "MSFT",
+   "side": "buy",
+   "quantity": "0.037147744",
+   "order_type": "market",
+   "limit_price": null,
+   "stop_price": null,
+   "time_in_force": "gtc",
+   "status": "filled",
+   "filled_quantity": "0.037147744",
+   "avg_fill_price": "455.57",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-07T15:42:10.650577+00:00",
+   "updated_at": "2026-12-07T15:41:30.292604+00:00",
+   "reject_reason": null,
+   "tag": "RSI 24.8",
+   "reduce_only": false,
+   "oco_group": null
+  },
+  {
+   "id": "O00000039",
+   "symbol": "MSFT",
+   "side": "sell",
+   "quantity": "0.037147744",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "413.35",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-07T15:42:10.656739+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-MSFT-39"
+  },
+  {
+   "id": "O00000040",
+   "symbol": "BTC-USD",
+   "side": "sell",
+   "quantity": "0.00001344",
+   "order_type": "market",
+   "limit_price": null,
+   "stop_price": null,
+   "time_in_force": "gtc",
+   "status": "rejected",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-07T15:42:10.659777+00:00",
+   "updated_at": "2026-12-07T15:42:10.659813+00:00",
+   "reject_reason": "order notional 0.64 below minimum 1",
+   "tag": "reducci\u00f3n por ca\u00edda (exposici\u00f3n m\u00e1x. 79%)",
+   "reduce_only": false,
+   "oco_group": null
+  },
+  {
+   "id": "O00000041",
+   "symbol": "ETH-USD",
+   "side": "sell",
+   "quantity": "0.00043786",
+   "order_type": "market",
+   "limit_price": null,
+   "stop_price": null,
+   "time_in_force": "gtc",
+   "status": "rejected",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-07T15:42:10.659856+00:00",
+   "updated_at": "2026-12-07T15:42:10.659875+00:00",
+   "reject_reason": "order notional 0.65 below minimum 1",
+   "tag": "reducci\u00f3n por ca\u00edda (exposici\u00f3n m\u00e1x. 79%)",
+   "reduce_only": false,
+   "oco_group": null
+  },
+  {
+   "id": "O00000042",
+   "symbol": "NOW",
+   "side": "sell",
+   "quantity": "0.007126836",
+   "order_type": "market",
+   "limit_price": null,
+   "stop_price": null,
+   "time_in_force": "gtc",
+   "status": "rejected",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-07T15:42:10.659902+00:00",
+   "updated_at": "2026-12-07T15:42:10.659916+00:00",
+   "reject_reason": "order notional 0.60 below minimum 1",
+   "tag": "reducci\u00f3n por ca\u00edda (exposici\u00f3n m\u00e1x. 79%)",
+   "reduce_only": false,
+   "oco_group": null
+  },
+  {
+   "id": "O00000043",
+   "symbol": "MSFT",
+   "side": "sell",
+   "quantity": "0.001338622",
+   "order_type": "market",
+   "limit_price": null,
+   "stop_price": null,
+   "time_in_force": "gtc",
+   "status": "rejected",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-07T15:42:10.659940+00:00",
+   "updated_at": "2026-12-07T15:42:10.659953+00:00",
+   "reject_reason": "order notional 0.61 below minimum 1",
+   "tag": "reducci\u00f3n por ca\u00edda (exposici\u00f3n m\u00e1x. 79%)",
+   "reduce_only": false,
+   "oco_group": null
   }
  ],
  "open_order_ids": [
   "O00000027",
   "O00000036",
-  "O00000037"
+  "O00000037",
+  "O00000039"
  ],
- "order_id_counter": 38,
- "fill_id_counter": 20,
+ "order_id_counter": 44,
+ "fill_id_counter": 21,
  "rng_exec": {
   "bit_generator": "PCG64",
   "state": {
@@ -8765,16 +8945,16 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-07T15:22:21.486551+00:00",
+ "last_sync": "2026-12-07T15:42:10.659973+00:00",
  "bankrupt": false,
  "path_checked": {
   "BAC": "2026-11-18T21:00:00+00:00",
   "GOOGL": "2026-11-19T21:00:00+00:00",
   "SOL-USD": "2026-12-03T10:20:00+00:00",
   "XRP-USD": "2026-12-03T20:15:00+00:00",
-  "BTC-USD": "2026-12-07T15:20:00+00:00",
-  "ETH-USD": "2026-12-07T15:20:00+00:00",
+  "BTC-USD": "2026-12-07T15:40:00+00:00",
+  "ETH-USD": "2026-12-07T15:40:00+00:00",
   "XLM-USD": "2026-12-04T23:20:00+00:00",
-  "NOW": "2026-12-07T15:20:00+00:00"
+  "NOW": "2026-12-07T15:40:00+00:00"
  }
 }
