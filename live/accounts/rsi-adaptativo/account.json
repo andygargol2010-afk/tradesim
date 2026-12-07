@@ -223,7 +223,7 @@
     "opened_at": "2026-12-03T17:29:12.423629+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "104.20999908447266",
+    "mark_price": "104.195",
     "entry_order_id": "O00000102"
    },
    {
@@ -256,7 +256,7 @@
     "opened_at": "2026-12-04T15:41:36.642302+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "450.0",
+    "mark_price": "456.0350036621094",
     "entry_order_id": "O00000113"
    }
   ],
@@ -8804,6 +8804,13 @@
     "63.74971985399284600000000000000000",
     "17.35963396932575257665930",
     "17.35963396932575257665930"
+   ],
+   [
+    "2026-12-07T15:22:17.593367+00:00",
+    "81.22224480625907572097260000000000",
+    "63.74971985399284600000000000000000",
+    "17.4725249522662297209726",
+    "17.4725249522662297209726"
    ]
   ],
   "total_fees": "0.48360268",
@@ -11195,24 +11202,45 @@
    "limit_price": null,
    "stop_price": "410.65",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-04T15:41:54.928199+00:00",
+   "updated_at": "2026-12-07T15:22:17.796176+00:00",
+   "reject_reason": "exits replaced",
+   "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-MSFT-114"
+  },
+  {
+   "id": "O00000115",
+   "symbol": "MSFT",
+   "side": "sell",
+   "quantity": "0.018917029",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "415.13",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-07T15:22:17.796239+00:00",
    "updated_at": null,
    "reject_reason": null,
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
-   "oco_group": "exits-MSFT-114"
+   "oco_group": "exits-MSFT-115"
   }
  ],
  "open_order_ids": [
   "O00000112",
-  "O00000114"
+  "O00000115"
  ],
- "order_id_counter": 115,
+ "order_id_counter": 116,
  "fill_id_counter": 51,
  "rng_exec": {
   "bit_generator": "PCG64",
@@ -11223,7 +11251,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-07T14:22:00.921264+00:00",
+ "last_sync": "2026-12-07T15:22:17.593367+00:00",
  "bankrupt": false,
  "path_checked": {
   "FXI": "2026-11-05T15:40:00+00:00",
@@ -11241,9 +11269,9 @@
   "BTC-USD": "2026-12-04T23:20:00+00:00",
   "DOGE-USD": "2026-12-04T22:40:00+00:00",
   "DOT-USD": "2026-12-04T18:20:00+00:00",
-  "TIP": "2026-12-04T21:00:00+00:00",
+  "TIP": "2026-12-07T15:20:00+00:00",
   "AVAX-USD": "2026-12-04T23:20:00+00:00",
   "XLM-USD": "2026-12-04T23:20:00+00:00",
-  "MSFT": "2026-12-04T21:00:00+00:00"
+  "MSFT": "2026-12-07T15:20:00+00:00"
  }
 }
