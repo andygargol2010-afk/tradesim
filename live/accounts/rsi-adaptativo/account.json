@@ -58,7 +58,7 @@
     "opened_at": "2026-12-07T15:41:28.640628+00:00",
     "realized_pnl": "0.68305806788",
     "fees_paid": "0.00038856",
-    "mark_price": "31.31999969482422",
+    "mark_price": "31.235",
     "entry_order_id": "O00000116"
    },
    {
@@ -69,7 +69,7 @@
     "opened_at": "2026-12-07T15:41:32.735845+00:00",
     "realized_pnl": "-0.36022998118",
     "fees_paid": "0.00033910",
-    "mark_price": "46.540000915527344",
+    "mark_price": "46.185001373291016",
     "entry_order_id": "O00000120"
    },
    {
@@ -223,7 +223,7 @@
     "opened_at": "2026-12-03T17:29:12.423629+00:00",
     "realized_pnl": "0.00269260761",
     "fees_paid": "0.00003926",
-    "mark_price": "104.36000061035156",
+    "mark_price": "104.485",
     "entry_order_id": "O00000102"
    },
    {
@@ -256,7 +256,7 @@
     "opened_at": "2026-12-04T15:41:36.642302+00:00",
     "realized_pnl": "-0.00054284406",
     "fees_paid": "0.00003655",
-    "mark_price": "458.57000732421875",
+    "mark_price": "469.92010498046875",
     "entry_order_id": "O00000113"
    },
    {
@@ -267,7 +267,7 @@
     "opened_at": "2026-12-07T15:41:31.980851+00:00",
     "realized_pnl": "-0.00041688172",
     "fees_paid": "0.00003754",
-    "mark_price": "58.97999954223633",
+    "mark_price": "58.89500045776367",
     "entry_order_id": "O00000117"
    },
    {
@@ -278,7 +278,7 @@
     "opened_at": "2026-12-07T15:41:32.157384+00:00",
     "realized_pnl": "-0.00051946828",
     "fees_paid": "0.00003624",
-    "mark_price": "94.80000305175781",
+    "mark_price": "94.75",
     "entry_order_id": "O00000118"
    },
    {
@@ -289,7 +289,7 @@
     "opened_at": "2026-12-07T15:41:32.347315+00:00",
     "realized_pnl": "-0.00026817720",
     "fees_paid": "0.00003520",
-    "mark_price": "180.2100067138672",
+    "mark_price": "181.78",
     "entry_order_id": "O00000119"
    },
    {
@@ -300,7 +300,7 @@
     "opened_at": "2026-12-07T15:41:36.683695+00:00",
     "realized_pnl": "-0.00022289664",
     "fees_paid": "0.00003501",
-    "mark_price": "214.91000366210938",
+    "mark_price": "219.73500061035156",
     "entry_order_id": "O00000121"
    }
   ],
@@ -9345,6 +9345,13 @@
     "25.01563658177284600000000000000000",
     "55.982063617794529757224688",
     "55.982063617794529757224688"
+   ],
+   [
+    "2026-12-08T16:56:24.106737+00:00",
+    "81.31465699110625548632095200000000",
+    "25.01563658177284600000000000000000",
+    "56.299020409333409486320952",
+    "56.299020409333409486320952"
    ]
   ],
   "total_fees": "0.48390148",
@@ -11694,14 +11701,14 @@
    "limit_price": null,
    "stop_price": "103.26",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-04T15:07:13.636371+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-08T16:56:25.054221+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-TIP-112"
@@ -11757,14 +11764,14 @@
    "limit_price": null,
    "stop_price": "415.13",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-07T15:22:17.796239+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-08T16:56:25.055336+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-MSFT-115"
@@ -12188,19 +12195,61 @@
    "tag": "reducci\u00f3n por ca\u00edda (exposici\u00f3n m\u00e1x. 69%)",
    "reduce_only": false,
    "oco_group": null
+  },
+  {
+   "id": "O00000136",
+   "symbol": "TIP",
+   "side": "sell",
+   "quantity": "0.072073664",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "103.42",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-08T16:56:25.054288+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-TIP-136"
+  },
+  {
+   "id": "O00000137",
+   "symbol": "MSFT",
+   "side": "sell",
+   "quantity": "0.016059955",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "429.18",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-08T16:56:25.055375+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-MSFT-137"
   }
  ],
  "open_order_ids": [
-  "O00000112",
-  "O00000115",
   "O00000122",
   "O00000123",
   "O00000124",
   "O00000125",
   "O00000126",
-  "O00000127"
+  "O00000127",
+  "O00000136",
+  "O00000137"
  ],
- "order_id_counter": 136,
+ "order_id_counter": 138,
  "fill_id_counter": 65,
  "rng_exec": {
   "bit_generator": "PCG64",
@@ -12211,11 +12260,11 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-08T13:16:20.959219+00:00",
+ "last_sync": "2026-12-08T16:56:24.106737+00:00",
  "bankrupt": false,
  "path_checked": {
-  "FXI": "2026-12-07T21:00:00+00:00",
-  "BAC": "2026-12-07T21:00:00+00:00",
+  "FXI": "2026-12-08T16:55:00+00:00",
+  "BAC": "2026-12-08T16:55:00+00:00",
   "CAT": "2026-11-20T20:20:00+00:00",
   "GE": "2026-11-20T20:20:00+00:00",
   "T": "2026-12-01T19:20:00+00:00",
@@ -12229,13 +12278,13 @@
   "BTC-USD": "2026-12-04T23:20:00+00:00",
   "DOGE-USD": "2026-12-04T22:40:00+00:00",
   "DOT-USD": "2026-12-04T18:20:00+00:00",
-  "TIP": "2026-12-07T21:00:00+00:00",
+  "TIP": "2026-12-08T16:55:00+00:00",
   "AVAX-USD": "2026-12-04T23:20:00+00:00",
   "XLM-USD": "2026-12-04T23:20:00+00:00",
-  "MSFT": "2026-12-07T21:00:00+00:00",
-  "NFLX": "2026-12-07T21:00:00+00:00",
-  "ORCL": "2026-12-07T21:00:00+00:00",
-  "CRM": "2026-12-07T21:00:00+00:00",
-  "ADBE": "2026-12-07T21:00:00+00:00"
+  "MSFT": "2026-12-08T16:55:00+00:00",
+  "NFLX": "2026-12-08T16:55:00+00:00",
+  "ORCL": "2026-12-08T16:55:00+00:00",
+  "CRM": "2026-12-08T16:55:00+00:00",
+  "ADBE": "2026-12-08T16:55:00+00:00"
  }
 }

@@ -40,7 +40,7 @@
  },
  "portfolio": {
   "initial_cash": "100",
-  "cash": "2.024901026530000000000000000000000",
+  "cash": "3.054863404200000000000000000000000",
   "margin": {
    "max_leverage": "1",
    "maintenance_margin": "0.25",
@@ -58,7 +58,7 @@
     "opened_at": "2026-10-26T16:03:47.613000+00:00",
     "realized_pnl": "0",
     "fees_paid": "0.01135466",
-    "mark_price": "47452.865000000005",
+    "mark_price": "46255.955",
     "entry_order_id": "O00000001"
    },
    {
@@ -69,7 +69,7 @@
     "opened_at": "2026-10-26T16:03:22.931330+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "58.029998779296875",
+    "mark_price": "58.130001068115234",
     "entry_order_id": "O00000002"
    },
    {
@@ -80,7 +80,7 @@
     "opened_at": "2026-10-26T16:03:47.433000+00:00",
     "realized_pnl": "0",
     "fees_paid": "0.00375197",
-    "mark_price": "1445.3049999999998",
+    "mark_price": "1408.4050000000002",
     "entry_order_id": "O00000003"
    },
    {
@@ -91,7 +91,7 @@
     "opened_at": "2026-10-26T16:03:21.937243+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "346.3800048828125",
+    "mark_price": "345.3500061035156",
     "entry_order_id": "O00000004"
    },
    {
@@ -102,7 +102,7 @@
     "opened_at": "2026-10-26T16:03:35.398931+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "96.33999633789062",
+    "mark_price": "96.5199966430664",
     "entry_order_id": "O00000005"
    },
    {
@@ -113,7 +113,7 @@
     "opened_at": "2026-10-26T16:03:44.427424+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "143.0500030517578",
+    "mark_price": "144.35000610351562",
     "entry_order_id": "O00000006"
    },
    {
@@ -124,7 +124,7 @@
     "opened_at": "2026-10-26T16:03:40.519357+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "678.1199951171875",
+    "mark_price": "663.030029296875",
     "entry_order_id": "O00000007"
    },
    {
@@ -135,18 +135,18 @@
     "opened_at": "2026-10-26T16:03:20.980282+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "644.1599731445312",
+    "mark_price": "646.9155883789062",
     "entry_order_id": "O00000008"
    },
    {
     "symbol": "SPY",
-    "quantity": "0.031762939",
+    "quantity": "0.030336220",
     "avg_price": "758.8956183059760307445101349091153",
     "open_fees": "0",
     "opened_at": "2026-10-26T16:03:20.681411+00:00",
-    "realized_pnl": "-0.42628481678",
-    "fees_paid": "0.00017433",
-    "mark_price": "721.1400146484375",
+    "realized_pnl": "-0.4790243667638838166077767551673981",
+    "fees_paid": "0.00020320",
+    "mark_price": "721.9827270507812",
     "entry_order_id": "O00000009"
    },
    {
@@ -157,7 +157,7 @@
     "opened_at": "2026-10-26T16:03:22.576094+00:00",
     "realized_pnl": "-0.01186143644",
     "fees_paid": "0.00010285",
-    "mark_price": "80.62999725341797",
+    "mark_price": "80.8499984741211",
     "entry_order_id": "O00000010"
    },
    {
@@ -168,7 +168,7 @@
     "opened_at": "2026-10-26T16:03:33.009833+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "162.14999389648438",
+    "mark_price": "162.8350067138672",
     "entry_order_id": "O00000011"
    }
   ],
@@ -466,6 +466,20 @@
     "slippage_cost": "0.00037196",
     "realized_pnl": "0",
     "timestamp": "2026-12-04T15:41:47.874000+00:00"
+   },
+   {
+    "id": "F00000022",
+    "order_id": "O00000122",
+    "symbol": "SPY",
+    "side": "sell",
+    "quantity": "0.001426719",
+    "price": "721.93",
+    "notional": "1.02999125",
+    "fee": "0.00002887",
+    "liquidity": "taker",
+    "slippage_cost": "0.00007523",
+    "realized_pnl": "-0.052739549984",
+    "timestamp": "2026-12-08T16:55:57.096729+00:00"
    }
   ],
   "closed_trades": [
@@ -566,6 +580,20 @@
     "closed_at": "2026-11-23T14:59:05.657851+00:00",
     "entry_order_id": "O00000010",
     "exit_order_id": "O00000065"
+   },
+   {
+    "symbol": "SPY",
+    "direction": "long",
+    "quantity": "0.001426719",
+    "entry_price": "758.895618305976",
+    "exit_price": "721.93",
+    "pnl": "-0.052768419984",
+    "fees": "0.00002887",
+    "return_pct": -0.048736417305414344,
+    "opened_at": "2026-10-26T16:03:20.681411+00:00",
+    "closed_at": "2026-12-08T16:55:57.096729+00:00",
+    "entry_order_id": "O00000009",
+    "exit_order_id": "O00000122"
    }
   ],
   "equity_curve": [
@@ -7981,10 +8009,17 @@
     "2.024901026530000000000000000000000",
     "89.987854442957522872456100",
     "89.987854442957522872456100"
+   ],
+   [
+    "2026-12-08T16:56:29.375989+00:00",
+    "92.00204047000728114017686800000000",
+    "3.054863404200000000000000000000000",
+    "88.947177065807281140176868",
+    "88.947177065807281140176868"
    ]
   ],
-  "total_fees": "0.01538381",
-  "total_slippage": "0.00990733",
+  "total_fees": "0.01541268",
+  "total_slippage": "0.00998256",
   "total_financing": "0E-48",
   "peak_equity": "101.0950685387844744474423700000000",
   "max_drawdown": "0.1166614582141153079013706692994384"
@@ -10540,13 +10575,13 @@
    "limit_price": null,
    "stop_price": null,
    "time_in_force": "gtc",
-   "status": "new",
-   "filled_quantity": "0",
-   "avg_fill_price": "0",
-   "fees_paid": "0",
+   "status": "filled",
+   "filled_quantity": "0.001426719",
+   "avg_fill_price": "721.93",
+   "fees_paid": "0.00002887",
    "triggered": false,
    "created_at": "2026-12-08T04:38:20.169209+00:00",
-   "updated_at": null,
+   "updated_at": "2026-12-08T16:55:57.096729+00:00",
    "reject_reason": null,
    "tag": "reducci\u00f3n por ca\u00edda (exposici\u00f3n m\u00e1x. 93%)",
    "reduce_only": false,
@@ -10595,11 +10630,9 @@
    "oco_group": null
   }
  ],
- "open_order_ids": [
-  "O00000122"
- ],
+ "open_order_ids": [],
  "order_id_counter": 125,
- "fill_id_counter": 22,
+ "fill_id_counter": 23,
  "rng_exec": {
   "bit_generator": "PCG64",
   "state": {
@@ -10609,7 +10642,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-08T13:16:32.710063+00:00",
+ "last_sync": "2026-12-08T16:56:29.375989+00:00",
  "bankrupt": false,
  "path_checked": {}
 }
