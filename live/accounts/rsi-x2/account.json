@@ -102,7 +102,7 @@
     "opened_at": "2026-12-05T22:28:33.921000+00:00",
     "realized_pnl": "-5.035962244",
     "fees_paid": "0.21560151",
-    "mark_price": "48069.785",
+    "mark_price": "47213.205",
     "entry_order_id": "O00000028"
    },
    {
@@ -113,7 +113,7 @@
     "opened_at": "2026-12-05T22:28:33.914000+00:00",
     "realized_pnl": "-2.3746353344",
     "fees_paid": "0.13106083",
-    "mark_price": "1470.06",
+    "mark_price": "1439.4450000000002",
     "entry_order_id": "O00000029"
    },
    {
@@ -135,7 +135,7 @@
     "opened_at": "2026-12-04T15:41:43.580297+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "83.73999786376953",
+    "mark_price": "83.49",
     "entry_order_id": "O00000026"
    },
    {
@@ -146,7 +146,7 @@
     "opened_at": "2026-12-07T15:41:30.292604+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "452.5899963378906",
+    "mark_price": "458.57",
     "entry_order_id": "O00000038"
    }
   ],
@@ -8043,6 +8043,13 @@
     "15.17284052356923400000000000000000",
     "69.17676153092831150719335",
     "69.17676153092831150719335"
+   ],
+   [
+    "2026-12-08T02:16:44.987994+00:00",
+    "83.83062267279923643020800000000000",
+    "15.17284052356923400000000000000000",
+    "68.657782149230002430208",
+    "68.657782149230002430208"
    ]
   ],
   "total_fees": "0.61967648",
@@ -8859,14 +8866,14 @@
    "limit_price": null,
    "stop_price": "413.35",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-07T15:42:10.656739+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-08T02:16:45.775861+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-MSFT-39"
@@ -8954,15 +8961,36 @@
    "tag": "reducci\u00f3n por ca\u00edda (exposici\u00f3n m\u00e1x. 79%)",
    "reduce_only": false,
    "oco_group": null
+  },
+  {
+   "id": "O00000044",
+   "symbol": "MSFT",
+   "side": "sell",
+   "quantity": "0.037147744",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "417.66",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-08T02:16:45.775913+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-MSFT-44"
   }
  ],
  "open_order_ids": [
   "O00000027",
   "O00000036",
   "O00000037",
-  "O00000039"
+  "O00000044"
  ],
- "order_id_counter": 44,
+ "order_id_counter": 45,
  "fill_id_counter": 21,
  "rng_exec": {
   "bit_generator": "PCG64",
@@ -8973,17 +9001,17 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-07T18:22:13.629287+00:00",
+ "last_sync": "2026-12-08T02:16:44.987994+00:00",
  "bankrupt": false,
  "path_checked": {
   "BAC": "2026-11-18T21:00:00+00:00",
   "GOOGL": "2026-11-19T21:00:00+00:00",
   "SOL-USD": "2026-12-03T10:20:00+00:00",
   "XRP-USD": "2026-12-03T20:15:00+00:00",
-  "BTC-USD": "2026-12-07T18:20:00+00:00",
-  "ETH-USD": "2026-12-07T18:20:00+00:00",
+  "BTC-USD": "2026-12-08T02:15:00+00:00",
+  "ETH-USD": "2026-12-08T02:15:00+00:00",
   "XLM-USD": "2026-12-04T23:20:00+00:00",
-  "NOW": "2026-12-07T18:20:00+00:00",
-  "MSFT": "2026-12-07T18:20:00+00:00"
+  "NOW": "2026-12-07T21:00:00+00:00",
+  "MSFT": "2026-12-07T21:00:00+00:00"
  }
 }
