@@ -1,7 +1,8 @@
 {
- "started_at": "2026-12-08T07:20:31.321773+00:00",
+ "started_at": "2026-12-08T08:20:50.298623+00:00",
  "errors": {
-  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/"
+  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/",
+  "news:google:growth": "https://news.google.com/rss/search?q=US+GDP+OR+recession+OR+ISM+OR+%22retail+sales%22+when%3A2d&hl=en-US&gl=US&ceid=US:en: HTTP 429 for https://news.google.com/rss/search?q=US+GDP+OR+recession+OR+ISM+"
  },
  "llm": "local",
  "engines": [
@@ -15,13 +16,13 @@
   "researched_at": null
  },
  "news_engines": {
-  "local": 62
+  "local": 71
  },
  "news": {
-  "fetched": 1621,
-  "new": 37,
-  "stored": 9361,
-  "triaged": 37,
+  "fetched": 1566,
+  "new": 46,
+  "stored": 9348,
+  "triaged": 46,
   "deep_analyses": 25,
   "untriaged_backlog": 0
  },
@@ -32,7 +33,7 @@
   "by_model": {},
   "cost_usd_estimate": 0.0
  },
- "duration_s": 61.9,
+ "duration_s": 39.8,
  "llm_usage_total": {
   "by_model": {},
   "cost_usd_estimate": 0.0
