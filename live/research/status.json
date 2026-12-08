@@ -1,7 +1,8 @@
 {
- "started_at": "2026-12-08T21:20:33.069616+00:00",
+ "started_at": "2026-12-08T22:20:35.594318+00:00",
  "errors": {
-  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/"
+  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/",
+  "news:google:inflation": "https://news.google.com/rss/search?q=CPI+OR+PCE+OR+inflation+report+United+States+when%3A2d&hl=en-US&gl=US&ceid=US:en: HTTP 429 for https://news.google.com/rss/search?q=CPI+OR+PCE+OR+inflation+report+"
  },
  "llm": "local",
  "engines": [
@@ -15,13 +16,13 @@
   "researched_at": null
  },
  "news_engines": {
-  "local": 127
+  "local": 112
  },
  "news": {
-  "fetched": 1819,
-  "new": 102,
-  "stored": 9639,
-  "triaged": 102,
+  "fetched": 1784,
+  "new": 87,
+  "stored": 9651,
+  "triaged": 87,
   "deep_analyses": 25,
   "untriaged_backlog": 0
  },
@@ -32,7 +33,7 @@
   "by_model": {},
   "cost_usd_estimate": 0.0
  },
- "duration_s": 61.8,
+ "duration_s": 61.4,
  "llm_usage_total": {
   "by_model": {},
   "cost_usd_estimate": 0.0

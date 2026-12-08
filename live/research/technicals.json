@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T21:20:33.069616+00:00",
+ "generated_at": "2026-12-08T22:20:35.594318+00:00",
  "symbols": {
   "SPY": {
    "symbol": "SPY",
@@ -56,7 +56,7 @@
     "dist_sma200_pct": -1.16,
     "high_52w": 781.62,
     "low_52w": 626.11,
-    "volume_ratio_20": 0.56
+    "volume_ratio_20": 0.57
    },
    "patterns": []
   },
@@ -115,14 +115,14 @@
     "dist_sma200_pct": -5.12,
     "high_52w": 762.86,
     "low_52w": 554.41,
-    "volume_ratio_20": 0.57
+    "volume_ratio_20": 0.59
    },
    "patterns": []
   },
   "IWM": {
    "symbol": "IWM",
    "as_of": "2026-12-08T00:00:00+00:00",
-   "close": 270.47,
+   "close": 270.49,
    "score": -0.095,
    "trend": {
     "direction": "bearish",
@@ -166,7 +166,7 @@
     }
    ],
    "indicators": {
-    "rsi_14": 45.4,
+    "rsi_14": 45.5,
     "atr_pct": 1.81,
     "sma_20": 272.43,
     "sma_50": 275.69,
@@ -174,7 +174,7 @@
     "dist_sma200_pct": -3.14,
     "high_52w": 304.39,
     "low_52w": 237.5,
-    "volume_ratio_20": 0.78
+    "volume_ratio_20": 0.79
    },
    "patterns": []
   },
@@ -293,7 +293,7 @@
     "dist_sma200_pct": -13.61,
     "high_52w": 509.7,
     "low_52w": 313.96,
-    "volume_ratio_20": 0.54
+    "volume_ratio_20": 0.55
    },
    "patterns": [
     {
@@ -373,7 +373,7 @@
     "dist_sma200_pct": -31.29,
     "high_52w": 109.83,
     "low_52w": 34.48,
-    "volume_ratio_20": 0.5
+    "volume_ratio_20": 0.51
    },
    "patterns": [
     {
@@ -458,7 +458,7 @@
     "dist_sma200_pct": -2.38,
     "high_52w": 87.764,
     "low_52w": 76.11,
-    "volume_ratio_20": 0.62
+    "volume_ratio_20": 0.63
    },
    "patterns": [
     {
@@ -580,7 +580,7 @@
   "XLE": {
    "symbol": "XLE",
    "as_of": "2026-12-08T00:00:00+00:00",
-   "close": 62.67,
+   "close": 62.66,
    "score": 0.0,
    "trend": {
     "direction": "neutral",
@@ -624,17 +624,27 @@
     }
    ],
    "indicators": {
-    "rsi_14": 47.8,
+    "rsi_14": 47.7,
     "atr_pct": 2.06,
     "sma_20": 62.367,
-    "sma_50": 64.419,
+    "sma_50": 64.418,
     "sma_200": 59.71,
-    "dist_sma200_pct": 4.96,
+    "dist_sma200_pct": 4.94,
     "high_52w": 70.15,
     "low_52w": 42.557,
     "volume_ratio_20": 0.66
    },
    "patterns": [
+    {
+     "name": "doji",
+     "kind": "candlestick",
+     "direction": "neutral",
+     "strength": 0.3,
+     "bars_ago": 0,
+     "status": "confirmed",
+     "levels": {},
+     "note": "open ~ close: indecision"
+    },
     {
      "name": "doji",
      "kind": "candlestick",
@@ -650,7 +660,7 @@
   "XLF": {
    "symbol": "XLF",
    "as_of": "2026-12-08T00:00:00+00:00",
-   "close": 56.36,
+   "close": 56.37,
    "score": 0.091,
    "trend": {
     "direction": "bullish",
@@ -694,12 +704,12 @@
     }
    ],
    "indicators": {
-    "rsi_14": 47.9,
+    "rsi_14": 48.0,
     "atr_pct": 1.61,
     "sma_20": 56.882,
     "sma_50": 56.105,
-    "sma_200": 54.003,
-    "dist_sma200_pct": 4.36,
+    "sma_200": 54.004,
+    "dist_sma200_pct": 4.38,
     "high_52w": 60.04,
     "low_52w": 47.336,
     "volume_ratio_20": 0.92
@@ -767,7 +777,7 @@
     "dist_sma200_pct": -1.14,
     "high_52w": 95.151,
     "low_52w": 88.34,
-    "volume_ratio_20": 0.74
+    "volume_ratio_20": 0.77
    },
    "patterns": [
     {
@@ -824,7 +834,7 @@
     {
      "price": 78.143,
      "touches": 12,
-     "bars_since_touch": 54
+     "bars_since_touch": 55
     },
     {
      "price": 78.772,
@@ -1414,7 +1424,7 @@
     "dist_sma200_pct": -0.36,
     "high_52w": 47.061,
     "low_52w": 39.03,
-    "volume_ratio_20": 1.21
+    "volume_ratio_20": 1.22
    },
    "patterns": [
     {
@@ -1479,7 +1489,7 @@
     "dist_sma200_pct": 2.02,
     "high_52w": 100.92,
     "low_52w": 85.061,
-    "volume_ratio_20": 1.15
+    "volume_ratio_20": 1.37
    },
    "patterns": [
     {
@@ -1639,7 +1649,7 @@
     "dist_sma200_pct": 15.15,
     "high_52w": 360.83,
     "low_52w": 242.57,
-    "volume_ratio_20": 0.88
+    "volume_ratio_20": 0.89
    },
    "patterns": [
     {
@@ -1757,7 +1767,7 @@
     "dist_sma200_pct": 6.84,
     "high_52w": 558.07,
     "low_52w": 347.87,
-    "volume_ratio_20": 0.96
+    "volume_ratio_20": 0.97
    },
    "patterns": [
     {
@@ -2000,7 +2010,7 @@
     "dist_sma200_pct": -15.08,
     "high_52w": 407.79,
     "low_52w": 262.53,
-    "volume_ratio_20": 0.81
+    "volume_ratio_20": 0.82
    },
    "patterns": [
     {
@@ -2145,7 +2155,7 @@
     "dist_sma200_pct": -4.22,
     "high_52w": 498.83,
     "low_52w": 297.38,
-    "volume_ratio_20": 1.18
+    "volume_ratio_20": 1.19
    },
    "patterns": [
     {
@@ -2239,7 +2249,7 @@
     "dist_sma200_pct": -14.79,
     "high_52w": 493.32,
     "low_52w": 278.0,
-    "volume_ratio_20": 0.75
+    "volume_ratio_20": 0.76
    },
    "patterns": [
     {
@@ -2329,7 +2339,7 @@
     "dist_sma200_pct": -5.35,
     "high_52w": 658.52,
     "low_52w": 188.22,
-    "volume_ratio_20": 0.46
+    "volume_ratio_20": 0.47
    },
    "patterns": [
     {
@@ -2423,7 +2433,7 @@
     "dist_sma200_pct": -24.63,
     "high_52w": 108.95,
     "low_52w": 56.56,
-    "volume_ratio_20": 0.78
+    "volume_ratio_20": 0.79
    },
    "patterns": [
     {
@@ -2497,7 +2507,7 @@
     "dist_sma200_pct": -35.05,
     "high_52w": 248.46,
     "low_52w": 92.27,
-    "volume_ratio_20": 1.09
+    "volume_ratio_20": 1.1
    },
    "patterns": [
     {
@@ -2647,7 +2657,7 @@
     "dist_sma200_pct": -3.74,
     "high_52w": 364.68,
     "low_52w": 275.06,
-    "volume_ratio_20": 1.5
+    "volume_ratio_20": 1.51
    },
    "patterns": []
   },
@@ -2696,7 +2706,7 @@
     "dist_sma200_pct": -13.42,
     "high_52w": 64.462,
     "low_52w": 45.341,
-    "volume_ratio_20": 1.58
+    "volume_ratio_20": 1.59
    },
    "patterns": [
     {
@@ -2776,7 +2786,7 @@
     "dist_sma200_pct": -14.1,
     "high_52w": 1141.6,
     "low_52w": 768.19,
-    "volume_ratio_20": 1.05
+    "volume_ratio_20": 1.09
    },
    "patterns": [
     {
@@ -3016,7 +3026,7 @@
     "dist_sma200_pct": 4.56,
     "high_52w": 187.32,
     "low_52w": 111.65,
-    "volume_ratio_20": 0.64
+    "volume_ratio_20": 0.68
    },
    "patterns": [
     {
@@ -3091,7 +3101,7 @@
     "dist_sma200_pct": 8.85,
     "high_52w": 234.53,
     "low_52w": 141.34,
-    "volume_ratio_20": 0.51
+    "volume_ratio_20": 0.67
    },
    "patterns": [
     {
@@ -3343,7 +3353,7 @@
     "dist_sma200_pct": 25.42,
     "high_52w": 1475.2,
     "low_52w": 846.81,
-    "volume_ratio_20": 0.73
+    "volume_ratio_20": 0.79
    },
    "patterns": [
     {
@@ -3418,7 +3428,7 @@
     "dist_sma200_pct": 8.8,
     "high_52w": 30.988,
     "low_52w": 22.88,
-    "volume_ratio_20": 0.81
+    "volume_ratio_20": 0.85
    },
    "patterns": [
     {
@@ -3518,7 +3528,7 @@
     "dist_sma200_pct": 18.51,
     "high_52w": 178.24,
     "low_52w": 133.74,
-    "volume_ratio_20": 0.7
+    "volume_ratio_20": 0.73
    },
    "patterns": [
     {
@@ -3613,7 +3623,7 @@
     "dist_sma200_pct": 15.8,
     "high_52w": 100.0,
     "low_52w": 65.624,
-    "volume_ratio_20": 0.75
+    "volume_ratio_20": 0.77
    },
    "patterns": [
     {
@@ -3752,7 +3762,7 @@
     "dist_sma200_pct": 6.37,
     "high_52w": 134.84,
     "low_52w": 102.15,
-    "volume_ratio_20": 0.7
+    "volume_ratio_20": 0.73
    },
    "patterns": [
     {
@@ -3826,7 +3836,7 @@
     "dist_sma200_pct": 13.51,
     "high_52w": 1118.4,
     "low_52w": 816.18,
-    "volume_ratio_20": 0.62
+    "volume_ratio_20": 0.63
    },
    "patterns": []
   },
@@ -3983,7 +3993,7 @@
     "dist_sma200_pct": 3.5,
     "high_52w": 332.86,
     "low_52w": 227.61,
-    "volume_ratio_20": 0.56
+    "volume_ratio_20": 0.57
    },
    "patterns": [
     {
@@ -4071,7 +4081,7 @@
     "dist_sma200_pct": -28.78,
     "high_52w": 1068.9,
     "low_52w": 508.11,
-    "volume_ratio_20": 0.71
+    "volume_ratio_20": 0.73
    },
    "patterns": [
     {
@@ -4678,7 +4688,7 @@
     "dist_sma200_pct": 3.24,
     "high_52w": 330.71,
     "low_52w": 169.74,
-    "volume_ratio_20": 0.64
+    "volume_ratio_20": 0.65
    },
    "patterns": [
     {
@@ -4748,7 +4758,7 @@
     "dist_sma200_pct": -15.57,
     "high_52w": 1254.6,
     "low_52w": 221.44,
-    "volume_ratio_20": 0.68
+    "volume_ratio_20": 0.69
    },
    "patterns": [
     {
@@ -4818,7 +4828,7 @@
     "dist_sma200_pct": -23.35,
     "high_52w": 175.0,
     "low_52w": 81.24,
-    "volume_ratio_20": 0.87
+    "volume_ratio_20": 0.89
    },
    "patterns": [
     {
@@ -5015,7 +5025,7 @@
     "dist_sma200_pct": 26.8,
     "high_52w": 133.76,
     "low_52w": 91.489,
-    "volume_ratio_20": 0.78
+    "volume_ratio_20": 1.02
    },
    "patterns": [
     {
@@ -5085,7 +5095,7 @@
     "dist_sma200_pct": -17.42,
     "high_52w": 66.599,
     "low_52w": 31.609,
-    "volume_ratio_20": 0.78
+    "volume_ratio_20": 0.8
    },
    "patterns": []
   },
@@ -5134,7 +5144,7 @@
     "dist_sma200_pct": 8.14,
     "high_52w": 112.12,
     "low_52w": 80.035,
-    "volume_ratio_20": 0.66
+    "volume_ratio_20": 0.67
    },
    "patterns": [
     {
@@ -5312,7 +5322,7 @@
     "dist_sma200_pct": -3.09,
     "high_52w": 95.61,
     "low_52w": 71.938,
-    "volume_ratio_20": 1.07
+    "volume_ratio_20": 1.09
    },
    "patterns": []
   },
@@ -5371,7 +5381,7 @@
     "dist_sma200_pct": -12.44,
     "high_52w": 229.58,
     "low_52w": 150.24,
-    "volume_ratio_20": 0.8
+    "volume_ratio_20": 0.88
    },
    "patterns": [
     {
@@ -5436,7 +5446,7 @@
     "dist_sma200_pct": 6.37,
     "high_52w": 1242.1,
     "low_52w": 907.59,
-    "volume_ratio_20": 0.74
+    "volume_ratio_20": 0.75
    },
    "patterns": [
     {
@@ -5521,7 +5531,7 @@
     "dist_sma200_pct": -3.18,
     "high_52w": 383.18,
     "low_52w": 288.37,
-    "volume_ratio_20": 0.94
+    "volume_ratio_20": 0.96
    },
    "patterns": [
     {
@@ -5620,7 +5630,7 @@
     "dist_sma200_pct": 11.1,
     "high_52w": 156.0,
     "low_52w": 93.32,
-    "volume_ratio_20": 0.53
+    "volume_ratio_20": 0.86
    },
    "patterns": [
     {
@@ -5682,7 +5692,7 @@
     "dist_sma200_pct": 19.35,
     "high_52w": 302.98,
     "low_52w": 188.25,
-    "volume_ratio_20": 0.91
+    "volume_ratio_20": 0.93
    },
    "patterns": [
     {
@@ -5742,7 +5752,7 @@
     "dist_sma200_pct": 25.86,
     "high_52w": 727.56,
     "low_52w": 434.5,
-    "volume_ratio_20": 0.79
+    "volume_ratio_20": 0.8
    },
    "patterns": [
     {
@@ -5858,7 +5868,7 @@
     "dist_sma200_pct": 7.53,
     "high_52w": 126.5,
     "low_52w": 80.892,
-    "volume_ratio_20": 1.04
+    "volume_ratio_20": 1.09
    },
    "patterns": [
     {
@@ -6130,7 +6140,7 @@
    "symbol": "HON",
    "as_of": "2026-12-08T00:00:00+00:00",
    "close": 231.7,
-   "score": 0.015,
+   "score": -0.182,
    "trend": {
     "direction": "bullish",
     "change_pct": 12.58,
@@ -6181,9 +6191,19 @@
     "dist_sma200_pct": 2.04,
     "high_52w": 257.28,
     "low_52w": 195.85,
-    "volume_ratio_20": 0.6
+    "volume_ratio_20": 0.61
    },
    "patterns": [
+    {
+     "name": "hanging_man",
+     "kind": "candlestick",
+     "direction": "bearish",
+     "strength": 0.4,
+     "bars_ago": 0,
+     "status": "confirmed",
+     "levels": {},
+     "note": "hammer shape after a rally: selling appeared intraday"
+    },
     {
      "name": "bearish_engulfing",
      "kind": "candlestick",
@@ -6261,7 +6281,7 @@
     "dist_sma200_pct": 3.32,
     "high_52w": 388.25,
     "low_52w": 268.17,
-    "volume_ratio_20": 0.91
+    "volume_ratio_20": 0.92
    },
    "patterns": [
     {
@@ -6439,7 +6459,7 @@
     "dist_sma200_pct": 11.46,
     "high_52w": 679.24,
     "low_52w": 440.83,
-    "volume_ratio_20": 0.59
+    "volume_ratio_20": 0.6
    },
    "patterns": [
     {
@@ -6582,7 +6602,7 @@
     "dist_sma200_pct": -4.91,
     "high_52w": 28.429,
     "low_52w": 19.408,
-    "volume_ratio_20": 1.62
+    "volume_ratio_20": 1.79
    },
    "patterns": [
     {
@@ -6654,7 +6674,7 @@
     "dist_sma200_pct": 4.04,
     "high_52w": 544.73,
     "low_52w": 382.82,
-    "volume_ratio_20": 0.64
+    "volume_ratio_20": 0.65
    },
    "patterns": [
     {
