@@ -58,7 +58,7 @@
     "opened_at": "2026-12-09T01:27:27.175000+00:00",
     "realized_pnl": "-0.06138343116",
     "fees_paid": "0.14075949",
-    "mark_price": "7.4295",
+    "mark_price": "7.6455",
     "entry_order_id": "O00000017"
    },
    {
@@ -102,7 +102,7 @@
     "opened_at": "2026-12-09T01:27:46.873000+00:00",
     "realized_pnl": "0",
     "fees_paid": "0.02379086",
-    "mark_price": "0.5292",
+    "mark_price": "0.54025",
     "entry_order_id": "O00000016"
    }
   ],
@@ -7873,6 +7873,13 @@
     "71.35257096607600000000000000000000",
     "24.57805046520600",
     "24.57805046520600"
+   ],
+   [
+    "2026-12-09T14:56:40.723224+00:00",
+    "96.56596399694100000000000000000000",
+    "71.35257096607600000000000000000000",
+    "25.21339303086500",
+    "25.21339303086500"
    ]
   ],
   "total_fees": "0.26500821",
@@ -8269,14 +8276,14 @@
    "limit_price": null,
    "stop_price": "0.398511",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-09T01:28:18.894368+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-09T14:56:40.994760+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-DOT-USD-19"
@@ -8290,24 +8297,66 @@
    "limit_price": null,
    "stop_price": "6.00504",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-09T13:22:32.480422+00:00",
+   "updated_at": "2026-12-09T14:56:40.993187+00:00",
+   "reject_reason": "exits replaced",
+   "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-LINK-USD-20"
+  },
+  {
+   "id": "O00000021",
+   "symbol": "LINK-USD",
+   "side": "sell",
+   "quantity": "2.00662434",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "6.17704",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-09T14:56:40.993229+00:00",
    "updated_at": null,
    "reject_reason": null,
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
-   "oco_group": "exits-LINK-USD-20"
+   "oco_group": "exits-LINK-USD-21"
+  },
+  {
+   "id": "O00000022",
+   "symbol": "DOT-USD",
+   "side": "sell",
+   "quantity": "18.27255278",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "0.417911",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-09T14:56:40.994799+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-DOT-USD-22"
   }
  ],
  "open_order_ids": [
-  "O00000019",
-  "O00000020"
+  "O00000021",
+  "O00000022"
  ],
- "order_id_counter": 21,
+ "order_id_counter": 23,
  "fill_id_counter": 12,
  "rng_exec": {
   "bit_generator": "PCG64",
@@ -8318,13 +8367,13 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-09T14:22:14.171159+00:00",
+ "last_sync": "2026-12-09T14:56:40.723224+00:00",
  "bankrupt": false,
  "path_checked": {
-  "LINK-USD": "2026-12-09T14:20:00+00:00",
+  "LINK-USD": "2026-12-09T14:55:00+00:00",
   "NVDA": "2026-11-20T20:20:00+00:00",
   "UNI-USD": "2026-11-18T22:40:00+00:00",
   "AVAX-USD": "2026-11-18T22:40:00+00:00",
-  "DOT-USD": "2026-12-09T14:20:00+00:00"
+  "DOT-USD": "2026-12-09T14:55:00+00:00"
  }
 }
