@@ -1,118 +1,10 @@
 {
- "generated_at": "2026-12-09T04:20:51.215129+00:00",
+ "generated_at": "2026-12-09T05:20:44.661377+00:00",
  "window": [
-  "2026-12-01",
-  "2027-01-07"
+  "2026-12-02",
+  "2027-01-08"
  ],
  "events": [
-  {
-   "date": "2026-12-01",
-   "title": "ISM Manufacturing PMI",
-   "category": "growth",
-   "importance": "medium",
-   "country": "US",
-   "when": "2026-12-01T15:00:00+00:00",
-   "symbols": [
-    "*all"
-   ],
-   "forecast": "55.0",
-   "previous": "55.5",
-   "actual": null,
-   "confirmed": true,
-   "source": "forexfactory",
-   "notes": "",
-   "id": "507df0096e52"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "JOLTS Job Openings",
-   "category": "employment",
-   "importance": "medium",
-   "country": "US",
-   "when": "2026-12-01T15:00:00+00:00",
-   "symbols": [
-    "*all"
-   ],
-   "forecast": "7.44M",
-   "previous": "7.52M",
-   "actual": null,
-   "confirmed": true,
-   "source": "forexfactory",
-   "notes": "",
-   "id": "c5da399b9356"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "KO ex-dividend date",
-   "category": "dividend",
-   "importance": "low",
-   "country": "US",
-   "when": null,
-   "symbols": [
-    "KO"
-   ],
-   "forecast": null,
-   "previous": null,
-   "actual": null,
-   "confirmed": true,
-   "source": "yahoo",
-   "notes": "buyers from this date do not receive the next dividend",
-   "id": "5b6173bdecde"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "MCD ex-dividend date",
-   "category": "dividend",
-   "importance": "low",
-   "country": "US",
-   "when": null,
-   "symbols": [
-    "MCD"
-   ],
-   "forecast": null,
-   "previous": null,
-   "actual": null,
-   "confirmed": true,
-   "source": "yahoo",
-   "notes": "buyers from this date do not receive the next dividend",
-   "id": "542a99ed83b4"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "NKE ex-dividend date",
-   "category": "dividend",
-   "importance": "low",
-   "country": "US",
-   "when": null,
-   "symbols": [
-    "NKE"
-   ],
-   "forecast": null,
-   "previous": null,
-   "actual": null,
-   "confirmed": true,
-   "source": "yahoo",
-   "notes": "buyers from this date do not receive the next dividend",
-   "id": "2f73d494fbb3"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "LMT ex-dividend date",
-   "category": "dividend",
-   "importance": "low",
-   "country": "US",
-   "when": null,
-   "symbols": [
-    "LMT"
-   ],
-   "forecast": null,
-   "previous": null,
-   "actual": null,
-   "confirmed": true,
-   "source": "yahoo",
-   "notes": "buyers from this date do not receive the next dividend",
-   "id": "7bf62286be8a"
-  },
   {
    "date": "2026-12-02",
    "title": "NVDA ex-dividend date",
@@ -1290,12 +1182,66 @@
    "source": "rules",
    "notes": "published every Thursday",
    "id": "7358c966b642"
+  },
+  {
+   "date": "2027-01-08",
+   "title": "UMich consumer sentiment (preliminary)",
+   "category": "consumer",
+   "importance": "low",
+   "country": "US",
+   "when": "2027-01-08T15:00:00+00:00",
+   "symbols": [
+    "*equities"
+   ],
+   "forecast": null,
+   "previous": null,
+   "actual": null,
+   "confirmed": false,
+   "source": "rules",
+   "notes": "estimated date (BLS/BEA usual schedule); confirmed when the week's calendar lists it",
+   "id": "42a97d9df111"
+  },
+  {
+   "date": "2027-01-08",
+   "title": "MA ex-dividend date",
+   "category": "dividend",
+   "importance": "low",
+   "country": "US",
+   "when": null,
+   "symbols": [
+    "MA"
+   ],
+   "forecast": null,
+   "previous": null,
+   "actual": null,
+   "confirmed": true,
+   "source": "yahoo",
+   "notes": "buyers from this date do not receive the next dividend",
+   "id": "b3fe2d426952"
+  },
+  {
+   "date": "2027-01-08",
+   "title": "AXP ex-dividend date",
+   "category": "dividend",
+   "importance": "low",
+   "country": "US",
+   "when": null,
+   "symbols": [
+    "AXP"
+   ],
+   "forecast": null,
+   "previous": null,
+   "actual": null,
+   "confirmed": true,
+   "source": "yahoo",
+   "notes": "buyers from this date do not receive the next dividend",
+   "id": "81bfcf5cb53c"
   }
  ],
  "sources": {
   "fomc": "federalreserve.gov",
   "forexfactory": "13 events this week",
-  "companies": "29 earnings/dividend events"
+  "companies": "27 earnings/dividend events"
  },
  "errors": {},
  "researched_at": null
