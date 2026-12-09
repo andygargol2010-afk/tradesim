@@ -58,7 +58,7 @@
     "opened_at": "2026-12-09T01:27:27.175000+00:00",
     "realized_pnl": "-0.04384950365",
     "fees_paid": "0.08988240",
-    "mark_price": "7.324",
+    "mark_price": "7.4725",
     "entry_order_id": "O00000014"
    },
    {
@@ -7851,6 +7851,13 @@
     "91.61920429649000000000000000000000",
     "6.18587903684000",
     "6.18587903684000"
+   ],
+   [
+    "2026-12-09T13:22:25.634804+00:00",
+    "97.93050701396500000000000000000000",
+    "91.61920429649000000000000000000000",
+    "6.31130271747500",
+    "6.31130271747500"
    ]
   ],
   "total_fees": "0.12098154",
@@ -8163,23 +8170,44 @@
    "limit_price": null,
    "stop_price": "5.77804",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-09T01:27:54.095498+00:00",
+   "updated_at": "2026-12-09T13:22:25.783796+00:00",
+   "reject_reason": "exits replaced",
+   "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-LINK-USD-15"
+  },
+  {
+   "id": "O00000016",
+   "symbol": "LINK-USD",
+   "side": "sell",
+   "quantity": "0.84460391",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "6.00504",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-09T13:22:25.783863+00:00",
    "updated_at": null,
    "reject_reason": null,
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
-   "oco_group": "exits-LINK-USD-15"
+   "oco_group": "exits-LINK-USD-16"
   }
  ],
  "open_order_ids": [
-  "O00000015"
+  "O00000016"
  ],
- "order_id_counter": 16,
+ "order_id_counter": 17,
  "fill_id_counter": 9,
  "rng_exec": {
   "bit_generator": "PCG64",
@@ -8190,10 +8218,10 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-09T12:22:20.542584+00:00",
+ "last_sync": "2026-12-09T13:22:25.634804+00:00",
  "bankrupt": false,
  "path_checked": {
-  "LINK-USD": "2026-12-09T12:20:00+00:00",
+  "LINK-USD": "2026-12-09T13:20:00+00:00",
   "NVDA": "2026-11-20T20:20:00+00:00",
   "SOL-USD": "2026-11-18T22:40:00+00:00"
  }

@@ -58,7 +58,7 @@
     "opened_at": "2026-12-09T01:27:27.175000+00:00",
     "realized_pnl": "-0.06138343116",
     "fees_paid": "0.14075949",
-    "mark_price": "7.324",
+    "mark_price": "7.4725",
     "entry_order_id": "O00000017"
    },
    {
@@ -102,7 +102,7 @@
     "opened_at": "2026-12-09T01:27:46.873000+00:00",
     "realized_pnl": "0",
     "fees_paid": "0.02379086",
-    "mark_price": "0.52125",
+    "mark_price": "0.5286500000000001",
     "entry_order_id": "O00000016"
    }
   ],
@@ -7859,6 +7859,13 @@
     "71.35257096607600000000000000000000",
     "24.22108480273500",
     "24.22108480273500"
+   ],
+   [
+    "2026-12-09T13:22:32.300547+00:00",
+    "96.00685637387300182725527800000000",
+    "71.35257096607600000000000000000000",
+    "24.654285407797001827255278",
+    "24.654285407797001827255278"
    ]
   ],
   "total_fees": "0.26500821",
@@ -8234,14 +8241,14 @@
    "limit_price": null,
    "stop_price": "5.77804",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-09T01:28:18.892800+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-09T13:22:32.480362+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-LINK-USD-18"
@@ -8266,13 +8273,34 @@
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-DOT-USD-19"
+  },
+  {
+   "id": "O00000020",
+   "symbol": "LINK-USD",
+   "side": "sell",
+   "quantity": "2.00662434",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "6.00504",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-09T13:22:32.480422+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-LINK-USD-20"
   }
  ],
  "open_order_ids": [
-  "O00000018",
-  "O00000019"
+  "O00000019",
+  "O00000020"
  ],
- "order_id_counter": 20,
+ "order_id_counter": 21,
  "fill_id_counter": 12,
  "rng_exec": {
   "bit_generator": "PCG64",
@@ -8283,13 +8311,13 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-09T12:22:26.440696+00:00",
+ "last_sync": "2026-12-09T13:22:32.300547+00:00",
  "bankrupt": false,
  "path_checked": {
-  "LINK-USD": "2026-12-09T12:20:00+00:00",
+  "LINK-USD": "2026-12-09T13:20:00+00:00",
   "NVDA": "2026-11-20T20:20:00+00:00",
   "UNI-USD": "2026-11-18T22:40:00+00:00",
   "AVAX-USD": "2026-11-18T22:40:00+00:00",
-  "DOT-USD": "2026-12-09T12:20:00+00:00"
+  "DOT-USD": "2026-12-09T13:20:00+00:00"
  }
 }
