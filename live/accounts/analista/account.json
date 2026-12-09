@@ -40,7 +40,7 @@
  },
  "portfolio": {
   "initial_cash": "100",
-  "cash": "40.40716472926770000000000000000000",
+  "cash": "47.81344224803770000000000000000000",
   "margin": {
    "max_leverage": "1",
    "maintenance_margin": "0.25",
@@ -80,7 +80,7 @@
     "opened_at": "2026-12-03T17:29:14.778007+00:00",
     "realized_pnl": "0.2079894377000000000000000000000012",
     "fees_paid": "0.00041368",
-    "mark_price": "185.11000061035156",
+    "mark_price": "183.5500030517578",
     "entry_order_id": "O00000557"
    },
    {
@@ -124,7 +124,7 @@
     "opened_at": "2026-12-03T17:29:25.075343+00:00",
     "realized_pnl": "0.02575126951999999999999999999999571",
     "fees_paid": "0.00049824",
-    "mark_price": "176.515",
+    "mark_price": "176.0500030517578",
     "entry_order_id": "O00000561"
    },
    {
@@ -157,7 +157,7 @@
     "opened_at": "2026-10-26T16:01:06.596551+00:00",
     "realized_pnl": "0.6222713348943846754402783696755901",
     "fees_paid": "0.00037779",
-    "mark_price": "1417.4150390625",
+    "mark_price": "1410.8800048828125",
     "entry_order_id": "O00000010"
    },
    {
@@ -399,7 +399,7 @@
     "opened_at": "2026-12-03T17:29:39.898477+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "622.245",
+    "mark_price": "620.9400024414062",
     "entry_order_id": "O00000555"
    },
    {
@@ -410,7 +410,7 @@
     "opened_at": "2026-12-03T17:29:32.536683+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "133.66000366210938",
+    "mark_price": "132.47000122070312",
     "entry_order_id": "O00000558"
    },
    {
@@ -421,19 +421,19 @@
     "opened_at": "2026-12-03T17:29:27.052819+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "349.6700134277344",
+    "mark_price": "350.1000061035156",
     "entry_order_id": "O00000559"
    },
    {
     "symbol": "SBUX",
-    "quantity": "0.069096883",
-    "avg_price": "110.4294741634003953550263620429882",
+    "quantity": "0",
+    "avg_price": "0",
     "open_fees": "0",
-    "opened_at": "2026-12-03T17:29:33.433637+00:00",
-    "realized_pnl": "0",
-    "fees_paid": "0",
+    "opened_at": null,
+    "realized_pnl": "-0.2238375672499999999999999999999966",
+    "fees_paid": "0.00021737",
     "mark_price": "108.05500030517578",
-    "entry_order_id": "O00000560"
+    "entry_order_id": null
    },
    {
     "symbol": "MA",
@@ -443,7 +443,7 @@
     "opened_at": "2026-12-03T17:29:22.333646+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "679.6099853515625",
+    "mark_price": "679.010009765625",
     "entry_order_id": "O00000563"
    },
    {
@@ -454,7 +454,7 @@
     "opened_at": "2026-12-07T15:41:39.493826+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "231.9600067138672",
+    "mark_price": "233.705",
     "entry_order_id": "O00000672"
    }
   ],
@@ -2698,6 +2698,20 @@
     "slippage_cost": "0.00157811",
     "realized_pnl": "-0.26385974956",
     "timestamp": "2026-12-08T15:45:00+00:00"
+   },
+   {
+    "id": "F00000161",
+    "order_id": "O00000715",
+    "symbol": "SBUX",
+    "side": "sell",
+    "quantity": "0.069096883",
+    "price": "107.19",
+    "notional": "7.40649489",
+    "fee": "0.00021737",
+    "liquidity": "taker",
+    "slippage_cost": "0.00138194",
+    "realized_pnl": "-0.22383756725",
+    "timestamp": "2026-12-09T15:35:00+00:00"
    }
   ],
   "closed_trades": [
@@ -3764,6 +3778,20 @@
     "closed_at": "2026-12-08T15:45:00+00:00",
     "entry_order_id": "O00000553",
     "exit_order_id": "O00000705"
+   },
+   {
+    "symbol": "SBUX",
+    "direction": "long",
+    "quantity": "0.069096883",
+    "entry_price": "110.4294741634",
+    "exit_price": "107.19",
+    "pnl": "-0.22405493725",
+    "fees": "0.00021737",
+    "return_pct": -0.02936371888661685,
+    "opened_at": "2026-12-03T17:29:33.433637+00:00",
+    "closed_at": "2026-12-09T15:35:00+00:00",
+    "entry_order_id": "O00000560",
+    "exit_order_id": "O00000715"
    }
   ],
   "equity_curve": [
@@ -11627,13 +11655,20 @@
     "40.40716472926770000000000000000000",
     "51.90816496228264321536270",
     "51.90816496228264321536270"
+   ],
+   [
+    "2026-12-09T17:04:00.389164+00:00",
+    "92.16309011387059176402774000000000",
+    "47.81344224803770000000000000000000",
+    "44.34964786583289176402774",
+    "44.34964786583289176402774"
    ]
   ],
-  "total_fees": "0.11704778",
-  "total_slippage": "0.23030649",
+  "total_fees": "0.11726515",
+  "total_slippage": "0.23168843",
   "total_financing": "0E-47",
   "peak_equity": "101.6251715784182113458884300000000",
-  "max_drawdown": "0.09232691016962358443826273847539692"
+  "max_drawdown": "0.09310765549110324281852932964618665"
  },
  "orders": [
   {
@@ -26639,13 +26674,13 @@
    "limit_price": null,
    "stop_price": "107.21",
    "time_in_force": "gtc",
-   "status": "new",
-   "filled_quantity": "0",
-   "avg_fill_price": "0",
-   "fees_paid": "0",
-   "triggered": false,
+   "status": "filled",
+   "filled_quantity": "0.069096883",
+   "avg_fill_price": "107.19",
+   "fees_paid": "0.00021737",
+   "triggered": true,
    "created_at": "2026-12-09T01:28:15.246031+00:00",
-   "updated_at": null,
+   "updated_at": "2026-12-09T15:35:00+00:00",
    "reject_reason": null,
    "tag": "stop-loss: Puntuaci\u00f3n +0.30: t\u00e9cnico +0.10 (cruce dorado), noticias +0.40 (3 relevantes), tendencia alcista. Titular: \u00abMcDonald's R",
    "reduce_only": true,
@@ -26660,14 +26695,14 @@
    "limit_price": "119.06",
    "stop_price": null,
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-09T01:28:15.246072+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-09T17:04:00.405109+00:00",
+   "reject_reason": "OCO: stop-loss: Puntuaci\u00f3n +0.30: t\u00e9cnico +0.10 (cruce dorado), noticias +0.40 (3 relevantes), tendencia alcista. Titular: \u00abMcDonald's R filled",
    "tag": "take-profit: Puntuaci\u00f3n +0.30: t\u00e9cnico +0.10 (cruce dorado), noticias +0.40 (3 relevantes), tendencia alcista. Titular: \u00abMcDonald's R",
    "reduce_only": true,
    "oco_group": "exits-SBUX-715"
@@ -26850,8 +26885,6 @@
   "O00000712",
   "O00000713",
   "O00000714",
-  "O00000715",
-  "O00000716",
   "O00000717",
   "O00000718",
   "O00000719",
@@ -26862,7 +26895,7 @@
   "O00000724"
  ],
  "order_id_counter": 725,
- "fill_id_counter": 161,
+ "fill_id_counter": 162,
  "rng_exec": {
   "bit_generator": "PCG64",
   "state": {
@@ -26872,19 +26905,19 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-09T14:56:40.284811+00:00",
+ "last_sync": "2026-12-09T17:04:00.389164+00:00",
  "bankrupt": false,
  "path_checked": {
   "ABBV": "2026-11-18T21:00:00+00:00",
   "SLB": "2026-11-19T21:00:00+00:00",
-  "XLV": "2026-12-09T14:55:00+00:00",
+  "XLV": "2026-12-09T17:00:00+00:00",
   "AAPL": "2026-11-02T18:20:00+00:00",
   "USO": "2026-11-02T15:20:00+00:00",
   "CRM": "2026-10-29T14:20:00+00:00",
-  "PG": "2026-12-09T14:55:00+00:00",
+  "PG": "2026-12-09T17:00:00+00:00",
   "PFE": "2026-11-05T20:20:00+00:00",
   "QCOM": "2026-10-30T15:20:00+00:00",
-  "LLY": "2026-12-09T14:55:00+00:00",
+  "LLY": "2026-12-09T17:00:00+00:00",
   "IBM": "2026-11-03T15:40:00+00:00",
   "TXN": "2026-11-19T21:00:00+00:00",
   "TMO": "2026-11-13T17:55:00+00:00",
@@ -26906,11 +26939,11 @@
   "ABT": "2026-11-17T21:00:00+00:00",
   "XLU": "2026-12-07T16:20:00+00:00",
   "LIN": "2026-12-08T16:55:00+00:00",
-  "LMT": "2026-12-09T14:55:00+00:00",
-  "DIS": "2026-12-09T14:55:00+00:00",
-  "HD": "2026-12-09T14:55:00+00:00",
-  "SBUX": "2026-12-09T14:55:00+00:00",
-  "MA": "2026-12-09T14:55:00+00:00",
-  "LOW": "2026-12-09T14:55:00+00:00"
+  "LMT": "2026-12-09T17:00:00+00:00",
+  "DIS": "2026-12-09T17:00:00+00:00",
+  "HD": "2026-12-09T17:00:00+00:00",
+  "SBUX": "2026-12-09T17:00:00+00:00",
+  "MA": "2026-12-09T17:00:00+00:00",
+  "LOW": "2026-12-09T17:00:00+00:00"
  }
 }

@@ -40,7 +40,7 @@
  },
  "portfolio": {
   "initial_cash": "100",
-  "cash": "47.08646704496250000000000000000000",
+  "cash": "60.98227149626250000000000000000000",
   "margin": {
    "max_leverage": "1",
    "maintenance_margin": "0.25",
@@ -80,7 +80,7 @@
     "opened_at": "2026-12-03T17:29:14.778007+00:00",
     "realized_pnl": "0.2236582773200000000000000000000004",
     "fees_paid": "0.00080043",
-    "mark_price": "185.11000061035156",
+    "mark_price": "183.5500030517578",
     "entry_order_id": "O00000274"
    },
    {
@@ -267,7 +267,7 @@
     "opened_at": "2026-12-03T17:29:39.898477+00:00",
     "realized_pnl": "-0.02478074948053618993609348676231283",
     "fees_paid": "0.00010970",
-    "mark_price": "622.245",
+    "mark_price": "620.9400024414062",
     "entry_order_id": "O00000272"
    },
    {
@@ -278,19 +278,19 @@
     "opened_at": "2026-12-03T17:29:32.536683+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "133.66000366210938",
+    "mark_price": "132.47000122070312",
     "entry_order_id": "O00000275"
    },
    {
     "symbol": "SBUX",
-    "quantity": "0.129653035",
-    "avg_price": "110.38",
+    "quantity": "0",
+    "avg_price": "0",
     "open_fees": "0",
-    "opened_at": "2026-12-07T15:41:39.301829+00:00",
-    "realized_pnl": "0",
-    "fees_paid": "0",
+    "opened_at": null,
+    "realized_pnl": "-0.41488971200",
+    "fees_paid": "0.00040784",
     "mark_price": "108.05500030517578",
-    "entry_order_id": "O00000328"
+    "entry_order_id": null
    }
   ],
   "fills": [
@@ -1665,6 +1665,20 @@
     "slippage_cost": "0.00296634",
     "realized_pnl": "-0.49597166344",
     "timestamp": "2026-12-08T15:45:00+00:00"
+   },
+   {
+    "id": "F00000099",
+    "order_id": "O00000349",
+    "symbol": "SBUX",
+    "side": "sell",
+    "quantity": "0.129653035",
+    "price": "107.18",
+    "notional": "13.89621229",
+    "fee": "0.00040784",
+    "liquidity": "taker",
+    "slippage_cost": "0.00388959",
+    "realized_pnl": "-0.414889712",
+    "timestamp": "2026-12-09T15:35:00+00:00"
    }
   ],
   "closed_trades": [
@@ -2367,6 +2381,20 @@
     "closed_at": "2026-12-08T15:45:00+00:00",
     "entry_order_id": "O00000270",
     "exit_order_id": "O00000345"
+   },
+   {
+    "symbol": "SBUX",
+    "direction": "long",
+    "quantity": "0.129653035",
+    "entry_price": "110.38",
+    "exit_price": "107.18",
+    "pnl": "-0.415297552",
+    "fees": "0.00040784",
+    "return_pct": -0.029019257350289058,
+    "opened_at": "2026-12-07T15:41:39.301829+00:00",
+    "closed_at": "2026-12-09T15:35:00+00:00",
+    "entry_order_id": "O00000328",
+    "exit_order_id": "O00000349"
    }
   ],
   "equity_curve": [
@@ -10076,13 +10104,20 @@
     "47.08646704496250000000000000000000",
     "42.11680624622619549757654",
     "42.11680624622619549757654"
+   ],
+   [
+    "2026-12-09T17:04:01.603740+00:00",
+    "88.92905935912329229645388000000000",
+    "60.98227149626250000000000000000000",
+    "27.94678786286079229645388",
+    "27.94678786286079229645388"
    ]
   ],
-  "total_fees": "0.12391242",
-  "total_slippage": "0.26127363",
+  "total_fees": "0.12432026",
+  "total_slippage": "0.26516322",
   "total_financing": "0E-47",
   "peak_equity": "101.0127784549193158540917500000000",
-  "max_drawdown": "0.1175393824958370005400274653656915"
+  "max_drawdown": "0.1196256481667696094350434984111805"
  },
  "orders": [
   {
@@ -17402,13 +17437,13 @@
    "limit_price": null,
    "stop_price": "107.21",
    "time_in_force": "gtc",
-   "status": "new",
-   "filled_quantity": "0",
-   "avg_fill_price": "0",
-   "fees_paid": "0",
-   "triggered": false,
+   "status": "filled",
+   "filled_quantity": "0.129653035",
+   "avg_fill_price": "107.18",
+   "fees_paid": "0.00040784",
+   "triggered": true,
    "created_at": "2026-12-09T01:28:21.659568+00:00",
-   "updated_at": null,
+   "updated_at": "2026-12-09T15:35:00+00:00",
    "reject_reason": null,
    "tag": "stop-loss: Puntuaci\u00f3n +0.30: t\u00e9cnico +0.10 (cruce dorado), noticias +0.40 (3 relevantes), tendencia alcista. Titular: \u00abMcDonald's R",
    "reduce_only": true,
@@ -17423,14 +17458,14 @@
    "limit_price": "119.06",
    "stop_price": null,
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-09T01:28:21.659633+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-09T17:04:01.615766+00:00",
+   "reject_reason": "OCO: stop-loss: Puntuaci\u00f3n +0.30: t\u00e9cnico +0.10 (cruce dorado), noticias +0.40 (3 relevantes), tendencia alcista. Titular: \u00abMcDonald's R filled",
    "tag": "take-profit: Puntuaci\u00f3n +0.30: t\u00e9cnico +0.10 (cruce dorado), noticias +0.40 (3 relevantes), tendencia alcista. Titular: \u00abMcDonald's R",
    "reduce_only": true,
    "oco_group": "exits-SBUX-349"
@@ -17442,12 +17477,10 @@
   "O00000343",
   "O00000344",
   "O00000347",
-  "O00000348",
-  "O00000349",
-  "O00000350"
+  "O00000348"
  ],
  "order_id_counter": 351,
- "fill_id_counter": 99,
+ "fill_id_counter": 100,
  "rng_exec": {
   "bit_generator": "PCG64",
   "state": {
@@ -17457,12 +17490,12 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-09T14:56:42.048011+00:00",
+ "last_sync": "2026-12-09T17:04:01.603740+00:00",
  "bankrupt": false,
  "path_checked": {
   "ABBV": "2026-11-05T15:20:00+00:00",
   "SLB": "2026-11-19T21:00:00+00:00",
-  "XLV": "2026-12-09T14:55:00+00:00",
+  "XLV": "2026-12-09T17:00:00+00:00",
   "AAPL": "2026-11-02T18:20:00+00:00",
   "USO": "2026-11-02T15:20:00+00:00",
   "CRM": "2026-10-29T14:20:00+00:00",
@@ -17479,8 +17512,8 @@
   "ABT": "2026-11-17T21:00:00+00:00",
   "XLU": "2026-11-19T21:00:00+00:00",
   "LIN": "2026-12-08T16:55:00+00:00",
-  "LMT": "2026-12-09T14:55:00+00:00",
-  "DIS": "2026-12-09T14:55:00+00:00",
-  "SBUX": "2026-12-09T14:55:00+00:00"
+  "LMT": "2026-12-09T17:00:00+00:00",
+  "DIS": "2026-12-09T17:00:00+00:00",
+  "SBUX": "2026-12-09T17:00:00+00:00"
  }
 }
