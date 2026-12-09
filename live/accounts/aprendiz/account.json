@@ -40,7 +40,7 @@
  },
  "portfolio": {
   "initial_cash": "100",
-  "cash": "97.75619765617000000000000000000000",
+  "cash": "91.61920429649000000000000000000000",
   "margin": {
    "max_leverage": "1",
    "maintenance_margin": "0.25",
@@ -52,14 +52,14 @@
   "positions": [
    {
     "symbol": "LINK-USD",
-    "quantity": "0",
-    "avg_price": "0",
-    "open_fees": "0",
-    "opened_at": null,
+    "quantity": "0.84460391",
+    "avg_price": "7.248",
+    "open_fees": "0.01530422",
+    "opened_at": "2026-12-09T01:27:27.175000+00:00",
     "realized_pnl": "-0.04384950365",
-    "fees_paid": "0.07457818",
-    "mark_price": "9.8505",
-    "entry_order_id": null
+    "fees_paid": "0.08988240",
+    "mark_price": "7.2455",
+    "entry_order_id": "O00000014"
    },
    {
     "symbol": "NVDA",
@@ -182,6 +182,20 @@
     "slippage_cost": "0.00100981",
     "realized_pnl": "-1.15723742388",
     "timestamp": "2026-11-20T14:35:00+00:00"
+   },
+   {
+    "id": "F00000008",
+    "order_id": "O00000014",
+    "symbol": "LINK-USD",
+    "side": "buy",
+    "quantity": "0.84460391",
+    "price": "7.248",
+    "notional": "6.12168914",
+    "fee": "0.01530422",
+    "liquidity": "taker",
+    "slippage_cost": "0.0008446",
+    "realized_pnl": "0",
+    "timestamp": "2026-12-09T01:27:27.175000+00:00"
    }
   ],
   "closed_trades": [
@@ -7746,13 +7760,27 @@
     "97.75619765617000000000000000000000",
     "0E-14",
     "0E-14"
+   ],
+   [
+    "2026-12-09T01:27:50.605225+00:00",
+    "97.75619765617000000000000000000000",
+    "97.75619765617000000000000000000000",
+    "0E-14",
+    "0E-14"
+   ],
+   [
+    "2026-12-09T01:27:54.025736+00:00",
+    "97.73878192639500000000000000000000",
+    "91.61920429649000000000000000000000",
+    "6.11957762990500",
+    "6.11957762990500"
    ]
   ],
-  "total_fees": "0.10567732",
-  "total_slippage": "0.01387876",
+  "total_fees": "0.12098154",
+  "total_slippage": "0.01472336",
   "total_financing": "0E-47",
   "peak_equity": "100.4784725609309106445312500000000",
-  "max_drawdown": "0.02709311592202103210918796165848202"
+  "max_drawdown": "0.02726644389298952955413787941880861"
  },
  "orders": [
   {
@@ -8027,11 +8055,55 @@
    "tag": "close_position",
    "reduce_only": false,
    "oco_group": null
+  },
+  {
+   "id": "O00000014",
+   "symbol": "LINK-USD",
+   "side": "buy",
+   "quantity": "0.84460391",
+   "order_type": "market",
+   "limit_price": null,
+   "stop_price": null,
+   "time_in_force": "gtc",
+   "status": "filled",
+   "filled_quantity": "0.84460391",
+   "avg_fill_price": "7.248",
+   "fees_paid": "0.01530422",
+   "triggered": false,
+   "created_at": "2026-12-09T01:27:54.025593+00:00",
+   "updated_at": "2026-12-09T01:27:27.175000+00:00",
+   "reject_reason": null,
+   "tag": "pred +0.141\u03c3",
+   "reduce_only": false,
+   "oco_group": null
+  },
+  {
+   "id": "O00000015",
+   "symbol": "LINK-USD",
+   "side": "sell",
+   "quantity": "0.84460391",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "5.77804",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-09T01:27:54.095498+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-LINK-USD-15"
   }
  ],
- "open_order_ids": [],
- "order_id_counter": 14,
- "fill_id_counter": 8,
+ "open_order_ids": [
+  "O00000015"
+ ],
+ "order_id_counter": 16,
+ "fill_id_counter": 9,
  "rng_exec": {
   "bit_generator": "PCG64",
   "state": {
@@ -8041,7 +8113,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-08T23:21:57.232059+00:00",
+ "last_sync": "2026-12-09T01:27:54.025736+00:00",
  "bankrupt": false,
  "path_checked": {
   "LINK-USD": "2026-11-13T21:35:00+00:00",

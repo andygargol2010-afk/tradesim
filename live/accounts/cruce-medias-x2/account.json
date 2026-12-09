@@ -69,7 +69,7 @@
     "opened_at": "2026-10-26T16:03:44.699212+00:00",
     "realized_pnl": "-0.05028436321929197467137351081741623",
     "fees_paid": "0.00012329",
-    "mark_price": "290.9100036621094",
+    "mark_price": "290.91",
     "entry_order_id": "O00000002"
    },
    {
@@ -9324,6 +9324,27 @@
     "7.741792770810000000000000000000000",
     "86.17616455886411960064809",
     "86.17616455886411960064809"
+   ],
+   [
+    "2026-12-09T01:28:19.783625+00:00",
+    "93.91795722136114766982529000000000",
+    "7.741792770810000000000000000000000",
+    "86.17616445055114766982529",
+    "86.17616445055114766982529"
+   ],
+   [
+    "2026-12-09T01:28:20.025331+00:00",
+    "93.91795722136114766982529000000000",
+    "7.741792770810000000000000000000000",
+    "86.17616445055114766982529",
+    "86.17616445055114766982529"
+   ],
+   [
+    "2026-12-09T01:28:20.048045+00:00",
+    "93.91795722136114766982529000000000",
+    "7.741792770810000000000000000000000",
+    "86.17616445055114766982529",
+    "86.17616445055114766982529"
    ]
   ],
   "total_fees": "0.04171931",
@@ -15432,14 +15453,14 @@
    "limit_price": null,
    "stop_price": "116.68",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-07T15:47:39.890819+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-09T01:28:19.812501+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: 4.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-DIS-291"
@@ -15485,6 +15506,27 @@
    "tag": "stop-loss: 4.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-TMO-293"
+  },
+  {
+   "id": "O00000294",
+   "symbol": "DIS",
+   "side": "sell",
+   "quantity": "0.057060332",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "118.97",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-09T01:28:19.812552+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 4.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-DIS-294"
   }
  ],
  "open_order_ids": [
@@ -15497,11 +15539,11 @@
   "O00000287",
   "O00000288",
   "O00000289",
-  "O00000291",
   "O00000292",
-  "O00000293"
+  "O00000293",
+  "O00000294"
  ],
- "order_id_counter": 294,
+ "order_id_counter": 295,
  "fill_id_counter": 64,
  "rng_exec": {
   "bit_generator": "PCG64",
@@ -15512,7 +15554,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-08T23:22:01.990302+00:00",
+ "last_sync": "2026-12-09T01:28:20.048045+00:00",
  "bankrupt": false,
  "path_checked": {
   "AAVE-USD": "2026-10-30T15:45:00+00:00",

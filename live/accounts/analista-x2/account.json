@@ -9957,6 +9957,27 @@
     "47.08646704496250000000000000000000",
     "42.15372353075843763449759",
     "42.15372353075843763449759"
+   ],
+   [
+    "2026-12-09T01:28:20.095381+00:00",
+    "89.24019057572093763449759000000000",
+    "47.08646704496250000000000000000000",
+    "42.15372353075843763449759",
+    "42.15372353075843763449759"
+   ],
+   [
+    "2026-12-09T01:28:21.657328+00:00",
+    "89.24019057572093763449759000000000",
+    "47.08646704496250000000000000000000",
+    "42.15372353075843763449759",
+    "42.15372353075843763449759"
+   ],
+   [
+    "2026-12-09T01:28:21.659678+00:00",
+    "89.24019057572093763449759000000000",
+    "47.08646704496250000000000000000000",
+    "42.15372353075843763449759",
+    "42.15372353075843763449759"
    ]
   ],
   "total_fees": "0.12391242",
@@ -17115,14 +17136,14 @@
    "limit_price": null,
    "stop_price": "107.21",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-08T04:38:19.851212+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-09T01:28:21.659496+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: Puntuaci\u00f3n +0.49: t\u00e9cnico +0.30 (cruce dorado), noticias +0.70 (1 relevantes), tendencia alcista. Titular: \u00abStarbucks Ha",
    "reduce_only": true,
    "oco_group": "exits-SBUX-341"
@@ -17136,14 +17157,14 @@
    "limit_price": "120.03",
    "stop_price": null,
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-08T04:38:19.851264+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-09T01:28:21.659539+00:00",
+   "reject_reason": "exits replaced",
    "tag": "take-profit: Puntuaci\u00f3n +0.49: t\u00e9cnico +0.30 (cruce dorado), noticias +0.70 (1 relevantes), tendencia alcista. Titular: \u00abStarbucks Ha",
    "reduce_only": true,
    "oco_group": "exits-SBUX-341"
@@ -17273,19 +17294,61 @@
    "tag": "take-profit: Puntuaci\u00f3n +0.18: t\u00e9cnico +0.18, noticias -0.08 (8 relevantes), tendencia alcista. Titular: \u00abJobs report may resurface F",
    "reduce_only": true,
    "oco_group": "exits-XLV-347"
+  },
+  {
+   "id": "O00000349",
+   "symbol": "SBUX",
+   "side": "sell",
+   "quantity": "0.129653035",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "107.21",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-09T01:28:21.659568+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: Puntuaci\u00f3n +0.30: t\u00e9cnico +0.10 (cruce dorado), noticias +0.40 (3 relevantes), tendencia alcista. Titular: \u00abMcDonald's R",
+   "reduce_only": true,
+   "oco_group": "exits-SBUX-349"
+  },
+  {
+   "id": "O00000350",
+   "symbol": "SBUX",
+   "side": "sell",
+   "quantity": "0.129653035",
+   "order_type": "limit",
+   "limit_price": "119.06",
+   "stop_price": null,
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-09T01:28:21.659633+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "take-profit: Puntuaci\u00f3n +0.30: t\u00e9cnico +0.10 (cruce dorado), noticias +0.40 (3 relevantes), tendencia alcista. Titular: \u00abMcDonald's R",
+   "reduce_only": true,
+   "oco_group": "exits-SBUX-349"
   }
  ],
  "open_order_ids": [
   "O00000329",
   "O00000330",
-  "O00000341",
-  "O00000342",
   "O00000343",
   "O00000344",
   "O00000347",
-  "O00000348"
+  "O00000348",
+  "O00000349",
+  "O00000350"
  ],
- "order_id_counter": 349,
+ "order_id_counter": 351,
  "fill_id_counter": 99,
  "rng_exec": {
   "bit_generator": "PCG64",
@@ -17296,7 +17359,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-08T23:22:02.052152+00:00",
+ "last_sync": "2026-12-09T01:28:21.659678+00:00",
  "bankrupt": false,
  "path_checked": {
   "ABBV": "2026-11-05T15:20:00+00:00",

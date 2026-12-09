@@ -40,7 +40,7 @@
  },
  "portfolio": {
   "initial_cash": "100",
-  "cash": "95.47308056022000000000000000000000",
+  "cash": "71.35257096607600000000000000000000",
   "margin": {
    "max_leverage": "1",
    "maintenance_margin": "0.25",
@@ -52,14 +52,14 @@
   "positions": [
    {
     "symbol": "LINK-USD",
-    "quantity": "0",
-    "avg_price": "0",
-    "open_fees": "0",
-    "opened_at": null,
+    "quantity": "2.00662434",
+    "avg_price": "7.248",
+    "open_fees": "0.03636003",
+    "opened_at": "2026-12-09T01:27:27.175000+00:00",
     "realized_pnl": "-0.06138343116",
-    "fees_paid": "0.10439946",
-    "mark_price": "9.8505",
-    "entry_order_id": null
+    "fees_paid": "0.14075949",
+    "mark_price": "7.2455",
+    "entry_order_id": "O00000017"
    },
    {
     "symbol": "NVDA",
@@ -93,6 +93,17 @@
     "fees_paid": "0.05690647",
     "mark_price": "6.928",
     "entry_order_id": null
+   },
+   {
+    "symbol": "DOT-USD",
+    "quantity": "18.27255278",
+    "avg_price": "0.5208",
+    "open_fees": "0.02379086",
+    "opened_at": "2026-12-09T01:27:46.873000+00:00",
+    "realized_pnl": "0",
+    "fees_paid": "0.02379086",
+    "mark_price": "0.5207999999999999",
+    "entry_order_id": "O00000016"
    }
   ],
   "fills": [
@@ -221,6 +232,34 @@
     "slippage_cost": "0.00268694",
     "realized_pnl": "-3.07922989368",
     "timestamp": "2026-11-20T14:35:00+00:00"
+   },
+   {
+    "id": "F00000010",
+    "order_id": "O00000016",
+    "symbol": "DOT-USD",
+    "side": "buy",
+    "quantity": "18.27255278",
+    "price": "0.5208",
+    "notional": "9.51634549",
+    "fee": "0.02379086",
+    "liquidity": "taker",
+    "slippage_cost": "-0.00182726",
+    "realized_pnl": "0",
+    "timestamp": "2026-12-09T01:27:46.873000+00:00"
+   },
+   {
+    "id": "F00000011",
+    "order_id": "O00000017",
+    "symbol": "LINK-USD",
+    "side": "buy",
+    "quantity": "2.00662434",
+    "price": "7.248",
+    "notional": "14.54401322",
+    "fee": "0.03636003",
+    "liquidity": "taker",
+    "slippage_cost": "0.00200662",
+    "realized_pnl": "0",
+    "timestamp": "2026-12-09T01:27:27.175000+00:00"
    }
   ],
   "closed_trades": [
@@ -7729,13 +7768,27 @@
     "95.47308056022000000000000000000000",
     "0E-14",
     "0E-14"
+   ],
+   [
+    "2026-12-09T01:28:15.645347+00:00",
+    "95.47308056022000000000000000000000",
+    "95.47308056022000000000000000000000",
+    "0E-14",
+    "0E-14"
+   ],
+   [
+    "2026-12-09T01:28:18.788333+00:00",
+    "95.40791310936999817274472200000000",
+    "71.35257096607600000000000000000000",
+    "24.055342143293998172744722",
+    "24.055342143293998172744722"
    ]
   ],
-  "total_fees": "0.20485732",
-  "total_slippage": "0.03489346",
+  "total_fees": "0.26500821",
+  "total_slippage": "0.03507282",
   "total_financing": "0E-47",
   "peak_equity": "100.6811430702546655273437500000000",
-  "max_drawdown": "0.05172828149557770130368557365807769"
+  "max_drawdown": "0.05237554719859547884105861507251168"
  },
  "orders": [
   {
@@ -8052,11 +8105,98 @@
    "tag": "close_position",
    "reduce_only": false,
    "oco_group": null
+  },
+  {
+   "id": "O00000016",
+   "symbol": "DOT-USD",
+   "side": "buy",
+   "quantity": "18.27255278",
+   "order_type": "market",
+   "limit_price": null,
+   "stop_price": null,
+   "time_in_force": "gtc",
+   "status": "filled",
+   "filled_quantity": "18.27255278",
+   "avg_fill_price": "0.5208",
+   "fees_paid": "0.02379086",
+   "triggered": false,
+   "created_at": "2026-12-09T01:28:18.788099+00:00",
+   "updated_at": "2026-12-09T01:27:46.873000+00:00",
+   "reject_reason": null,
+   "tag": "pred +0.130\u03c3",
+   "reduce_only": false,
+   "oco_group": null
+  },
+  {
+   "id": "O00000017",
+   "symbol": "LINK-USD",
+   "side": "buy",
+   "quantity": "2.00662434",
+   "order_type": "market",
+   "limit_price": null,
+   "stop_price": null,
+   "time_in_force": "gtc",
+   "status": "filled",
+   "filled_quantity": "2.00662434",
+   "avg_fill_price": "7.248",
+   "fees_paid": "0.03636003",
+   "triggered": false,
+   "created_at": "2026-12-09T01:28:18.788236+00:00",
+   "updated_at": "2026-12-09T01:27:27.175000+00:00",
+   "reject_reason": null,
+   "tag": "pred +0.141\u03c3",
+   "reduce_only": false,
+   "oco_group": null
+  },
+  {
+   "id": "O00000018",
+   "symbol": "LINK-USD",
+   "side": "sell",
+   "quantity": "2.00662434",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "5.77804",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-09T01:28:18.892800+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-LINK-USD-18"
+  },
+  {
+   "id": "O00000019",
+   "symbol": "DOT-USD",
+   "side": "sell",
+   "quantity": "18.27255278",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "0.398511",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-09T01:28:18.894368+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-DOT-USD-19"
   }
  ],
- "open_order_ids": [],
- "order_id_counter": 16,
- "fill_id_counter": 10,
+ "open_order_ids": [
+  "O00000018",
+  "O00000019"
+ ],
+ "order_id_counter": 20,
+ "fill_id_counter": 12,
  "rng_exec": {
   "bit_generator": "PCG64",
   "state": {
@@ -8066,7 +8206,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-08T23:22:01.549512+00:00",
+ "last_sync": "2026-12-09T01:28:18.788333+00:00",
  "bankrupt": false,
  "path_checked": {
   "LINK-USD": "2026-11-13T21:35:00+00:00",

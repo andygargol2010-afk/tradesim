@@ -9401,6 +9401,27 @@
     "25.01563658177284600000000000000000",
     "56.812706501600191406922308",
     "56.812706501600191406922308"
+   ],
+   [
+    "2026-12-09T01:27:54.255449+00:00",
+    "81.82834308337303740692230800000000",
+    "25.01563658177284600000000000000000",
+    "56.812706501600191406922308",
+    "56.812706501600191406922308"
+   ],
+   [
+    "2026-12-09T01:27:55.070853+00:00",
+    "81.82834308337303740692230800000000",
+    "25.01563658177284600000000000000000",
+    "56.812706501600191406922308",
+    "56.812706501600191406922308"
+   ],
+   [
+    "2026-12-09T01:27:55.086102+00:00",
+    "81.82834308337303740692230800000000",
+    "25.01563658177284600000000000000000",
+    "56.812706501600191406922308",
+    "56.812706501600191406922308"
    ]
   ],
   "total_fees": "0.48390148",
@@ -12044,14 +12065,14 @@
    "limit_price": null,
    "stop_price": "157.91",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-07T15:41:47.502816+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-09T01:27:54.856174+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-CRM-126"
@@ -12349,19 +12370,40 @@
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-ORCL-140"
+  },
+  {
+   "id": "O00000141",
+   "symbol": "CRM",
+   "side": "sell",
+   "quantity": "0.037686408",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "160.84",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-09T01:27:54.856234+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-CRM-141"
   }
  ],
  "open_order_ids": [
   "O00000122",
   "O00000123",
-  "O00000126",
   "O00000127",
   "O00000136",
   "O00000138",
   "O00000139",
-  "O00000140"
+  "O00000140",
+  "O00000141"
  ],
- "order_id_counter": 141,
+ "order_id_counter": 142,
  "fill_id_counter": 65,
  "rng_exec": {
   "bit_generator": "PCG64",
@@ -12372,7 +12414,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-08T23:21:57.245382+00:00",
+ "last_sync": "2026-12-09T01:27:55.086102+00:00",
  "bankrupt": false,
  "path_checked": {
   "FXI": "2026-12-08T21:00:00+00:00",
