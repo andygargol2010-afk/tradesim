@@ -9569,6 +9569,13 @@
     "25.01563658177284600000000000000000",
     "56.0056928497500000",
     "56.0056928497500000"
+   ],
+   [
+    "2026-12-10T02:22:22.727525+00:00",
+    "81.02132943152284600000000000000000",
+    "25.01563658177284600000000000000000",
+    "56.0056928497500000",
+    "56.0056928497500000"
    ]
   ],
   "total_fees": "0.48390148",
@@ -12569,14 +12576,14 @@
    "limit_price": null,
    "stop_price": "103.64",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-09T14:56:28.083458+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-10T02:22:23.496472+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-TIP-143"
@@ -12622,6 +12629,27 @@
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-ORCL-145"
+  },
+  {
+   "id": "O00000146",
+   "symbol": "TIP",
+   "side": "sell",
+   "quantity": "0.072073664",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "103.83",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-10T02:22:23.496544+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-TIP-146"
   }
  ],
  "open_order_ids": [
@@ -12630,11 +12658,11 @@
   "O00000139",
   "O00000141",
   "O00000142",
-  "O00000143",
   "O00000144",
-  "O00000145"
+  "O00000145",
+  "O00000146"
  ],
- "order_id_counter": 146,
+ "order_id_counter": 147,
  "fill_id_counter": 65,
  "rng_exec": {
   "bit_generator": "PCG64",
@@ -12645,7 +12673,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-10T02:16:36.205576+00:00",
+ "last_sync": "2026-12-10T02:22:22.727525+00:00",
  "bankrupt": false,
  "path_checked": {
   "FXI": "2026-12-09T21:00:00+00:00",
