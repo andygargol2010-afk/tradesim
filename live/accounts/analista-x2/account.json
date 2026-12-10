@@ -40,7 +40,7 @@
  },
  "portfolio": {
   "initial_cash": "100",
-  "cash": "60.98227149626250000000000000000000",
+  "cash": "66.46926952617250000000000000000000",
   "margin": {
    "max_leverage": "1",
    "maintenance_margin": "0.25",
@@ -74,14 +74,14 @@
    },
    {
     "symbol": "XLV",
-    "quantity": "0.030344277",
-    "avg_price": "181.54",
+    "quantity": "0",
+    "avg_price": "0",
     "open_fees": "0",
-    "opened_at": "2026-12-03T17:29:14.778007+00:00",
-    "realized_pnl": "0.2236582773200000000000000000000004",
-    "fees_paid": "0.00080043",
+    "opened_at": null,
+    "realized_pnl": "0.2021138406500000000000000000000004",
+    "fees_paid": "0.00095801",
     "mark_price": "183.80999755859375",
-    "entry_order_id": "O00000274"
+    "entry_order_id": null
    },
    {
     "symbol": "AAPL",
@@ -267,7 +267,7 @@
     "opened_at": "2026-12-03T17:29:39.898477+00:00",
     "realized_pnl": "-0.02478074948053618993609348676231283",
     "fees_paid": "0.00010970",
-    "mark_price": "621.8099975585938",
+    "mark_price": "622.3624877929688",
     "entry_order_id": "O00000272"
    },
    {
@@ -278,7 +278,7 @@
     "opened_at": "2026-12-03T17:29:32.536683+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "133.1699981689453",
+    "mark_price": "132.11",
     "entry_order_id": "O00000275"
    },
    {
@@ -1679,6 +1679,20 @@
     "slippage_cost": "0.00388959",
     "realized_pnl": "-0.414889712",
     "timestamp": "2026-12-09T15:35:00+00:00"
+   },
+   {
+    "id": "F00000100",
+    "order_id": "O00000347",
+    "symbol": "XLV",
+    "side": "sell",
+    "quantity": "0.030344277",
+    "price": "180.83",
+    "notional": "5.48715561",
+    "fee": "0.00015758",
+    "liquidity": "taker",
+    "slippage_cost": "0.00030344",
+    "realized_pnl": "-0.02154443667",
+    "timestamp": "2026-12-10T15:00:00+00:00"
    }
   ],
   "closed_trades": [
@@ -2395,6 +2409,20 @@
     "closed_at": "2026-12-09T15:35:00+00:00",
     "entry_order_id": "O00000328",
     "exit_order_id": "O00000349"
+   },
+   {
+    "symbol": "XLV",
+    "direction": "long",
+    "quantity": "0.030344277",
+    "entry_price": "181.54",
+    "exit_price": "180.83",
+    "pnl": "-0.02170201667",
+    "fees": "0.00015758",
+    "return_pct": -0.0039395894651177085,
+    "opened_at": "2026-12-03T17:29:14.778007+00:00",
+    "closed_at": "2026-12-10T15:00:00+00:00",
+    "entry_order_id": "O00000274",
+    "exit_order_id": "O00000347"
    }
   ],
   "equity_curve": [
@@ -10237,13 +10265,20 @@
     "60.98227149626250000000000000000000",
     "28.02326849205429089622055",
     "28.02326849205429089622055"
+   ],
+   [
+    "2026-12-10T15:22:00.238315+00:00",
+    "88.84959688490637309996960000000000",
+    "66.46926952617250000000000000000000",
+    "22.3803273587338730999696",
+    "22.3803273587338730999696"
    ]
   ],
-  "total_fees": "0.12432026",
-  "total_slippage": "0.26516322",
+  "total_fees": "0.12447784",
+  "total_slippage": "0.26546666",
   "total_financing": "0E-47",
   "peak_equity": "101.0127784549193158540917500000000",
-  "max_drawdown": "0.1196256481667696094350434984111805"
+  "max_drawdown": "0.1204123058098160509426535605081763"
  },
  "orders": [
   {
@@ -17521,13 +17556,13 @@
    "limit_price": null,
    "stop_price": "180.84",
    "time_in_force": "gtc",
-   "status": "new",
-   "filled_quantity": "0",
-   "avg_fill_price": "0",
-   "fees_paid": "0",
-   "triggered": false,
+   "status": "filled",
+   "filled_quantity": "0.030344277",
+   "avg_fill_price": "180.83",
+   "fees_paid": "0.00015758",
+   "triggered": true,
    "created_at": "2026-12-08T04:38:19.851485+00:00",
-   "updated_at": null,
+   "updated_at": "2026-12-10T15:00:00+00:00",
    "reject_reason": null,
    "tag": "stop-loss: Puntuaci\u00f3n +0.18: t\u00e9cnico +0.18, noticias -0.08 (8 relevantes), tendencia alcista. Titular: \u00abJobs report may resurface F",
    "reduce_only": true,
@@ -17542,14 +17577,14 @@
    "limit_price": "194.34",
    "stop_price": null,
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-08T04:38:19.851510+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-10T15:22:00.242046+00:00",
+   "reject_reason": "OCO: stop-loss: Puntuaci\u00f3n +0.18: t\u00e9cnico +0.18, noticias -0.08 (8 relevantes), tendencia alcista. Titular: \u00abJobs report may resurface F filled",
    "tag": "take-profit: Puntuaci\u00f3n +0.18: t\u00e9cnico +0.18, noticias -0.08 (8 relevantes), tendencia alcista. Titular: \u00abJobs report may resurface F",
    "reduce_only": true,
    "oco_group": "exits-XLV-347"
@@ -17642,13 +17677,11 @@
  "open_order_ids": [
   "O00000329",
   "O00000330",
-  "O00000347",
-  "O00000348",
   "O00000351",
   "O00000352"
  ],
  "order_id_counter": 353,
- "fill_id_counter": 100,
+ "fill_id_counter": 101,
  "rng_exec": {
   "bit_generator": "PCG64",
   "state": {
@@ -17658,12 +17691,12 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-10T14:22:16.989534+00:00",
+ "last_sync": "2026-12-10T15:22:00.238315+00:00",
  "bankrupt": false,
  "path_checked": {
   "ABBV": "2026-11-05T15:20:00+00:00",
   "SLB": "2026-11-19T21:00:00+00:00",
-  "XLV": "2026-12-09T21:00:00+00:00",
+  "XLV": "2026-12-10T15:20:00+00:00",
   "AAPL": "2026-11-02T18:20:00+00:00",
   "USO": "2026-11-02T15:20:00+00:00",
   "CRM": "2026-10-29T14:20:00+00:00",
@@ -17680,8 +17713,8 @@
   "ABT": "2026-11-17T21:00:00+00:00",
   "XLU": "2026-11-19T21:00:00+00:00",
   "LIN": "2026-12-08T16:55:00+00:00",
-  "LMT": "2026-12-09T21:00:00+00:00",
-  "DIS": "2026-12-09T21:00:00+00:00",
+  "LMT": "2026-12-10T15:20:00+00:00",
+  "DIS": "2026-12-10T15:20:00+00:00",
   "SBUX": "2026-12-09T17:00:00+00:00"
  }
 }
