@@ -10181,6 +10181,27 @@
     "60.98227149626250000000000000000000",
     "28.02326849205429089622055",
     "28.02326849205429089622055"
+   ],
+   [
+    "2026-12-10T05:57:17.643243+00:00",
+    "89.00553998831679089622055000000000",
+    "60.98227149626250000000000000000000",
+    "28.02326849205429089622055",
+    "28.02326849205429089622055"
+   ],
+   [
+    "2026-12-10T05:57:19.245736+00:00",
+    "89.00553998831679089622055000000000",
+    "60.98227149626250000000000000000000",
+    "28.02326849205429089622055",
+    "28.02326849205429089622055"
+   ],
+   [
+    "2026-12-10T05:57:19.247650+00:00",
+    "89.00553998831679089622055000000000",
+    "60.98227149626250000000000000000000",
+    "28.02326849205429089622055",
+    "28.02326849205429089622055"
    ]
   ],
   "total_fees": "0.12432026",
@@ -17381,14 +17402,14 @@
    "limit_price": null,
    "stop_price": "122.65",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-08T04:38:19.851330+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-10T05:57:19.247469+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: Puntuaci\u00f3n +0.30: t\u00e9cnico +0.22 (m\u00e1ximo de 52 semanas), noticias +0.18 (6 relevantes), tendencia alcista. Titular: \u00abStoc",
    "reduce_only": true,
    "oco_group": "exits-DIS-343"
@@ -17402,14 +17423,14 @@
    "limit_price": "153.53",
    "stop_price": null,
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-08T04:38:19.851358+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-10T05:57:19.247515+00:00",
+   "reject_reason": "exits replaced",
    "tag": "take-profit: Puntuaci\u00f3n +0.30: t\u00e9cnico +0.22 (m\u00e1ximo de 52 semanas), noticias +0.18 (6 relevantes), tendencia alcista. Titular: \u00abStoc",
    "reduce_only": true,
    "oco_group": "exits-DIS-343"
@@ -17539,17 +17560,59 @@
    "tag": "take-profit: Puntuaci\u00f3n +0.30: t\u00e9cnico +0.10 (cruce dorado), noticias +0.40 (3 relevantes), tendencia alcista. Titular: \u00abMcDonald's R",
    "reduce_only": true,
    "oco_group": "exits-SBUX-349"
+  },
+  {
+   "id": "O00000351",
+   "symbol": "DIS",
+   "side": "sell",
+   "quantity": "0.072393674",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "122.69",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-10T05:57:19.247545+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: Puntuaci\u00f3n +0.28: t\u00e9cnico +0.22 (m\u00e1ximo de 52 semanas), noticias +0.08 (15 relevantes), tendencia alcista. Titular: \u00abNet",
+   "reduce_only": true,
+   "oco_group": "exits-DIS-351"
+  },
+  {
+   "id": "O00000352",
+   "symbol": "DIS",
+   "side": "sell",
+   "quantity": "0.072393674",
+   "order_type": "limit",
+   "limit_price": "154.13",
+   "stop_price": null,
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-10T05:57:19.247610+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "take-profit: Puntuaci\u00f3n +0.28: t\u00e9cnico +0.22 (m\u00e1ximo de 52 semanas), noticias +0.08 (15 relevantes), tendencia alcista. Titular: \u00abNet",
+   "reduce_only": true,
+   "oco_group": "exits-DIS-351"
   }
  ],
  "open_order_ids": [
   "O00000329",
   "O00000330",
-  "O00000343",
-  "O00000344",
   "O00000347",
-  "O00000348"
+  "O00000348",
+  "O00000351",
+  "O00000352"
  ],
- "order_id_counter": 351,
+ "order_id_counter": 353,
  "fill_id_counter": 100,
  "rng_exec": {
   "bit_generator": "PCG64",
@@ -17560,7 +17623,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-10T05:22:00.715129+00:00",
+ "last_sync": "2026-12-10T05:57:19.247650+00:00",
  "bankrupt": false,
  "path_checked": {
   "ABBV": "2026-11-05T15:20:00+00:00",
