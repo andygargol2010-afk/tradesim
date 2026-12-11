@@ -40,7 +40,7 @@
  },
  "portfolio": {
   "initial_cash": "100",
-  "cash": "59.73381650269770000000000000000000",
+  "cash": "68.23947425769770000000000000000000",
   "margin": {
    "max_leverage": "1",
    "maintenance_margin": "0.25",
@@ -124,7 +124,7 @@
     "opened_at": "2026-12-03T17:29:25.075343+00:00",
     "realized_pnl": "0.02575126951999999999999999999999571",
     "fees_paid": "0.00049824",
-    "mark_price": "173.72999572753906",
+    "mark_price": "174.8800048828125",
     "entry_order_id": "O00000561"
    },
    {
@@ -157,7 +157,7 @@
     "opened_at": "2026-10-26T16:01:06.596551+00:00",
     "realized_pnl": "0.6222713348943846754402783696755901",
     "fees_paid": "0.00037779",
-    "mark_price": "1369.97998046875",
+    "mark_price": "1385.76",
     "entry_order_id": "O00000010"
    },
    {
@@ -393,14 +393,14 @@
    },
    {
     "symbol": "LMT",
-    "quantity": "0.013887178",
-    "avg_price": "624.3215626774568598458232478909682",
+    "quantity": "0",
+    "avg_price": "0",
     "open_fees": "0",
-    "opened_at": "2026-12-03T17:29:39.898477+00:00",
-    "realized_pnl": "0",
-    "fees_paid": "0",
+    "opened_at": null,
+    "realized_pnl": "-0.1641681451400000000000000000000000",
+    "fees_paid": "0.00023877",
     "mark_price": "618.3499755859375",
-    "entry_order_id": "O00000555"
+    "entry_order_id": null
    },
    {
     "symbol": "DIS",
@@ -410,7 +410,7 @@
     "opened_at": "2026-12-03T17:29:32.536683+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "132.41000366210938",
+    "mark_price": "133.135",
     "entry_order_id": "O00000558"
    },
    {
@@ -454,7 +454,7 @@
     "opened_at": "2026-12-07T15:41:39.493826+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "228.38999938964844",
+    "mark_price": "233.86",
     "entry_order_id": "O00000672"
    }
   ],
@@ -2754,6 +2754,20 @@
     "slippage_cost": "0.00032789",
     "realized_pnl": "0.00098367345",
     "timestamp": "2026-12-10T16:40:00+00:00"
+   },
+   {
+    "id": "F00000165",
+    "order_id": "O00000739",
+    "symbol": "LMT",
+    "side": "sell",
+    "quantity": "0.013887178",
+    "price": "612.5",
+    "notional": "8.50589652",
+    "fee": "0.00023877",
+    "liquidity": "taker",
+    "slippage_cost": "0.00152759",
+    "realized_pnl": "-0.16416814514",
+    "timestamp": "2026-12-11T14:35:00+00:00"
    }
   ],
   "closed_trades": [
@@ -3876,6 +3890,20 @@
     "closed_at": "2026-12-10T16:40:00+00:00",
     "entry_order_id": "O00000563",
     "exit_order_id": "O00000735"
+   },
+   {
+    "symbol": "LMT",
+    "direction": "long",
+    "quantity": "0.013887178",
+    "entry_price": "624.321562677457",
+    "exit_price": "612.5",
+    "pnl": "-0.16440691514",
+    "fees": "0.00023877",
+    "return_pct": -0.018962593866943468,
+    "opened_at": "2026-12-03T17:29:39.898477+00:00",
+    "closed_at": "2026-12-11T14:35:00+00:00",
+    "entry_order_id": "O00000555",
+    "exit_order_id": "O00000739"
    }
   ],
   "equity_curve": [
@@ -12005,10 +12033,17 @@
     "59.73381650269770000000000000000000",
     "31.79686953502235428045262",
     "31.79686953502235428045262"
+   ],
+   [
+    "2026-12-11T16:36:10.504675+00:00",
+    "91.71991115738531718750000000000000",
+    "68.23947425769770000000000000000000",
+    "23.4804368996876171875000",
+    "23.4804368996876171875000"
    ]
   ],
-  "total_fees": "0.11760254",
-  "total_slippage": "0.23258079",
+  "total_fees": "0.11784131",
+  "total_slippage": "0.23410838",
   "total_financing": "0E-47",
   "peak_equity": "101.6251715784182113458884300000000",
   "max_drawdown": "0.09933056332317069652033262775241167"
@@ -27521,13 +27556,13 @@
    "limit_price": null,
    "stop_price": "612.61",
    "time_in_force": "gtc",
-   "status": "new",
-   "filled_quantity": "0",
-   "avg_fill_price": "0",
-   "fees_paid": "0",
-   "triggered": false,
+   "status": "filled",
+   "filled_quantity": "0.013887178",
+   "avg_fill_price": "612.5",
+   "fees_paid": "0.00023877",
+   "triggered": true,
    "created_at": "2026-12-11T07:50:25.837781+00:00",
-   "updated_at": null,
+   "updated_at": "2026-12-11T14:35:00+00:00",
    "reject_reason": null,
    "tag": "stop-loss: Puntuaci\u00f3n +0.37: t\u00e9cnico +0.42 (doble suelo, cruce dorado), noticias +0.17 (27 relevantes), tendencia alcista. Titular:",
    "reduce_only": true,
@@ -27542,14 +27577,14 @@
    "limit_price": "677.46",
    "stop_price": null,
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-11T07:50:25.837814+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-11T16:36:10.510827+00:00",
+   "reject_reason": "OCO: stop-loss: Puntuaci\u00f3n +0.37: t\u00e9cnico +0.42 (doble suelo, cruce dorado), noticias +0.17 (27 relevantes), tendencia alcista. Titular: filled",
    "tag": "take-profit: Puntuaci\u00f3n +0.37: t\u00e9cnico +0.42 (doble suelo, cruce dorado), noticias +0.17 (27 relevantes), tendencia alcista. Titular:",
    "reduce_only": true,
    "oco_group": "exits-LMT-739"
@@ -27684,8 +27719,6 @@
  "open_order_ids": [
   "O00000737",
   "O00000738",
-  "O00000739",
-  "O00000740",
   "O00000741",
   "O00000742",
   "O00000743",
@@ -27694,7 +27727,7 @@
   "O00000746"
  ],
  "order_id_counter": 747,
- "fill_id_counter": 165,
+ "fill_id_counter": 166,
  "rng_exec": {
   "bit_generator": "PCG64",
   "state": {
@@ -27704,7 +27737,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-11T14:22:33.972670+00:00",
+ "last_sync": "2026-12-11T16:36:10.504675+00:00",
  "bankrupt": false,
  "path_checked": {
   "ABBV": "2026-11-18T21:00:00+00:00",
@@ -27713,10 +27746,10 @@
   "AAPL": "2026-11-02T18:20:00+00:00",
   "USO": "2026-11-02T15:20:00+00:00",
   "CRM": "2026-10-29T14:20:00+00:00",
-  "PG": "2026-12-10T21:00:00+00:00",
+  "PG": "2026-12-11T16:35:00+00:00",
   "PFE": "2026-11-05T20:20:00+00:00",
   "QCOM": "2026-10-30T15:20:00+00:00",
-  "LLY": "2026-12-10T21:00:00+00:00",
+  "LLY": "2026-12-11T16:35:00+00:00",
   "IBM": "2026-11-03T15:40:00+00:00",
   "TXN": "2026-11-19T21:00:00+00:00",
   "TMO": "2026-11-13T17:55:00+00:00",
@@ -27738,11 +27771,11 @@
   "ABT": "2026-11-17T21:00:00+00:00",
   "XLU": "2026-12-07T16:20:00+00:00",
   "LIN": "2026-12-08T16:55:00+00:00",
-  "LMT": "2026-12-10T21:00:00+00:00",
-  "DIS": "2026-12-10T21:00:00+00:00",
+  "LMT": "2026-12-11T16:35:00+00:00",
+  "DIS": "2026-12-11T16:35:00+00:00",
   "HD": "2026-12-10T15:20:00+00:00",
   "SBUX": "2026-12-09T17:00:00+00:00",
   "MA": "2026-12-10T16:50:00+00:00",
-  "LOW": "2026-12-10T21:00:00+00:00"
+  "LOW": "2026-12-11T16:35:00+00:00"
  }
 }
