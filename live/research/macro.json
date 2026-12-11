@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T13:20:47.322575+00:00",
+ "generated_at": "2026-12-11T14:20:35.587886+00:00",
  "indicators": {
   "fed_funds": {
    "id": "fed_funds",
@@ -212,100 +212,100 @@
   "vix": {
    "id": "vix",
    "name": "VIX (volatilidad S&P 500)",
-   "value": 26.18,
+   "value": 26.25,
    "previous": 26.23,
-   "change": -0.05,
+   "change": 0.02,
    "as_of": "2026-12-11",
    "unit": "",
    "source": "yahoo",
    "series": "^VIX",
-   "change_1m_pct": 40.0,
+   "change_1m_pct": 40.37,
    "trend": "up",
-   "fetched_at": "2026-12-11T13:20:47.322575+00:00"
+   "fetched_at": "2026-12-11T14:20:35.587886+00:00"
   },
   "ust_10y_live": {
    "id": "ust_10y_live",
    "name": "Rendimiento 10 a\u00f1os (mercado)",
-   "value": 4.929,
-   "previous": 4.937,
-   "change": -0.008,
-   "as_of": "2026-12-10",
+   "value": 4.889,
+   "previous": 4.929,
+   "change": -0.04,
+   "as_of": "2026-12-11",
    "unit": "%",
    "source": "yahoo",
    "series": "^TNX",
-   "change_1m_pct": -1.08,
+   "change_1m_pct": -2.18,
    "trend": "down",
-   "fetched_at": "2026-12-11T13:20:47.322575+00:00"
+   "fetched_at": "2026-12-11T14:20:35.587886+00:00"
   },
   "ust_3m_live": {
    "id": "ust_3m_live",
    "name": "Letra 3 meses (mercado)",
-   "value": 4.24,
-   "previous": 4.243,
-   "change": -0.003,
-   "as_of": "2026-12-10",
+   "value": 4.232,
+   "previous": 4.24,
+   "change": -0.008,
+   "as_of": "2026-12-11",
    "unit": "%",
    "source": "yahoo",
    "series": "^IRX",
-   "change_1m_pct": 3.04,
-   "trend": "up",
-   "fetched_at": "2026-12-11T13:20:47.322575+00:00"
+   "change_1m_pct": 2.84,
+   "trend": "down",
+   "fetched_at": "2026-12-11T14:20:35.587886+00:00"
   },
   "dxy": {
    "id": "dxy",
    "name": "\u00cdndice d\u00f3lar (DXY)",
-   "value": 105.196,
+   "value": 105.317,
    "previous": 105.67,
-   "change": -0.474,
+   "change": -0.353,
    "as_of": "2026-12-11",
    "unit": "",
    "source": "yahoo",
    "series": "DX-Y.NYB",
-   "change_1m_pct": 2.22,
+   "change_1m_pct": 2.34,
    "trend": "up",
-   "fetched_at": "2026-12-11T13:20:47.322575+00:00"
+   "fetched_at": "2026-12-11T14:20:35.587886+00:00"
   },
   "wti": {
    "id": "wti",
    "name": "Petr\u00f3leo WTI",
-   "value": 78.16,
+   "value": 77.41,
    "previous": 81.91,
-   "change": -3.75,
+   "change": -4.5,
    "as_of": "2026-12-11",
    "unit": "USD",
    "source": "yahoo",
    "series": "CL=F",
-   "change_1m_pct": -9.67,
+   "change_1m_pct": -10.54,
    "trend": "down",
-   "fetched_at": "2026-12-11T13:20:47.322575+00:00"
+   "fetched_at": "2026-12-11T14:20:35.587886+00:00"
   },
   "gold": {
    "id": "gold",
    "name": "Oro (futuro)",
-   "value": 3741.8,
+   "value": 3735.2,
    "previous": 3745.8,
-   "change": -4.0,
+   "change": -10.6001,
    "as_of": "2026-12-11",
    "unit": "USD",
    "source": "yahoo",
    "series": "GC=F",
-   "change_1m_pct": -6.47,
+   "change_1m_pct": -6.63,
    "trend": "down",
-   "fetched_at": "2026-12-11T13:20:47.322575+00:00"
+   "fetched_at": "2026-12-11T14:20:35.587886+00:00"
   },
   "copper": {
    "id": "copper",
    "name": "Cobre (futuro)",
-   "value": 5.529,
+   "value": 5.472,
    "previous": 5.475,
-   "change": 0.054,
+   "change": -0.003,
    "as_of": "2026-12-11",
    "unit": "USD",
    "source": "yahoo",
    "series": "HG=F",
-   "change_1m_pct": -11.88,
-   "trend": "up",
-   "fetched_at": "2026-12-11T13:20:47.322575+00:00"
+   "change_1m_pct": -12.79,
+   "trend": "down",
+   "fetched_at": "2026-12-11T14:20:35.587886+00:00"
   }
  },
  "errors": {}
