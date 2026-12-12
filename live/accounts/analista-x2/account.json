@@ -10454,6 +10454,27 @@
     "79.08221493117250000000000000000000",
     "9.5342466448720406998428",
     "9.5342466448720406998428"
+   ],
+   [
+    "2026-12-12T07:51:00.061726+00:00",
+    "88.61646157604454069984280000000000",
+    "79.08221493117250000000000000000000",
+    "9.5342466448720406998428",
+    "9.5342466448720406998428"
+   ],
+   [
+    "2026-12-12T07:51:01.130335+00:00",
+    "88.61646157604454069984280000000000",
+    "79.08221493117250000000000000000000",
+    "9.5342466448720406998428",
+    "9.5342466448720406998428"
+   ],
+   [
+    "2026-12-12T07:51:01.131242+00:00",
+    "88.61646157604454069984280000000000",
+    "79.08221493117250000000000000000000",
+    "9.5342466448720406998428",
+    "9.5342466448720406998428"
    ]
   ],
   "total_fees": "0.12483191",
@@ -17906,14 +17927,14 @@
    "limit_price": null,
    "stop_price": "122.71",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-11T07:50:31.303064+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-12T07:51:01.131095+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: Puntuaci\u00f3n +0.31: t\u00e9cnico +0.23, noticias +0.16 (13 relevantes), tendencia alcista. Titular: \u00abDisney Is Up 23% in a Year",
    "reduce_only": true,
    "oco_group": "exits-DIS-355"
@@ -17927,24 +17948,66 @@
    "limit_price": "151.81",
    "stop_price": null,
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-11T07:50:31.303093+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-12T07:51:01.131139+00:00",
+   "reject_reason": "exits replaced",
    "tag": "take-profit: Puntuaci\u00f3n +0.31: t\u00e9cnico +0.23, noticias +0.16 (13 relevantes), tendencia alcista. Titular: \u00abDisney Is Up 23% in a Year",
    "reduce_only": true,
    "oco_group": "exits-DIS-355"
+  },
+  {
+   "id": "O00000357",
+   "symbol": "DIS",
+   "side": "sell",
+   "quantity": "0.072393674",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "122.72",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-12T07:51:01.131164+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: Puntuaci\u00f3n +0.26: t\u00e9cnico +0.23, noticias -0.03 (12 relevantes), tendencia alcista. Titular: \u00abNetflix Stock Takes Anothe",
+   "reduce_only": true,
+   "oco_group": "exits-DIS-357"
+  },
+  {
+   "id": "O00000358",
+   "symbol": "DIS",
+   "side": "sell",
+   "quantity": "0.072393674",
+   "order_type": "limit",
+   "limit_price": "149.66",
+   "stop_price": null,
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-12T07:51:01.131215+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "take-profit: Puntuaci\u00f3n +0.26: t\u00e9cnico +0.23, noticias -0.03 (12 relevantes), tendencia alcista. Titular: \u00abNetflix Stock Takes Anothe",
+   "reduce_only": true,
+   "oco_group": "exits-DIS-357"
   }
  ],
  "open_order_ids": [
-  "O00000355",
-  "O00000356"
+  "O00000357",
+  "O00000358"
  ],
- "order_id_counter": 357,
+ "order_id_counter": 359,
  "fill_id_counter": 102,
  "rng_exec": {
   "bit_generator": "PCG64",
@@ -17955,7 +18018,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-12T07:21:46.464133+00:00",
+ "last_sync": "2026-12-12T07:51:01.131242+00:00",
  "bankrupt": false,
  "path_checked": {
   "ABBV": "2026-11-05T15:20:00+00:00",
