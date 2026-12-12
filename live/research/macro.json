@@ -1,83 +1,83 @@
 {
- "generated_at": "2026-12-11T16:34:48.298892+00:00",
+ "generated_at": "2026-12-12T06:20:41.378784+00:00",
  "indicators": {
   "fed_funds": {
    "id": "fed_funds",
    "name": "Tipo efectivo de la Fed",
-   "value": 3.89,
+   "value": 4.14,
    "previous": 3.89,
-   "change": 0.0,
-   "as_of": "2026-12-09",
+   "change": 0.25,
+   "as_of": "2026-12-10",
    "unit": "%",
    "source": "fred",
    "series": "DFF",
-   "trend": "flat",
-   "fetched_at": "2026-12-11T07:46:39.331706+00:00"
+   "trend": "up",
+   "fetched_at": "2026-12-12T06:20:41.378784+00:00"
   },
   "ust_2y": {
    "id": "ust_2y",
    "name": "Bono EE. UU. 2 a\u00f1os",
    "value": 4.78,
-   "previous": 4.83,
-   "change": -0.05,
-   "as_of": "2026-12-09",
+   "previous": 4.78,
+   "change": 0.0,
+   "as_of": "2026-12-10",
    "unit": "%",
    "source": "fred",
    "series": "DGS2",
    "trend": "down",
-   "fetched_at": "2026-12-11T07:46:39.331706+00:00"
+   "fetched_at": "2026-12-12T06:20:41.378784+00:00"
   },
   "ust_10y": {
    "id": "ust_10y",
    "name": "Bono EE. UU. 10 a\u00f1os",
-   "value": 4.92,
-   "previous": 5.01,
-   "change": -0.09,
-   "as_of": "2026-12-09",
+   "value": 4.93,
+   "previous": 4.92,
+   "change": 0.01,
+   "as_of": "2026-12-10",
    "unit": "%",
    "source": "fred",
    "series": "DGS10",
    "trend": "down",
-   "fetched_at": "2026-12-11T07:46:39.331706+00:00"
+   "fetched_at": "2026-12-12T06:20:41.378784+00:00"
   },
   "curve_10y_2y": {
    "id": "curve_10y_2y",
    "name": "Curva 10a-2a",
-   "value": 0.15,
-   "previous": 0.14,
-   "change": 0.01,
-   "as_of": "2026-12-10",
+   "value": 0.14,
+   "previous": 0.15,
+   "change": -0.01,
+   "as_of": "2026-12-11",
    "unit": "pp",
    "source": "fred",
    "series": "T10Y2Y",
    "trend": "down",
-   "fetched_at": "2026-12-11T07:46:39.331706+00:00"
+   "fetched_at": "2026-12-12T06:20:41.378784+00:00"
   },
   "real_10y": {
    "id": "real_10y",
    "name": "Tipo real 10 a\u00f1os (TIPS)",
-   "value": 2.81,
-   "previous": 2.88,
-   "change": -0.07,
-   "as_of": "2026-12-09",
+   "value": 2.8,
+   "previous": 2.81,
+   "change": -0.01,
+   "as_of": "2026-12-10",
    "unit": "%",
    "source": "fred",
    "series": "DFII10",
    "trend": "down",
-   "fetched_at": "2026-12-11T07:46:39.331706+00:00"
+   "fetched_at": "2026-12-12T06:20:41.378784+00:00"
   },
   "hy_spread": {
    "id": "hy_spread",
    "name": "Diferencial high yield",
-   "value": 3.65,
-   "previous": 3.6,
-   "change": 0.05,
-   "as_of": "2026-12-09",
+   "value": 3.76,
+   "previous": 3.65,
+   "change": 0.11,
+   "as_of": "2026-12-10",
    "unit": "pp",
    "source": "fred",
    "series": "BAMLH0A0HYM2",
    "trend": "up",
-   "fetched_at": "2026-12-11T07:46:39.331706+00:00"
+   "fetched_at": "2026-12-12T06:20:41.378784+00:00"
   },
   "cpi_yoy": {
    "id": "cpi_yoy",
@@ -90,7 +90,7 @@
    "source": "fred",
    "series": "CPIAUCSL",
    "trend": "up",
-   "fetched_at": "2026-12-11T07:46:39.331706+00:00"
+   "fetched_at": "2026-12-12T06:20:41.378784+00:00"
   },
   "core_cpi_yoy": {
    "id": "core_cpi_yoy",
@@ -103,7 +103,7 @@
    "source": "fred",
    "series": "CPILFESL",
    "trend": "up",
-   "fetched_at": "2026-12-11T07:46:39.331706+00:00"
+   "fetched_at": "2026-12-12T06:20:41.378784+00:00"
   },
   "core_pce_yoy": {
    "id": "core_pce_yoy",
@@ -116,7 +116,7 @@
    "source": "fred",
    "series": "PCEPILFE",
    "trend": "up",
-   "fetched_at": "2026-12-11T07:46:39.331706+00:00"
+   "fetched_at": "2026-12-12T06:20:41.378784+00:00"
   },
   "unemployment": {
    "id": "unemployment",
@@ -129,7 +129,7 @@
    "source": "fred",
    "series": "UNRATE",
    "trend": "down",
-   "fetched_at": "2026-12-11T07:46:39.331706+00:00"
+   "fetched_at": "2026-12-12T06:20:41.378784+00:00"
   },
   "payrolls_change": {
    "id": "payrolls_change",
@@ -142,7 +142,7 @@
    "source": "fred",
    "series": "PAYEMS",
    "trend": "down",
-   "fetched_at": "2026-12-11T07:46:39.331706+00:00"
+   "fetched_at": "2026-12-12T06:20:41.378784+00:00"
   },
   "jobless_claims": {
    "id": "jobless_claims",
@@ -155,7 +155,7 @@
    "source": "fred",
    "series": "ICSA",
    "trend": "down",
-   "fetched_at": "2026-12-11T07:46:39.331706+00:00"
+   "fetched_at": "2026-12-12T06:20:41.378784+00:00"
   },
   "gdp_growth": {
    "id": "gdp_growth",
@@ -168,7 +168,7 @@
    "source": "fred",
    "series": "A191RL1Q225SBEA",
    "trend": "up",
-   "fetched_at": "2026-12-11T07:46:39.331706+00:00"
+   "fetched_at": "2026-12-12T06:20:41.378784+00:00"
   },
   "retail_sales_yoy": {
    "id": "retail_sales_yoy",
@@ -181,7 +181,7 @@
    "source": "fred",
    "series": "RSAFS",
    "trend": "up",
-   "fetched_at": "2026-12-11T07:46:39.331706+00:00"
+   "fetched_at": "2026-12-12T06:20:41.378784+00:00"
   },
   "consumer_sentiment": {
    "id": "consumer_sentiment",
@@ -194,7 +194,7 @@
    "source": "fred",
    "series": "UMCSENT",
    "trend": "down",
-   "fetched_at": "2026-12-11T07:46:39.331706+00:00"
+   "fetched_at": "2026-12-12T06:20:41.378784+00:00"
   },
   "m2_yoy": {
    "id": "m2_yoy",
@@ -207,105 +207,105 @@
    "source": "fred",
    "series": "M2SL",
    "trend": "up",
-   "fetched_at": "2026-12-11T07:46:39.331706+00:00"
+   "fetched_at": "2026-12-12T06:20:41.378784+00:00"
   },
   "vix": {
    "id": "vix",
    "name": "VIX (volatilidad S&P 500)",
-   "value": 23.7,
+   "value": 23.25,
    "previous": 26.23,
-   "change": -2.53,
+   "change": -2.98,
    "as_of": "2026-12-11",
    "unit": "",
    "source": "yahoo",
    "series": "^VIX",
-   "change_1m_pct": 26.74,
+   "change_1m_pct": 24.33,
    "trend": "up",
-   "fetched_at": "2026-12-11T16:34:48.298892+00:00"
+   "fetched_at": "2026-12-12T06:20:41.378784+00:00"
   },
   "ust_10y_live": {
    "id": "ust_10y_live",
    "name": "Rendimiento 10 a\u00f1os (mercado)",
-   "value": 4.871,
+   "value": 4.883,
    "previous": 4.929,
-   "change": -0.058,
+   "change": -0.046,
    "as_of": "2026-12-11",
    "unit": "%",
    "source": "yahoo",
    "series": "^TNX",
-   "change_1m_pct": -2.54,
+   "change_1m_pct": -2.3,
    "trend": "down",
-   "fetched_at": "2026-12-11T16:34:48.298892+00:00"
+   "fetched_at": "2026-12-12T06:20:41.378784+00:00"
   },
   "ust_3m_live": {
    "id": "ust_3m_live",
    "name": "Letra 3 meses (mercado)",
-   "value": 4.232,
+   "value": 4.245,
    "previous": 4.24,
-   "change": -0.008,
+   "change": 0.005,
    "as_of": "2026-12-11",
    "unit": "%",
    "source": "yahoo",
    "series": "^IRX",
-   "change_1m_pct": 2.84,
+   "change_1m_pct": 3.16,
    "trend": "down",
-   "fetched_at": "2026-12-11T16:34:48.298892+00:00"
+   "fetched_at": "2026-12-12T06:20:41.378784+00:00"
   },
   "dxy": {
    "id": "dxy",
    "name": "\u00cdndice d\u00f3lar (DXY)",
-   "value": 105.403,
+   "value": 105.51,
    "previous": 105.67,
-   "change": -0.267,
+   "change": -0.16,
    "as_of": "2026-12-11",
    "unit": "",
    "source": "yahoo",
    "series": "DX-Y.NYB",
-   "change_1m_pct": 2.42,
+   "change_1m_pct": 2.53,
    "trend": "up",
-   "fetched_at": "2026-12-11T16:34:48.298892+00:00"
+   "fetched_at": "2026-12-12T06:20:41.378784+00:00"
   },
   "wti": {
    "id": "wti",
    "name": "Petr\u00f3leo WTI",
-   "value": 76.72,
+   "value": 77.2,
    "previous": 81.91,
-   "change": -5.19,
+   "change": -4.71,
    "as_of": "2026-12-11",
    "unit": "USD",
    "source": "yahoo",
    "series": "CL=F",
-   "change_1m_pct": -11.34,
+   "change_1m_pct": -10.78,
    "trend": "down",
-   "fetched_at": "2026-12-11T16:34:48.298892+00:00"
+   "fetched_at": "2026-12-12T06:20:41.378784+00:00"
   },
   "gold": {
    "id": "gold",
    "name": "Oro (futuro)",
-   "value": 3741.7,
+   "value": 3743.7,
    "previous": 3745.8,
-   "change": -4.1001,
+   "change": -2.1001,
    "as_of": "2026-12-11",
    "unit": "USD",
    "source": "yahoo",
    "series": "GC=F",
-   "change_1m_pct": -6.47,
+   "change_1m_pct": -6.42,
    "trend": "down",
-   "fetched_at": "2026-12-11T16:34:48.298892+00:00"
+   "fetched_at": "2026-12-12T06:20:41.378784+00:00"
   },
   "copper": {
    "id": "copper",
    "name": "Cobre (futuro)",
-   "value": 5.4705,
+   "value": 5.389,
    "previous": 5.475,
-   "change": -0.0045,
+   "change": -0.086,
    "as_of": "2026-12-11",
    "unit": "USD",
    "source": "yahoo",
    "series": "HG=F",
-   "change_1m_pct": -12.81,
+   "change_1m_pct": -14.11,
    "trend": "down",
-   "fetched_at": "2026-12-11T16:34:48.298892+00:00"
+   "fetched_at": "2026-12-12T06:20:41.378784+00:00"
   }
  },
  "errors": {}
