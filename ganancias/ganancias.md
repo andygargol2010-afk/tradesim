@@ -1,10 +1,10 @@
 # Ganancia diaria de cada agente
 
-_Actualizado: 2026-12-12 09:22 UTC. USD ganados o perdidos cada día (UTC), valor al cierre del día menos el del día anterior; el día en curso se va actualizando. Datos en `ganancias.csv` (misma carpeta)._
+_Actualizado: 2026-12-12 10:19 UTC. USD ganados o perdidos cada día (UTC), valor al cierre del día menos el del día anterior; el día en curso se va actualizando. Datos en `ganancias.csv` (misma carpeta)._
 
 | Día | Aprendiz lineal | RSI adaptativo | Cruce de medias | Buy & hold | Analista discrecional | Inversor tradicional | Aprendiz ×2 | RSI adaptativo ×2 | Cruce de medias ×2 | Analista ×2 | Inversor tradicional ×2 | Combinador de señales | Combinador ×2 | Meta-agente (Hedge) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2026-12-12 | +0,00 (+0,00 %) | -0,35 (-0,43 %) | -0,59 (-0,60 %) | -0,35 (-0,40 %) | -0,22 (-0,24 %) | -0,36 (-0,38 %) | +0,00 (+0,00 %) | +0,37 (+0,45 %) | -0,72 (-0,78 %) | -0,12 (-0,13 %) | -0,29 (-0,32 %) | +0,00 (+0,00 %) | +0,00 (+0,00 %) | -0,13 (-0,14 %) |
+| 2026-12-12 | +0,00 (+0,00 %) | -0,35 (-0,43 %) | -0,59 (-0,60 %) | -0,34 (-0,38 %) | -0,22 (-0,24 %) | -0,35 (-0,38 %) | +0,00 (+0,00 %) | +0,38 (+0,46 %) | -0,72 (-0,78 %) | -0,12 (-0,13 %) | -0,29 (-0,31 %) | +0,00 (+0,00 %) | +0,00 (+0,00 %) | -0,13 (-0,14 %) |
 | 2026-12-11 | +0,00 (+0,00 %) | +0,43 (+0,53 %) | +0,19 (+0,19 %) | +0,17 (+0,19 %) | +0,01 (+0,01 %) | +0,30 (+0,32 %) | +0,00 (+0,00 %) | -1,23 (-1,48 %) | +0,25 (+0,27 %) | -0,19 (-0,21 %) | +0,33 (+0,36 %) | +0,00 (+0,00 %) | +0,00 (+0,00 %) | -0,10 (-0,10 %) |
 | 2026-12-10 | -0,12 (-0,12 %) | -1,13 (-1,39 %) | -1,34 (-1,36 %) | -1,89 (-2,09 %) | -0,59 (-0,64 %) | -2,09 (-2,20 %) | -0,18 (-0,19 %) | -2,66 (-3,10 %) | -1,11 (-1,18 %) | -0,08 (-0,09 %) | -1,86 (-2,00 %) | +0,00 (+0,00 %) | +0,00 (+0,00 %) | -0,66 (-0,68 %) |
 | 2026-12-09 | +0,23 (+0,24 %) | -0,81 (-0,99 %) | -0,03 (-0,03 %) | +0,31 (+0,34 %) | -0,08 (-0,09 %) | +0,95 (+1,01 %) | +0,79 (+0,83 %) | +0,83 (+0,98 %) | -0,13 (-0,14 %) | -0,23 (-0,26 %) | +1,07 (+1,16 %) | +0,00 (+0,00 %) | +0,00 (+0,00 %) | +0,23 (+0,24 %) |
@@ -54,4 +54,4 @@ _Actualizado: 2026-12-12 09:22 UTC. USD ganados o perdidos cada día (UTC), valo
 | 2026-10-26 | +0,00 (+0,00 %) | -0,57 (-0,57 %) | +0,03 (+0,03 %) | -0,20 (-0,20 %) | +0,22 (+0,22 %) | -0,01 (-0,01 %) | +0,00 (+0,00 %) | -0,17 (-0,17 %) | +0,28 (+0,28 %) | +0,27 (+0,27 %) | -0,07 (-0,07 %) | +0,00 (+0,00 %) | +0,00 (+0,00 %) | -0,04 (-0,04 %) |
 | 2026-10-25 | +0,00 (+0,00 %) | +0,00 (+0,00 %) | +0,00 (+0,00 %) | +0,00 (+0,00 %) | +0,00 (+0,00 %) | +0,00 (+0,00 %) | — | — | — | — | — | +0,00 (+0,00 %) | — | +0,00 (+0,00 %) |
 
-**Total desde el inicio:** Aprendiz lineal -2,13 USD · RSI adaptativo -20,03 USD · Cruce de medias -3,29 USD · Buy & hold -11,62 USD · Analista discrecional -8,56 USD · Inversor tradicional -7,29 USD · Aprendiz ×2 -3,91 USD · RSI adaptativo ×2 -17,69 USD · Cruce de medias ×2 -7,80 USD · Analista ×2 -11,38 USD · Inversor tradicional ×2 -8,59 USD · Combinador de señales +0,00 USD · Combinador ×2 +0,00 USD · Meta-agente (Hedge) -3,89 USD
+**Total desde el inicio:** Aprendiz lineal -2,13 USD · RSI adaptativo -20,03 USD · Cruce de medias -3,29 USD · Buy & hold -11,60 USD · Analista discrecional -8,56 USD · Inversor tradicional -7,29 USD · Aprendiz ×2 -3,91 USD · RSI adaptativo ×2 -17,68 USD · Cruce de medias ×2 -7,80 USD · Analista ×2 -11,38 USD · Inversor tradicional ×2 -8,59 USD · Combinador de señales +0,00 USD · Combinador ×2 +0,00 USD · Meta-agente (Hedge) -3,89 USD
