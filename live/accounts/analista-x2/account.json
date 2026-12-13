@@ -10615,6 +10615,27 @@
     "79.08221493117250000000000000000000",
     "9.5342466448720406998428",
     "9.5342466448720406998428"
+   ],
+   [
+    "2026-12-13T06:06:55.422211+00:00",
+    "88.61646157604454069984280000000000",
+    "79.08221493117250000000000000000000",
+    "9.5342466448720406998428",
+    "9.5342466448720406998428"
+   ],
+   [
+    "2026-12-13T06:06:56.968396+00:00",
+    "88.61646157604454069984280000000000",
+    "79.08221493117250000000000000000000",
+    "9.5342466448720406998428",
+    "9.5342466448720406998428"
+   ],
+   [
+    "2026-12-13T06:06:56.969185+00:00",
+    "88.61646157604454069984280000000000",
+    "79.08221493117250000000000000000000",
+    "9.5342466448720406998428",
+    "9.5342466448720406998428"
    ]
   ],
   "total_fees": "0.12483191",
@@ -18109,14 +18130,14 @@
    "limit_price": null,
    "stop_price": "122.72",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-12T07:51:01.131164+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-13T06:06:56.969010+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: Puntuaci\u00f3n +0.26: t\u00e9cnico +0.23, noticias -0.03 (12 relevantes), tendencia alcista. Titular: \u00abNetflix Stock Takes Anothe",
    "reduce_only": true,
    "oco_group": "exits-DIS-357"
@@ -18130,24 +18151,66 @@
    "limit_price": "149.66",
    "stop_price": null,
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-12T07:51:01.131215+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-13T06:06:56.969056+00:00",
+   "reject_reason": "exits replaced",
    "tag": "take-profit: Puntuaci\u00f3n +0.26: t\u00e9cnico +0.23, noticias -0.03 (12 relevantes), tendencia alcista. Titular: \u00abNetflix Stock Takes Anothe",
    "reduce_only": true,
    "oco_group": "exits-DIS-357"
+  },
+  {
+   "id": "O00000359",
+   "symbol": "DIS",
+   "side": "sell",
+   "quantity": "0.072393674",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "122.72",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-13T06:06:56.969085+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: Puntuaci\u00f3n +0.26: t\u00e9cnico +0.23, noticias -0.02 (7 relevantes), tendencia alcista. Titular: \u00abDisney Is Up 21% in a Year.",
+   "reduce_only": true,
+   "oco_group": "exits-DIS-359"
+  },
+  {
+   "id": "O00000360",
+   "symbol": "DIS",
+   "side": "sell",
+   "quantity": "0.072393674",
+   "order_type": "limit",
+   "limit_price": "149.66",
+   "stop_price": null,
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-13T06:06:56.969147+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "take-profit: Puntuaci\u00f3n +0.26: t\u00e9cnico +0.23, noticias -0.02 (7 relevantes), tendencia alcista. Titular: \u00abDisney Is Up 21% in a Year.",
+   "reduce_only": true,
+   "oco_group": "exits-DIS-359"
   }
  ],
  "open_order_ids": [
-  "O00000357",
-  "O00000358"
+  "O00000359",
+  "O00000360"
  ],
- "order_id_counter": 359,
+ "order_id_counter": 361,
  "fill_id_counter": 102,
  "rng_exec": {
   "bit_generator": "PCG64",
@@ -18158,7 +18221,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-13T03:21:46.842814+00:00",
+ "last_sync": "2026-12-13T06:06:56.969185+00:00",
  "bankrupt": false,
  "path_checked": {
   "ABBV": "2026-11-05T15:20:00+00:00",

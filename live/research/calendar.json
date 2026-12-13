@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T03:20:32.402648+00:00",
+ "generated_at": "2026-12-13T06:04:20.659582+00:00",
  "window": [
-  "2026-12-05",
-  "2027-01-11"
+  "2026-12-06",
+  "2027-01-12"
  ],
  "events": [
   {
@@ -369,6 +369,60 @@
   },
   {
    "date": "2026-12-14",
+   "title": "CPI m/m",
+   "category": "inflation",
+   "importance": "high",
+   "country": "CA",
+   "when": "2026-12-14T13:30:00+00:00",
+   "symbols": [
+    "*equities"
+   ],
+   "forecast": "-0.4%",
+   "previous": "0.2%",
+   "actual": null,
+   "confirmed": true,
+   "source": "forexfactory",
+   "notes": "",
+   "id": "aa22b952848a"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Median CPI y/y",
+   "category": "inflation",
+   "importance": "high",
+   "country": "CA",
+   "when": "2026-12-14T13:30:00+00:00",
+   "symbols": [
+    "*equities"
+   ],
+   "forecast": "2.1%",
+   "previous": "2.0%",
+   "actual": null,
+   "confirmed": true,
+   "source": "forexfactory",
+   "notes": "",
+   "id": "cc7e0139619b"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Trimmed CPI y/y",
+   "category": "inflation",
+   "importance": "high",
+   "country": "CA",
+   "when": "2026-12-14T13:30:00+00:00",
+   "symbols": [
+    "*equities"
+   ],
+   "forecast": "1.9%",
+   "previous": "1.8%",
+   "actual": null,
+   "confirmed": true,
+   "source": "forexfactory",
+   "notes": "",
+   "id": "0017fb2a79b8"
+  },
+  {
+   "date": "2026-12-14",
    "title": "ORCL quarterly earnings",
    "category": "earnings",
    "importance": "high",
@@ -405,22 +459,57 @@
   },
   {
    "date": "2026-12-15",
-   "title": "PPI (producer prices)",
+   "title": "Unemployment Rate",
+   "category": "employment",
+   "importance": "high",
+   "country": "UK",
+   "when": "2026-12-15T07:00:00+00:00",
+   "symbols": [
+    "*equities"
+   ],
+   "forecast": "4.6%",
+   "previous": "4.6%",
+   "actual": null,
+   "confirmed": true,
+   "source": "forexfactory",
+   "notes": "",
+   "id": "44e3032644ee"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Core PPI m/m",
    "category": "inflation",
-   "importance": "medium",
+   "importance": "high",
    "country": "US",
    "when": "2026-12-15T13:30:00+00:00",
    "symbols": [
-    "*equities",
-    "TLT"
+    "*all"
    ],
-   "forecast": null,
-   "previous": null,
+   "forecast": "0.2%",
+   "previous": "0.3%",
    "actual": null,
-   "confirmed": false,
-   "source": "rules",
-   "notes": "estimated date (BLS/BEA usual schedule); confirmed when the week's calendar lists it",
-   "id": "dc41109363b2"
+   "confirmed": true,
+   "source": "forexfactory",
+   "notes": "",
+   "id": "59a6fb831e09"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "PPI m/m",
+   "category": "inflation",
+   "importance": "high",
+   "country": "US",
+   "when": "2026-12-15T13:30:00+00:00",
+   "symbols": [
+    "*all"
+   ],
+   "forecast": "-0.2%",
+   "previous": "0.3%",
+   "actual": null,
+   "confirmed": true,
+   "source": "forexfactory",
+   "notes": "",
+   "id": "f4a12948c0b6"
   },
   {
    "date": "2026-12-15",
@@ -460,21 +549,57 @@
   },
   {
    "date": "2026-12-16",
-   "title": "Retail sales",
-   "category": "consumer",
-   "importance": "medium",
-   "country": "US",
-   "when": "2026-12-16T13:30:00+00:00",
+   "title": "CPI y/y",
+   "category": "inflation",
+   "importance": "high",
+   "country": "UK",
+   "when": "2026-12-16T07:00:00+00:00",
    "symbols": [
     "*equities"
    ],
-   "forecast": null,
-   "previous": null,
+   "forecast": "3.7%",
+   "previous": "3.6%",
    "actual": null,
-   "confirmed": false,
-   "source": "rules",
-   "notes": "estimated date (BLS/BEA usual schedule); confirmed when the week's calendar lists it",
-   "id": "2ecf2b45250b"
+   "confirmed": true,
+   "source": "forexfactory",
+   "notes": "",
+   "id": "091651f6e07e"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Core Retail Sales m/m",
+   "category": "consumer",
+   "importance": "high",
+   "country": "US",
+   "when": "2026-12-16T13:30:00+00:00",
+   "symbols": [
+    "*all"
+   ],
+   "forecast": "-0.1%",
+   "previous": "0.6%",
+   "actual": null,
+   "confirmed": true,
+   "source": "forexfactory",
+   "notes": "",
+   "id": "d618657331f3"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Retail Sales m/m",
+   "category": "consumer",
+   "importance": "high",
+   "country": "US",
+   "when": "2026-12-16T13:30:00+00:00",
+   "symbols": [
+    "*all"
+   ],
+   "forecast": "0.0%",
+   "previous": "0.2%",
+   "actual": null,
+   "confirmed": true,
+   "source": "forexfactory",
+   "notes": "",
+   "id": "4cc7a3a97d4f"
   },
   {
    "date": "2026-12-16",
@@ -496,6 +621,116 @@
   },
   {
    "date": "2026-12-17",
+   "title": "Monetary Policy Summary",
+   "category": "central_bank",
+   "importance": "high",
+   "country": "UK",
+   "when": "2026-12-17T12:00:00+00:00",
+   "symbols": [
+    "*equities"
+   ],
+   "forecast": null,
+   "previous": null,
+   "actual": null,
+   "confirmed": true,
+   "source": "forexfactory",
+   "notes": "",
+   "id": "3be041dc18cc"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "MPC Official Bank Rate Votes",
+   "category": "central_bank",
+   "importance": "high",
+   "country": "UK",
+   "when": "2026-12-17T12:00:00+00:00",
+   "symbols": [
+    "*equities"
+   ],
+   "forecast": "6-0-3",
+   "previous": "9-0-0",
+   "actual": null,
+   "confirmed": true,
+   "source": "forexfactory",
+   "notes": "",
+   "id": "bd4773b96191"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Official Bank Rate",
+   "category": "central_bank",
+   "importance": "high",
+   "country": "UK",
+   "when": "2026-12-17T12:00:00+00:00",
+   "symbols": [
+    "*equities"
+   ],
+   "forecast": "4.25%",
+   "previous": "4.00%",
+   "actual": null,
+   "confirmed": true,
+   "source": "forexfactory",
+   "notes": "",
+   "id": "73d296d9b01f"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Main Refinancing Rate",
+   "category": "central_bank",
+   "importance": "high",
+   "country": "EU",
+   "when": "2026-12-17T13:15:00+00:00",
+   "symbols": [
+    "*equities",
+    "EEM"
+   ],
+   "forecast": "2.90%",
+   "previous": "2.65%",
+   "actual": null,
+   "confirmed": true,
+   "source": "forexfactory",
+   "notes": "",
+   "id": "6e4f7265db65"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Monetary Policy Statement",
+   "category": "central_bank",
+   "importance": "high",
+   "country": "EU",
+   "when": "2026-12-17T13:15:00+00:00",
+   "symbols": [
+    "*equities",
+    "EEM"
+   ],
+   "forecast": null,
+   "previous": null,
+   "actual": null,
+   "confirmed": true,
+   "source": "forexfactory",
+   "notes": "",
+   "id": "0f09814b2bc9"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Philly Fed Manufacturing Index",
+   "category": "central_bank",
+   "importance": "medium",
+   "country": "US",
+   "when": "2026-12-17T13:30:00+00:00",
+   "symbols": [
+    "*all"
+   ],
+   "forecast": "11.8",
+   "previous": "6.3",
+   "actual": null,
+   "confirmed": true,
+   "source": "forexfactory",
+   "notes": "",
+   "id": "713913f3386d"
+  },
+  {
+   "date": "2026-12-17",
    "title": "Initial jobless claims",
    "category": "employment",
    "importance": "low",
@@ -512,6 +747,61 @@
    "source": "rules",
    "notes": "published every Thursday",
    "id": "fb362b1de347"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "ECB Press Conference",
+   "category": "central_bank",
+   "importance": "high",
+   "country": "EU",
+   "when": "2026-12-17T13:45:00+00:00",
+   "symbols": [
+    "*equities",
+    "EEM"
+   ],
+   "forecast": null,
+   "previous": null,
+   "actual": null,
+   "confirmed": true,
+   "source": "forexfactory",
+   "notes": "",
+   "id": "4957b3278062"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "BOJ Policy Rate",
+   "category": "central_bank",
+   "importance": "high",
+   "country": "JP",
+   "when": "2026-12-18T03:30:00+00:00",
+   "symbols": [
+    "*equities"
+   ],
+   "forecast": "<1.50%",
+   "previous": "<1.25%",
+   "actual": null,
+   "confirmed": true,
+   "source": "forexfactory",
+   "notes": "",
+   "id": "c68956724524"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Monetary Policy Statement",
+   "category": "central_bank",
+   "importance": "high",
+   "country": "JP",
+   "when": "2026-12-18T03:30:00+00:00",
+   "symbols": [
+    "*equities"
+   ],
+   "forecast": null,
+   "previous": null,
+   "actual": null,
+   "confirmed": true,
+   "source": "forexfactory",
+   "notes": "",
+   "id": "17750acf4ac1"
   },
   {
    "date": "2026-12-17",
@@ -569,6 +859,60 @@
   },
   {
    "date": "2026-12-18",
+   "title": "BOJ Press Conference",
+   "category": "central_bank",
+   "importance": "high",
+   "country": "JP",
+   "when": "2026-12-18T06:30:00+00:00",
+   "symbols": [
+    "*equities"
+   ],
+   "forecast": null,
+   "previous": null,
+   "actual": null,
+   "confirmed": true,
+   "source": "forexfactory",
+   "notes": "",
+   "id": "721d1ff4fa4b"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Revised UoM Consumer Sentiment",
+   "category": "consumer",
+   "importance": "medium",
+   "country": "US",
+   "when": "2026-12-18T15:00:00+00:00",
+   "symbols": [
+    "*all"
+   ],
+   "forecast": "55.8",
+   "previous": "55.7",
+   "actual": null,
+   "confirmed": true,
+   "source": "forexfactory",
+   "notes": "",
+   "id": "9cd27fd53989"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Revised UoM Inflation Expectations",
+   "category": "inflation",
+   "importance": "medium",
+   "country": "US",
+   "when": "2026-12-18T15:00:00+00:00",
+   "symbols": [
+    "*all"
+   ],
+   "forecast": null,
+   "previous": "3.5%",
+   "actual": null,
+   "confirmed": true,
+   "source": "forexfactory",
+   "notes": "",
+   "id": "af80343fd482"
+  },
+  {
+   "date": "2026-12-18",
    "title": "Quarterly options/futures expiry (quad witching)",
    "category": "options_expiry",
    "importance": "medium",
@@ -623,6 +967,24 @@
    "id": "4158f74815d0"
   },
   {
+   "date": "2026-12-24",
+   "title": "PM ex-dividend date",
+   "category": "dividend",
+   "importance": "low",
+   "country": "US",
+   "when": null,
+   "symbols": [
+    "PM"
+   ],
+   "forecast": null,
+   "previous": null,
+   "actual": null,
+   "confirmed": true,
+   "source": "yahoo",
+   "notes": "buyers from this date do not receive the next dividend",
+   "id": "41bf129fb07a"
+  },
+  {
    "date": "2026-12-25",
    "title": "PCE inflation / personal income and outlays",
    "category": "inflation",
@@ -657,6 +1019,24 @@
    "source": "exchange",
    "notes": "no stock trading; crypto keeps trading",
    "id": "08ec28b69d32"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "GE ex-dividend date",
+   "category": "dividend",
+   "importance": "low",
+   "country": "US",
+   "when": null,
+   "symbols": [
+    "GE"
+   ],
+   "forecast": null,
+   "previous": null,
+   "actual": null,
+   "confirmed": true,
+   "source": "yahoo",
+   "notes": "buyers from this date do not receive the next dividend",
+   "id": "7d768011979b"
   },
   {
    "date": "2026-12-30",
@@ -911,12 +1291,48 @@
    "source": "yahoo",
    "notes": "buyers from this date do not receive the next dividend",
    "id": "81bfcf5cb53c"
+  },
+  {
+   "date": "2027-01-12",
+   "title": "CPI (consumer prices)",
+   "category": "inflation",
+   "importance": "high",
+   "country": "US",
+   "when": "2027-01-12T13:30:00+00:00",
+   "symbols": [
+    "*all"
+   ],
+   "forecast": null,
+   "previous": null,
+   "actual": null,
+   "confirmed": false,
+   "source": "rules",
+   "notes": "estimated date (BLS/BEA usual schedule); confirmed when the week's calendar lists it",
+   "id": "1435be14be1b"
+  },
+  {
+   "date": "2027-01-12",
+   "title": "UNH quarterly earnings",
+   "category": "earnings",
+   "importance": "high",
+   "country": "US",
+   "when": null,
+   "symbols": [
+    "UNH"
+   ],
+   "forecast": "EPS 2.27, revenue 112.4B",
+   "previous": null,
+   "actual": null,
+   "confirmed": true,
+   "source": "yahoo",
+   "notes": "consensus estimates from Yahoo",
+   "id": "457bb44a7226"
   }
  ],
  "sources": {
   "fomc": "federalreserve.gov",
-  "forexfactory": "13 events this week",
-  "companies": "18 earnings/dividend events"
+  "forexfactory": "21 events this week",
+  "companies": "21 earnings/dividend events"
  },
  "errors": {},
  "researched_at": null
