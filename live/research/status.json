@@ -1,7 +1,8 @@
 {
- "started_at": "2026-12-13T13:20:38.057918+00:00",
+ "started_at": "2026-12-13T14:20:47.114014+00:00",
  "errors": {
-  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/"
+  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/",
+  "news:google:crypto_policy": "https://news.google.com/rss/search?q=SEC+crypto+OR+bitcoin+ETF+OR+stablecoin+regulation+when%3A2d&hl=en-US&gl=US&ceid=US:en: HTTP 429 for https://news.google.com/rss/search?q=SEC+crypto+OR+bitcoin+ETF"
  },
  "llm": "local",
  "engines": [
@@ -15,13 +16,13 @@
   "researched_at": null
  },
  "news_engines": {
-  "local": 233
+  "local": 70
  },
  "news": {
-  "fetched": 1808,
-  "new": 208,
-  "stored": 10149,
-  "triaged": 208,
+  "fetched": 1721,
+  "new": 45,
+  "stored": 10164,
+  "triaged": 45,
   "deep_analyses": 25,
   "untriaged_backlog": 0
  },
@@ -32,7 +33,7 @@
   "by_model": {},
   "cost_usd_estimate": 0.0
  },
- "duration_s": 185.6,
+ "duration_s": 49.8,
  "llm_usage_total": {
   "by_model": {},
   "cost_usd_estimate": 0.0
