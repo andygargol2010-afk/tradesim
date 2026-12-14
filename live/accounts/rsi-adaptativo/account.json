@@ -40,7 +40,7 @@
  },
  "portfolio": {
   "initial_cash": "100",
-  "cash": "38.19411192722284600000000000000000",
+  "cash": "44.71941429250284600000000000000000",
   "margin": {
    "max_leverage": "1",
    "maintenance_margin": "0.25",
@@ -58,19 +58,19 @@
     "opened_at": "2026-12-07T15:41:28.640628+00:00",
     "realized_pnl": "0.68305806788",
     "fees_paid": "0.00038856",
-    "mark_price": "31.134999999999998",
+    "mark_price": "31.125",
     "entry_order_id": "O00000116"
    },
    {
     "symbol": "BAC",
-    "quantity": "0.147502447",
-    "avg_price": "46.74",
+    "quantity": "0",
+    "avg_price": "0",
     "open_fees": "0",
-    "opened_at": "2026-12-07T15:41:32.735845+00:00",
-    "realized_pnl": "-0.36022998118",
-    "fees_paid": "0.00033910",
+    "opened_at": null,
+    "realized_pnl": "-0.72898609868",
+    "fees_paid": "0.00054499",
     "mark_price": "44.50199890136719",
-    "entry_order_id": "O00000120"
+    "entry_order_id": null
    },
    {
     "symbol": "CAT",
@@ -223,7 +223,7 @@
     "opened_at": "2026-12-03T17:29:12.423629+00:00",
     "realized_pnl": "0.00269260761",
     "fees_paid": "0.00003926",
-    "mark_price": "105.155",
+    "mark_price": "105.17",
     "entry_order_id": "O00000102"
    },
    {
@@ -267,7 +267,7 @@
     "opened_at": "2026-12-07T15:41:31.980851+00:00",
     "realized_pnl": "-0.00041688172",
     "fees_paid": "0.00003754",
-    "mark_price": "59.23500061035156",
+    "mark_price": "58.970001220703125",
     "entry_order_id": "O00000117"
    },
    {
@@ -278,7 +278,7 @@
     "opened_at": "2026-12-07T15:41:32.157384+00:00",
     "realized_pnl": "-0.00051946828",
     "fees_paid": "0.00003624",
-    "mark_price": "100.02999877929688",
+    "mark_price": "99.94499969482422",
     "entry_order_id": "O00000118"
    },
    {
@@ -289,7 +289,7 @@
     "opened_at": "2026-12-07T15:41:32.347315+00:00",
     "realized_pnl": "-0.00026817720",
     "fees_paid": "0.00003520",
-    "mark_price": "166.01499938964844",
+    "mark_price": "166.07999999999998",
     "entry_order_id": "O00000119"
    },
    {
@@ -1228,6 +1228,20 @@
     "slippage_cost": "0.0006424",
     "realized_pnl": "-0.31108132835",
     "timestamp": "2026-12-14T16:50:00+00:00"
+   },
+   {
+    "id": "F00000067",
+    "order_id": "O00000142",
+    "symbol": "BAC",
+    "side": "sell",
+    "quantity": "0.147502447",
+    "price": "44.24",
+    "notional": "6.52550826",
+    "fee": "0.00020589",
+    "liquidity": "taker",
+    "slippage_cost": "0.00221269",
+    "realized_pnl": "-0.3687561175",
+    "timestamp": "2026-12-14T17:29:20.064829+00:00"
    }
   ],
   "closed_trades": [
@@ -1706,6 +1720,20 @@
     "closed_at": "2026-12-14T16:50:00+00:00",
     "entry_order_id": "O00000113",
     "exit_order_id": "O00000139"
+   },
+   {
+    "symbol": "BAC",
+    "direction": "long",
+    "quantity": "0.147502447",
+    "entry_price": "46.74",
+    "exit_price": "44.24",
+    "pnl": "-0.3689620075",
+    "fees": "0.00020589",
+    "return_pct": -0.05351724093388981,
+    "opened_at": "2026-12-07T15:41:32.735845+00:00",
+    "closed_at": "2026-12-14T17:29:20.064829+00:00",
+    "entry_order_id": "O00000120",
+    "exit_order_id": "O00000142"
    }
   ],
   "equity_curve": [
@@ -10220,13 +10248,20 @@
     "38.19411192722284600000000000000000",
     "41.478551576223011570516268",
     "41.478551576223011570516268"
+   ],
+   [
+    "2026-12-14T17:29:36.072456+00:00",
+    "79.59789301501631457580288500000000",
+    "44.71941429250284600000000000000000",
+    "34.878478722513468575802885",
+    "34.878478722513468575802885"
    ]
   ],
-  "total_fees": "0.48427572",
-  "total_slippage": "0.15070428",
+  "total_fees": "0.48448161",
+  "total_slippage": "0.15291697",
   "total_financing": "0E-47",
   "peak_equity": "101.0701900319420356153856120000000",
-  "max_drawdown": "0.2117095705641173070100324891792850"
+  "max_drawdown": "0.2124493583136596069509911129268333"
  },
  "orders": [
   {
@@ -13199,13 +13234,13 @@
    "limit_price": null,
    "stop_price": "44.26",
    "time_in_force": "gtc",
-   "status": "new",
-   "filled_quantity": "0",
-   "avg_fill_price": "0",
-   "fees_paid": "0",
-   "triggered": false,
+   "status": "filled",
+   "filled_quantity": "0.147502447",
+   "avg_fill_price": "44.24",
+   "fees_paid": "0.00020589",
+   "triggered": true,
    "created_at": "2026-12-09T14:56:28.081771+00:00",
-   "updated_at": null,
+   "updated_at": "2026-12-14T17:29:20.064829+00:00",
    "reject_reason": null,
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
@@ -13346,14 +13381,14 @@
    "limit_price": null,
    "stop_price": "104.16",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-11T16:36:06.568321+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-14T17:29:36.839985+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-TIP-149"
@@ -13420,18 +13455,38 @@
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-ORCL-152"
+  },
+  {
+   "id": "O00000153",
+   "symbol": "TIP",
+   "side": "sell",
+   "quantity": "0.072073664",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "104.26",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-14T17:29:36.840040+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-TIP-153"
   }
  ],
  "open_order_ids": [
   "O00000141",
-  "O00000142",
   "O00000148",
-  "O00000149",
   "O00000151",
-  "O00000152"
+  "O00000152",
+  "O00000153"
  ],
- "order_id_counter": 153,
- "fill_id_counter": 67,
+ "order_id_counter": 154,
+ "fill_id_counter": 68,
  "rng_exec": {
   "bit_generator": "PCG64",
   "state": {
@@ -13441,11 +13496,11 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-14T17:22:19.040753+00:00",
+ "last_sync": "2026-12-14T17:29:36.072456+00:00",
  "bankrupt": false,
  "path_checked": {
-  "FXI": "2026-12-14T17:20:00+00:00",
-  "BAC": "2026-12-14T17:20:00+00:00",
+  "FXI": "2026-12-14T17:25:00+00:00",
+  "BAC": "2026-12-14T17:25:00+00:00",
   "CAT": "2026-11-20T20:20:00+00:00",
   "GE": "2026-11-20T20:20:00+00:00",
   "T": "2026-12-01T19:20:00+00:00",
@@ -13459,13 +13514,13 @@
   "BTC-USD": "2026-12-04T23:20:00+00:00",
   "DOGE-USD": "2026-12-04T22:40:00+00:00",
   "DOT-USD": "2026-12-04T18:20:00+00:00",
-  "TIP": "2026-12-14T17:20:00+00:00",
+  "TIP": "2026-12-14T17:25:00+00:00",
   "AVAX-USD": "2026-12-04T23:20:00+00:00",
   "XLM-USD": "2026-12-04T23:20:00+00:00",
   "MSFT": "2026-12-14T17:20:00+00:00",
-  "NFLX": "2026-12-14T17:20:00+00:00",
-  "ORCL": "2026-12-14T17:20:00+00:00",
-  "CRM": "2026-12-14T17:20:00+00:00",
+  "NFLX": "2026-12-14T17:25:00+00:00",
+  "ORCL": "2026-12-14T17:25:00+00:00",
+  "CRM": "2026-12-14T17:25:00+00:00",
   "ADBE": "2026-12-10T15:20:00+00:00"
  }
 }
