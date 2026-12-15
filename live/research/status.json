@@ -1,7 +1,9 @@
 {
- "started_at": "2026-12-15T10:20:49.131161+00:00",
+ "started_at": "2026-12-15T11:20:34.131394+00:00",
  "errors": {
-  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/"
+  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/",
+  "news:google:fed": "https://news.google.com/rss/search?q=%22Federal+Reserve%22+OR+FOMC+OR+Powell+rates+when%3A2d&hl=en-US&gl=US&ceid=US:en: HTTP 429 for https://news.google.com/rss/search?q=%22Federal+Reserve%22+OR+FOMC+",
+  "news:google:jobs": "https://news.google.com/rss/search?q=%22jobs+report%22+OR+payrolls+OR+unemployment+rate+OR+%22jobless+claims%22+when%3A2d&hl=en-US&gl=US&ceid=US:en: HTTP 429 for https://news.google.com/rss/search?q=%"
  },
  "llm": "local",
  "engines": [
@@ -11,17 +13,17 @@
   "indicators": 23
  },
  "calendar": {
-  "events": 76,
+  "events": 75,
   "researched_at": null
  },
  "news_engines": {
-  "local": 355
+  "local": 87
  },
  "news": {
-  "fetched": 1693,
-  "new": 330,
-  "stored": 10156,
-  "triaged": 330,
+  "fetched": 1564,
+  "new": 62,
+  "stored": 10137,
+  "triaged": 62,
   "deep_analyses": 25,
   "untriaged_backlog": 0
  },
@@ -32,7 +34,7 @@
   "by_model": {},
   "cost_usd_estimate": 0.0
  },
- "duration_s": 183.2,
+ "duration_s": 59.1,
  "llm_usage_total": {
   "by_model": {},
   "cost_usd_estimate": 0.0
