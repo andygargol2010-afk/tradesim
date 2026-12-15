@@ -12502,6 +12502,27 @@
     "80.35773233264770000000000000000000",
     "10.9693981434685215998929",
     "10.9693981434685215998929"
+   ],
+   [
+    "2026-12-15T12:12:48.165313+00:00",
+    "91.32713047611622159989290000000000",
+    "80.35773233264770000000000000000000",
+    "10.9693981434685215998929",
+    "10.9693981434685215998929"
+   ],
+   [
+    "2026-12-15T12:12:49.653924+00:00",
+    "91.32713047611622159989290000000000",
+    "80.35773233264770000000000000000000",
+    "10.9693981434685215998929",
+    "10.9693981434685215998929"
+   ],
+   [
+    "2026-12-15T12:12:49.654958+00:00",
+    "91.32713047611622159989290000000000",
+    "80.35773233264770000000000000000000",
+    "10.9693981434685215998929",
+    "10.9693981434685215998929"
    ]
   ],
   "total_fees": "0.11818863",
@@ -28438,14 +28459,14 @@
    "limit_price": null,
    "stop_price": "1311.15",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-14T05:53:56.713273+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-15T12:12:49.654809+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: Puntuaci\u00f3n +0.25: t\u00e9cnico +0.20, noticias +0.08 (20 relevantes), tendencia alcista. Titular: \u00abBoom or Bubble? Lilly, Nov",
    "reduce_only": true,
    "oco_group": "exits-LLY-759"
@@ -28459,14 +28480,14 @@
    "limit_price": "1502.3",
    "stop_price": null,
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-14T05:53:56.713334+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-15T12:12:49.654851+00:00",
+   "reject_reason": "exits replaced",
    "tag": "take-profit: Puntuaci\u00f3n +0.25: t\u00e9cnico +0.20, noticias +0.08 (20 relevantes), tendencia alcista. Titular: \u00abBoom or Bubble? Lilly, Nov",
    "reduce_only": true,
    "oco_group": "exits-LLY-759"
@@ -28512,15 +28533,57 @@
    "tag": "take-profit: Puntuaci\u00f3n +0.24: t\u00e9cnico +0.23, noticias -0.09 (6 relevantes), tendencia alcista. Titular: \u00abDisney Is Up 21% in a Year.",
    "reduce_only": true,
    "oco_group": "exits-DIS-761"
+  },
+  {
+   "id": "O00000763",
+   "symbol": "LLY",
+   "side": "sell",
+   "quantity": "0.004308687",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "1311.46",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-15T12:12:49.654877+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: Puntuaci\u00f3n +0.20: t\u00e9cnico -0.01, noticias +0.29 (21 relevantes), tendencia alcista. Titular: \u00abEli Lilly Is Near Its High",
+   "reduce_only": true,
+   "oco_group": "exits-LLY-763"
+  },
+  {
+   "id": "O00000764",
+   "symbol": "LLY",
+   "side": "sell",
+   "quantity": "0.004308687",
+   "order_type": "limit",
+   "limit_price": "1455.42",
+   "stop_price": null,
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-15T12:12:49.654928+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "take-profit: Puntuaci\u00f3n +0.20: t\u00e9cnico -0.01, noticias +0.29 (21 relevantes), tendencia alcista. Titular: \u00abEli Lilly Is Near Its High",
+   "reduce_only": true,
+   "oco_group": "exits-LLY-763"
   }
  ],
  "open_order_ids": [
-  "O00000759",
-  "O00000760",
   "O00000761",
-  "O00000762"
+  "O00000762",
+  "O00000763",
+  "O00000764"
  ],
- "order_id_counter": 763,
+ "order_id_counter": 765,
  "fill_id_counter": 168,
  "rng_exec": {
   "bit_generator": "PCG64",
@@ -28531,7 +28594,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-15T11:21:59.893677+00:00",
+ "last_sync": "2026-12-15T12:12:49.654958+00:00",
  "bankrupt": false,
  "path_checked": {
   "ABBV": "2026-11-18T21:00:00+00:00",
