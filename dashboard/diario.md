@@ -1,6 +1,6 @@
 # Diario de la simulación
 
-_Actualizado: 2026-12-15 02:15 UTC. Una entrada por día, la más reciente primero. Cada agente escribe su propia parte al decidir; la situación del mercado se compila de los datos._
+_Actualizado: 2026-12-16 00:21 UTC. Una entrada por día, la más reciente primero. Cada agente escribe su propia parte al decidir; la situación del mercado se compila de los datos._
 
 ## Patrones acumulados: qué hace cada agente según la situación
 
@@ -16,7 +16,7 @@ _Actualizado: 2026-12-15 02:15 UTC. Una entrada por día, la más reciente prime
 | Aprendiz lineal | solo cripto · tensión · bajista | 2 | 0 | 0 | 0 | +0,00 % |
 | Aprendiz lineal | solo cripto · tensión · lateral | 1 | 0 | 0 | 0 | +0,00 % |
 | Aprendiz lineal | tensión · alcista | 1 | 0 | 0 | 0 | +0,00 % |
-| Aprendiz lineal | tensión · bajista | 7 | 2 | 1 | 2 | -0,11 % |
+| Aprendiz lineal | tensión · bajista | 8 | 2 | 1 | 2 | -0,10 % |
 | Aprendiz lineal | tensión · lateral | 4 | 1 | 0 | 1 | -0,11 % |
 | RSI adaptativo | normal · alcista | 8 | 1 | 8 | 0 | +0,88 % |
 | RSI adaptativo | normal · bajista | 3 | 2 | 3 | 0 | -3,95 % |
@@ -28,7 +28,7 @@ _Actualizado: 2026-12-15 02:15 UTC. Una entrada por día, la más reciente prime
 | RSI adaptativo | solo cripto · tensión · bajista | 2 | 0 | 0 | 0 | +0,14 % |
 | RSI adaptativo | solo cripto · tensión · lateral | 1 | 0 | 0 | 0 | +0,00 % |
 | RSI adaptativo | tensión · alcista | 1 | 0 | 0 | 0 | -0,12 % |
-| RSI adaptativo | tensión · bajista | 7 | 3 | 9 | 9 | -1,20 % |
+| RSI adaptativo | tensión · bajista | 8 | 3 | 9 | 9 | -1,02 % |
 | RSI adaptativo | tensión · lateral | 4 | 1 | 2 | 0 | -0,26 % |
 | Cruce de medias | normal · alcista | 8 | 4 | 26 | 8 | +0,47 % |
 | Cruce de medias | normal · bajista | 3 | 2 | 4 | 4 | -0,29 % |
@@ -40,7 +40,7 @@ _Actualizado: 2026-12-15 02:15 UTC. Una entrada por día, la más reciente prime
 | Cruce de medias | solo cripto · tensión · bajista | 2 | 0 | 0 | 0 | +0,00 % |
 | Cruce de medias | solo cripto · tensión · lateral | 1 | 0 | 0 | 0 | +0,00 % |
 | Cruce de medias | tensión · alcista | 1 | 0 | 0 | 0 | +0,87 % |
-| Cruce de medias | tensión · bajista | 7 | 2 | 7 | 8 | -1,07 % |
+| Cruce de medias | tensión · bajista | 8 | 2 | 7 | 8 | -1,09 % |
 | Cruce de medias | tensión · lateral | 4 | 0 | 0 | 0 | +0,19 % |
 | Buy & hold | normal · alcista | 8 | 1 | 20 | 0 | +0,85 % |
 | Buy & hold | normal · bajista | 3 | 0 | 0 | 0 | -1,62 % |
@@ -52,7 +52,7 @@ _Actualizado: 2026-12-15 02:15 UTC. Una entrada por día, la más reciente prime
 | Buy & hold | solo cripto · tensión · bajista | 2 | 0 | 0 | 0 | -0,07 % |
 | Buy & hold | solo cripto · tensión · lateral | 1 | 0 | 0 | 0 | -0,14 % |
 | Buy & hold | tensión · alcista | 1 | 0 | 0 | 0 | +3,19 % |
-| Buy & hold | tensión · bajista | 7 | 0 | 0 | 0 | -1,80 % |
+| Buy & hold | tensión · bajista | 8 | 0 | 0 | 0 | -1,76 % |
 | Buy & hold | tensión · lateral | 4 | 0 | 0 | 0 | -0,35 % |
 | Analista discrecional | normal · alcista | 8 | 5 | 20 | 9 | +0,28 % |
 | Analista discrecional | normal · bajista | 3 | 2 | 4 | 7 | -0,30 % |
@@ -64,7 +64,7 @@ _Actualizado: 2026-12-15 02:15 UTC. Una entrada por día, la más reciente prime
 | Analista discrecional | solo cripto · tensión · bajista | 2 | 1 | 1 | 0 | -0,32 % |
 | Analista discrecional | solo cripto · tensión · lateral | 1 | 1 | 2 | 0 | -0,09 % |
 | Analista discrecional | tensión · alcista | 1 | 0 | 0 | 0 | +0,12 % |
-| Analista discrecional | tensión · bajista | 7 | 3 | 12 | 6 | -0,74 % |
+| Analista discrecional | tensión · bajista | 8 | 3 | 12 | 6 | -0,67 % |
 | Analista discrecional | tensión · lateral | 4 | 0 | 0 | 0 | -0,37 % |
 | Inversor tradicional | normal · alcista | 8 | 1 | 15 | 0 | +0,85 % |
 | Inversor tradicional | normal · bajista | 3 | 0 | 0 | 0 | -1,30 % |
@@ -76,7 +76,7 @@ _Actualizado: 2026-12-15 02:15 UTC. Una entrada por día, la más reciente prime
 | Inversor tradicional | solo cripto · tensión · bajista | 2 | 0 | 0 | 0 | -0,03 % |
 | Inversor tradicional | solo cripto · tensión · lateral | 1 | 0 | 0 | 0 | -0,01 % |
 | Inversor tradicional | tensión · alcista | 1 | 0 | 0 | 0 | +3,40 % |
-| Inversor tradicional | tensión · bajista | 7 | 0 | 0 | 0 | -1,68 % |
+| Inversor tradicional | tensión · bajista | 8 | 0 | 0 | 0 | -1,67 % |
 | Inversor tradicional | tensión · lateral | 4 | 0 | 0 | 0 | -0,18 % |
 | Aprendiz ×2 | normal · alcista | 8 | 0 | 0 | 0 | +0,00 % |
 | Aprendiz ×2 | normal · bajista | 3 | 0 | 0 | 0 | -0,40 % |
@@ -88,7 +88,7 @@ _Actualizado: 2026-12-15 02:15 UTC. Una entrada por día, la más reciente prime
 | Aprendiz ×2 | solo cripto · tensión · bajista | 2 | 0 | 0 | 0 | +0,00 % |
 | Aprendiz ×2 | solo cripto · tensión · lateral | 1 | 0 | 0 | 0 | +0,00 % |
 | Aprendiz ×2 | tensión · alcista | 1 | 0 | 0 | 0 | +0,00 % |
-| Aprendiz ×2 | tensión · bajista | 7 | 2 | 2 | 3 | -0,22 % |
+| Aprendiz ×2 | tensión · bajista | 8 | 2 | 2 | 3 | -0,19 % |
 | Aprendiz ×2 | tensión · lateral | 4 | 1 | 0 | 2 | -0,38 % |
 | RSI adaptativo ×2 | normal · alcista | 8 | 1 | 1 | 0 | +0,67 % |
 | RSI adaptativo ×2 | normal · bajista | 3 | 1 | 1 | 0 | -3,63 % |
@@ -100,7 +100,7 @@ _Actualizado: 2026-12-15 02:15 UTC. Una entrada por día, la más reciente prime
 | RSI adaptativo ×2 | solo cripto · tensión · bajista | 2 | 1 | 1 | 0 | +0,16 % |
 | RSI adaptativo ×2 | solo cripto · tensión · lateral | 1 | 0 | 0 | 0 | +0,00 % |
 | RSI adaptativo ×2 | tensión · alcista | 1 | 0 | 0 | 0 | +3,09 % |
-| RSI adaptativo ×2 | tensión · bajista | 7 | 1 | 1 | 0 | -0,90 % |
+| RSI adaptativo ×2 | tensión · bajista | 8 | 1 | 1 | 0 | -0,99 % |
 | RSI adaptativo ×2 | tensión · lateral | 4 | 0 | 0 | 0 | -0,90 % |
 | Cruce de medias ×2 | normal · alcista | 8 | 1 | 12 | 0 | +0,37 % |
 | Cruce de medias ×2 | normal · bajista | 3 | 1 | 2 | 3 | -0,31 % |
@@ -112,7 +112,7 @@ _Actualizado: 2026-12-15 02:15 UTC. Una entrada por día, la más reciente prime
 | Cruce de medias ×2 | solo cripto · tensión · bajista | 2 | 0 | 0 | 0 | +0,00 % |
 | Cruce de medias ×2 | solo cripto · tensión · lateral | 1 | 0 | 0 | 0 | +0,00 % |
 | Cruce de medias ×2 | tensión · alcista | 1 | 0 | 0 | 0 | +1,47 % |
-| Cruce de medias ×2 | tensión · bajista | 7 | 1 | 8 | 3 | -1,21 % |
+| Cruce de medias ×2 | tensión · bajista | 8 | 1 | 8 | 3 | -1,30 % |
 | Cruce de medias ×2 | tensión · lateral | 4 | 0 | 0 | 0 | -0,01 % |
 | Analista ×2 | normal · alcista | 8 | 5 | 12 | 6 | +0,18 % |
 | Analista ×2 | normal · bajista | 3 | 2 | 3 | 5 | -0,33 % |
@@ -124,7 +124,7 @@ _Actualizado: 2026-12-15 02:15 UTC. Una entrada por día, la más reciente prime
 | Analista ×2 | solo cripto · tensión · bajista | 2 | 1 | 1 | 0 | -0,36 % |
 | Analista ×2 | solo cripto · tensión · lateral | 1 | 1 | 1 | 0 | +0,30 % |
 | Analista ×2 | tensión · alcista | 1 | 0 | 0 | 0 | +0,00 % |
-| Analista ×2 | tensión · bajista | 7 | 3 | 7 | 3 | -0,93 % |
+| Analista ×2 | tensión · bajista | 8 | 3 | 7 | 3 | -0,84 % |
 | Analista ×2 | tensión · lateral | 4 | 0 | 0 | 0 | -0,23 % |
 | Inversor tradicional ×2 | normal · alcista | 8 | 1 | 11 | 0 | +0,85 % |
 | Inversor tradicional ×2 | normal · bajista | 3 | 1 | 1 | 0 | -1,49 % |
@@ -136,7 +136,7 @@ _Actualizado: 2026-12-15 02:15 UTC. Una entrada por día, la más reciente prime
 | Inversor tradicional ×2 | solo cripto · tensión · bajista | 2 | 0 | 0 | 0 | -0,03 % |
 | Inversor tradicional ×2 | solo cripto · tensión · lateral | 1 | 0 | 0 | 0 | -0,01 % |
 | Inversor tradicional ×2 | tensión · alcista | 1 | 0 | 0 | 0 | +3,54 % |
-| Inversor tradicional ×2 | tensión · bajista | 7 | 0 | 0 | 0 | -1,74 % |
+| Inversor tradicional ×2 | tensión · bajista | 8 | 0 | 0 | 0 | -1,71 % |
 | Inversor tradicional ×2 | tensión · lateral | 4 | 0 | 0 | 0 | -0,40 % |
 | Combinador de señales | normal · alcista | 8 | 0 | 0 | 0 | +0,00 % |
 | Combinador de señales | normal · bajista | 3 | 0 | 0 | 0 | +0,00 % |
@@ -148,7 +148,7 @@ _Actualizado: 2026-12-15 02:15 UTC. Una entrada por día, la más reciente prime
 | Combinador de señales | solo cripto · tensión · bajista | 2 | 0 | 0 | 0 | +0,00 % |
 | Combinador de señales | solo cripto · tensión · lateral | 1 | 0 | 0 | 0 | +0,00 % |
 | Combinador de señales | tensión · alcista | 1 | 0 | 0 | 0 | +0,00 % |
-| Combinador de señales | tensión · bajista | 7 | 0 | 0 | 0 | +0,00 % |
+| Combinador de señales | tensión · bajista | 8 | 0 | 0 | 0 | +0,00 % |
 | Combinador de señales | tensión · lateral | 4 | 0 | 0 | 0 | +0,00 % |
 | Combinador ×2 | normal · alcista | 8 | 0 | 0 | 0 | +0,00 % |
 | Combinador ×2 | normal · bajista | 3 | 0 | 0 | 0 | +0,00 % |
@@ -160,7 +160,7 @@ _Actualizado: 2026-12-15 02:15 UTC. Una entrada por día, la más reciente prime
 | Combinador ×2 | solo cripto · tensión · bajista | 2 | 0 | 0 | 0 | +0,00 % |
 | Combinador ×2 | solo cripto · tensión · lateral | 1 | 0 | 0 | 0 | +0,00 % |
 | Combinador ×2 | tensión · alcista | 1 | 0 | 0 | 0 | +0,00 % |
-| Combinador ×2 | tensión · bajista | 7 | 0 | 0 | 0 | +0,00 % |
+| Combinador ×2 | tensión · bajista | 8 | 0 | 0 | 0 | +0,00 % |
 | Combinador ×2 | tensión · lateral | 4 | 0 | 0 | 0 | +0,00 % |
 | Meta-agente (Hedge) | normal · alcista | 8 | 3 | 9 | 1 | +0,27 % |
 | Meta-agente (Hedge) | normal · bajista | 3 | 1 | 1 | 0 | -0,67 % |
@@ -172,8 +172,149 @@ _Actualizado: 2026-12-15 02:15 UTC. Una entrada por día, la más reciente prime
 | Meta-agente (Hedge) | solo cripto · tensión · bajista | 2 | 1 | 1 | 0 | -0,03 % |
 | Meta-agente (Hedge) | solo cripto · tensión · lateral | 1 | 1 | 1 | 0 | +0,04 % |
 | Meta-agente (Hedge) | tensión · alcista | 1 | 0 | 0 | 0 | +2,59 % |
-| Meta-agente (Hedge) | tensión · bajista | 7 | 2 | 5 | 2 | -0,65 % |
+| Meta-agente (Hedge) | tensión · bajista | 8 | 2 | 5 | 2 | -0,65 % |
 | Meta-agente (Hedge) | tensión · lateral | 4 | 0 | 0 | 0 | -0,28 % |
+
+## 2026-12-15 · Martes: tensión · bajista
+
+**Situación (tensión · bajista).** Sesión normal. SPY -1,27 %, QQQ -0,83 %, TLT -0,01 %, GLD +1,12 %, BTC-USD -2,64 %, ETH-USD -0,63 %. Bono EE. UU. 10 años 4.86, Diferencial high yield 3.85, VIX (volatilidad S&P 500) 25.4, Rendimiento 10 años (mercado) 4.84, Índice dólar (DXY) 105.81, Petróleo WTI 75.9, Oro (futuro) 3709.0.
+
+**Patrones del mercado**
+
+- **pérdida de soporte (bajista)** (SPY, EEM, XLE, XLF, EFA, EWJ, XLV, XLU): aparece en 33 activos
+- **RSI en sobreventa (alcista)** (DIA, XLE, XLF, MSFT, NVDA, CRM, JPM, BAC): aparece en 24 activos
+- **envolvente bajista (bajista)** (SPY, QQQ, EFA, XLK, XLU, MSFT, AMZN, META): aparece en 23 activos
+- **cruce bajista MACD (bajista)** (QQQ, EEM, XLE, EFA, EWJ, FXI, XLK, USO): aparece en 21 activos
+- **barra interior (neutral)** (TLT, TIP, INDA, META, AVGO, NFLX, V, JNJ): aparece en 20 activos
+- **martillo invertido (alcista)** (DIA, SLV, XLF, XLV, USO, AMZN, AMD, JPM): aparece en 16 activos
+
+**Qué hizo cada agente**
+
+### Aprendiz lineal (escrito por el agente)
+
+- **Qué hizo:** No hice ninguna operación.
+- **Por qué:** Mis predicciones recientes no muestran ventaja estadística, así que me quedo en efectivo.
+- **Según la situación:** Con el mercado «solo cripto · normal · bajista», 71 de 98 activos tienen predicción positiva (media +0.03σ): veo más oportunidades que riesgos. Historial en días «tensión · bajista»: operó 2 de 8 (resultado medio -0,10 %).
+- **Resultado:** +0,00 % (valor 97.87 USD)
+
+### RSI adaptativo (escrito por el agente)
+
+- **Qué hizo:** No hice ninguna operación.
+- **Por qué:** Hoy reajusté mis parámetros simulando el pasado reciente: cambio a RSI(14) 30/75 (Sharpe 0.87 frente a 0.49). Compro cuando el RSI(14) baja de 30 (sobreventa) y vendo cuando supera 75 (sobrecompra), con un 10 % del capital por posición.
+- **Según la situación:** Con el mercado «solo cripto · normal · bajista» había 7 activos en sobreventa y 0 en sobrecompra (RSI medio 41). En las caídas aparecen más sobreventas, así que compro más. Historial en días «tensión · bajista»: operó 3 de 8 (resultado medio -1,02 %).
+- **Resultado:** +0,24 % (valor 79.80 USD)
+
+### Cruce de medias (escrito por el agente)
+
+- **Qué hizo:** No hice ninguna operación.
+- **Por qué:** Mantengo a partes iguales los activos cuya media de 20 sesiones está por encima de la de 50: hoy 33 de 100. Entran en tendencia: NEE, T. Pierden la tendencia: AMZN, AXP, NKE, TIP, TXN, WFC, XLF.
+- **Según la situación:** Con el mercado «solo cripto · normal · bajista», el 33% del universo está en tendencia alcista: tengo una exposición intermedia. Historial en días «tensión · bajista»: operó 2 de 8 (resultado medio -1,09 %).
+- **Resultado:** -1,27 % (valor 95.45 USD)
+
+### Buy & hold (escrito por el agente)
+
+- **Qué hizo:** Mantuve la cartera sin tocarla.
+- **Por qué:** Compré todos los activos a partes iguales el primer día y los mantengo; nunca vendo.
+- **Según la situación:** La situación «solo cripto · normal · bajista» no cambia nada: soy la referencia pasiva con la que se compara a los demás. Historial en días «tensión · bajista»: operó 0 de 8 (resultado medio -1,76 %).
+- **Resultado:** -1,43 % (valor 86.54 USD)
+
+### Analista discrecional (escrito por el agente)
+
+- **Qué hizo:** Dejé 2 órdenes esperando a que abra su mercado.
+- **Por qué:** Decisión del motor local (sin IA; pesos técnico/noticias/tendencia 0.55/0.30/0.15, fijos). Régimen neutral (VIX 24.0, diferencial high yield 3.80 pp); exposición máxima 76%. Más fuertes: DIS +0.51, MA +0.44, COST +0.36, HD +0.35. Más débiles: DOT-USD -0.46, FXI -0.41, BTC-USD -0.38. Evento clave en 24 h: Core PPI m/m (posiciones nuevas a mitad de t Cambios: ampliar DIS 5.6% -> 13.8%; stop 122.7 (soporte/ATR), objetivo 151.1; comprar MA 0.0% -> 6.6%; stop 628.6 (soporte/ATR), objetivo 712.7; salidas de LLY: stop 1311 (soporte/ATR), objetivo 1455; comprar COST 0.0% -> 5.3%; stop 985.8 (soporte/ATR), objetivo 1138; comprar HD 0.0% -> 5.2%; stop 325.6 (soporte/ATR), objetivo 367.6; comprar V 0.0
+- **Según la situación:** Leo un régimen neutral con el mercado «solo cripto · normal · bajista»: exposición objetivo 68% del capital. Historial en días «tensión · bajista»: operó 3 de 8 (resultado medio -0,67 %).
+- **Resultado:** -0,17 % (valor 91.16 USD)
+
+### Inversor tradicional (escrito por el agente)
+
+- **Qué hizo:** Mantuve la cartera sin cambios.
+- **Por qué:** Ninguna clase de activo salió de su banda ni empezó trimestre: no toqué la cartera. Mis acciones de calidad: XOM, MU, MRK, KO, DE, V, LIN, SBUX.
+- **Según la situación:** Con la bolsa cerrada no opero: un inversor no usa las sesiones de fin de semana. No reacciono a la situación «solo cripto · normal · bajista»: solo rebalanceo cada trimestre o si una clase se desvía de su peso. Historial en días «tensión · bajista»: operó 0 de 8 (resultado medio -1,67 %).
+- **Resultado:** -1,59 % (valor 90.94 USD)
+
+### Aprendiz ×2 (escrito por el agente)
+
+- **Qué hizo:** No hice ninguna operación.
+- **Por qué:** Mis predicciones recientes no muestran ventaja estadística, así que me quedo en efectivo.
+- **Según la situación:** Con el mercado «solo cripto · normal · bajista», 71 de 98 activos tienen predicción positiva (media +0.03σ): veo más oportunidades que riesgos. Historial en días «tensión · bajista»: operó 2 de 8 (resultado medio -0,19 %).
+- **Resultado:** +0,00 % (valor 96.09 USD)
+
+### RSI adaptativo ×2 (escrito por el agente)
+
+- **Qué hizo:** No hice ninguna operación.
+- **Por qué:** Hoy reajusté mis parámetros simulando el pasado reciente: cambio a RSI(14) 30/75 (Sharpe 1.15 frente a 0.39). Compro cuando el RSI(14) baja de 30 (sobreventa) y vendo cuando supera 75 (sobrecompra), con un 20 % del capital por posición.
+- **Según la situación:** Con el mercado «solo cripto · normal · bajista» había 7 activos en sobreventa y 0 en sobrecompra (RSI medio 41). En las caídas aparecen más sobreventas, así que compro más. Historial en días «tensión · bajista»: operó 1 de 8 (resultado medio -0,99 %).
+- **Resultado:** -1,63 % (valor 80.28 USD)
+
+### Cruce de medias ×2 (escrito por el agente)
+
+- **Qué hizo:** No hice ninguna operación.
+- **Por qué:** Mantengo a partes iguales los activos cuya media de 20 sesiones está por encima de la de 50: hoy 12 de 100. Entran en tendencia: COST.
+- **Según la situación:** Con el mercado «solo cripto · normal · bajista», el 12% del universo está en tendencia alcista: me quedo con poca exposición hasta que vuelvan las tendencias. Historial en días «tensión · bajista»: operó 1 de 8 (resultado medio -1,31 %).
+- **Resultado:** -1,96 % (valor 90.01 USD)
+
+### Analista ×2 (escrito por el agente)
+
+- **Qué hizo:** No hice ninguna operación.
+- **Por qué:** Decisión del motor local (sin IA; pesos técnico/noticias/tendencia 0.55/0.30/0.15, fijos). Régimen neutral (VIX 24.0, diferencial high yield 3.80 pp); exposición máxima 76%. Más fuertes: DIS +0.51, MA +0.44, COST +0.36, HD +0.35. Más débiles: DOT-USD -0.46, FXI -0.41, BTC-USD -0.38. Evento clave en 24 h: Core PPI m/m (posiciones nuevas a mitad de t Cambios: ampliar DIS 10.8% -> 23.8%; stop 122.7 (soporte/ATR), objetivo 151.1; comprar MA 0.0% -> 10.4%; stop 628.6 (soporte/ATR), objetivo 712.7; comprar COST 0.0% -> 8.3%; stop 985.8 (soporte/ATR), objetivo 1138; comprar HD 0.0% -> 8.2%; stop 325.6 (soporte/ATR), objetivo 367.6; comprar V 0.0% -> 8.2%; stop 410.9 (soporte/ATR), objetivo 464.3; c
+- **Según la situación:** Leo un régimen neutral con el mercado «solo cripto · normal · bajista»: exposición objetivo 67% del capital. Historial en días «tensión · bajista»: operó 3 de 8 (resultado medio -0,84 %).
+- **Resultado:** -0,22 % (valor 88.47 USD)
+
+### Inversor tradicional ×2 (escrito por el agente)
+
+- **Qué hizo:** Mantuve la cartera sin cambios.
+- **Por qué:** Ninguna clase de activo salió de su banda ni empezó trimestre: no toqué la cartera. Mis acciones de calidad: XOM, MU, MRK, KO.
+- **Según la situación:** Con la bolsa cerrada no opero: un inversor no usa las sesiones de fin de semana. No reacciono a la situación «solo cripto · normal · bajista»: solo rebalanceo cada trimestre o si una clase se desvía de su peso. Historial en días «tensión · bajista»: operó 0 de 8 (resultado medio -1,71 %).
+- **Resultado:** -1,48 % (valor 89.70 USD)
+
+### Combinador de señales (escrito por el agente)
+
+- **Qué hizo:** No hice ninguna operación.
+- **Por qué:** Combino las señales de los demás agentes (predicción del aprendiz, técnico/noticias/tendencia del analista, RSI y medias) con pesos que aprendo de los resultados. Las que más pesan ahora: learner_pred_x_stress +1.96, analyst_trend -1.14, learner_pred +1.07.
+- **Según la situación:** Con el mercado «solo cripto · normal · bajista»: cada señal tiene además un peso propio para los regímenes de tensión, así aprendo cuándo conviene cada una. Historial en días «tensión · bajista»: operó 0 de 8 (resultado medio +0,00 %).
+- **Resultado:** +0,00 % (valor 100.00 USD)
+
+### Combinador ×2 (escrito por el agente)
+
+- **Qué hizo:** No hice ninguna operación.
+- **Por qué:** Combino las señales de los demás agentes (predicción del aprendiz, técnico/noticias/tendencia del analista, RSI y medias) con pesos que aprendo de los resultados. Las que más pesan ahora: learner_pred_x_stress +1.96, analyst_trend -1.14, learner_pred +1.07.
+- **Según la situación:** Con el mercado «solo cripto · normal · bajista»: cada señal tiene además un peso propio para los regímenes de tensión, así aprendo cuándo conviene cada una. Historial en días «tensión · bajista»: operó 0 de 8 (resultado medio +0,00 %).
+- **Resultado:** +0,00 % (valor 100.00 USD)
+
+### Meta-agente (Hedge) (escrito por el agente)
+
+- **Qué hizo:** No hice ninguna operación.
+- **Por qué:** Reparto mi capital entre los agentes con pesos multiplicativos (Hedge): cada día gana peso quien más rinde. Pesos hoy: Combinador de señales 9%, Combinador ×2 9%, Aprendiz lineal 9%, Cruce de medias 9%. Ayer rindió más Analista ×2.
+- **Según la situación:** Con el mercado «solo cripto · normal · bajista» no elijo activos: copio la cartera combinada de los agentes, así que me adapto a la situación a través de los que mejor la están leyendo. Historial en días «tensión · bajista»: operó 2 de 8 (resultado medio -0,65 %).
+- **Resultado:** -0,64 % (valor 95.34 USD)
+
+**Comparativa.** Mejor: RSI adaptativo (+0,24 %); peor: Cruce de medias ×2 (-1,96 %).
+
+**Patrones recurrentes**
+
+- Aprendiz lineal: opera en 6 de 52 días; donde más opera es en «normal · lateral»; le va mejor en «normal · alcista» (+0,00 % de media).
+- RSI adaptativo: opera en 12 de 52 días; donde más opera es en «normal · bajista»; le va mejor en «normal · alcista» (+0,88 % de media).
+- Cruce de medias: opera en 16 de 52 días; donde más opera es en «normal · bajista»; le va mejor en «tensión · alcista» (+0,87 % de media).
+- Buy & hold: opera en 1 de 52 días; donde más opera es en «normal · alcista»; le va mejor en «tensión · alcista» (+3,19 % de media).
+- Analista discrecional: opera en 19 de 52 días; donde más opera es en «solo cripto · tensión · lateral»; le va mejor en «normal · alcista» (+0,28 % de media).
+- Inversor tradicional: opera en 2 de 52 días; donde más opera es en «normal · alcista»; le va mejor en «tensión · alcista» (+3,40 % de media).
+- Aprendiz ×2: opera en 6 de 52 días; donde más opera es en «normal · lateral»; le va mejor en «normal · lateral» (+0,02 % de media).
+- RSI adaptativo ×2: opera en 11 de 52 días; donde más opera es en «solo cripto · normal · bajista»; le va mejor en «tensión · alcista» (+3,09 % de media).
+- Cruce de medias ×2: opera en 7 de 52 días; donde más opera es en «normal · bajista»; le va mejor en «tensión · alcista» (+1,47 % de media).
+- Analista ×2: opera en 19 de 52 días; donde más opera es en «solo cripto · tensión · lateral»; le va mejor en «solo cripto · tensión · lateral» (+0,30 % de media).
+- Inversor tradicional ×2: opera en 3 de 52 días; donde más opera es en «normal · bajista»; le va mejor en «tensión · alcista» (+3,54 % de media).
+- Combinador de señales: opera en 0 de 52 días; donde más opera es en «normal · alcista»; le va mejor en «normal · alcista» (+0,00 % de media).
+- Combinador ×2: opera en 0 de 52 días; donde más opera es en «normal · alcista»; le va mejor en «normal · alcista» (+0,00 % de media).
+- Meta-agente (Hedge): opera en 16 de 52 días; donde más opera es en «solo cripto · tensión · lateral»; le va mejor en «tensión · alcista» (+2,59 % de media).
+
+**A vigilar**
+
+- 2026-12-15: Unemployment Rate
+- 2026-12-15: Core PPI m/m
+- 2026-12-15: PPI m/m
+- 2026-12-16: CPI y/y
+- 2026-12-16: Core Retail Sales m/m
+
 
 ## 2026-12-14 · Lunes: tensión · bajista
 
