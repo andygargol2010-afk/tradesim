@@ -1,46 +1,10 @@
 {
- "generated_at": "2026-12-16T02:20:49.776700+00:00",
+ "generated_at": "2026-12-16T06:20:37.940790+00:00",
  "window": [
-  "2026-12-08",
-  "2027-01-14"
+  "2026-12-09",
+  "2027-01-15"
  ],
  "events": [
-  {
-   "date": "2026-12-08",
-   "title": "Treasury Sec Bessent Speaks",
-   "category": "other",
-   "importance": "medium",
-   "country": "US",
-   "when": "2026-12-08T14:30:00+00:00",
-   "symbols": [
-    "*all"
-   ],
-   "forecast": null,
-   "previous": null,
-   "actual": null,
-   "confirmed": true,
-   "source": "forexfactory",
-   "notes": "",
-   "id": "ab3febcb6d61"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "BLK ex-dividend date",
-   "category": "dividend",
-   "importance": "low",
-   "country": "US",
-   "when": null,
-   "symbols": [
-    "BLK"
-   ],
-   "forecast": null,
-   "previous": null,
-   "actual": null,
-   "confirmed": true,
-   "source": "yahoo",
-   "notes": "buyers from this date do not receive the next dividend",
-   "id": "7bce531bbcdb"
-  },
   {
    "date": "2026-12-09",
    "title": "BOC Rate Statement",
@@ -1185,6 +1149,24 @@
   },
   {
    "date": "2027-01-08",
+   "title": "ORCL ex-dividend date",
+   "category": "dividend",
+   "importance": "low",
+   "country": "US",
+   "when": null,
+   "symbols": [
+    "ORCL"
+   ],
+   "forecast": null,
+   "previous": null,
+   "actual": null,
+   "confirmed": true,
+   "source": "yahoo",
+   "notes": "buyers from this date do not receive the next dividend",
+   "id": "088d3c53bf59"
+  },
+  {
+   "date": "2027-01-08",
    "title": "MA ex-dividend date",
    "category": "dividend",
    "importance": "low",
@@ -1364,12 +1346,102 @@
    "source": "yahoo",
    "notes": "consensus estimates from Yahoo",
    "id": "9b7dc572bfc2"
+  },
+  {
+   "date": "2027-01-15",
+   "title": "Retail sales",
+   "category": "consumer",
+   "importance": "medium",
+   "country": "US",
+   "when": "2027-01-15T13:30:00+00:00",
+   "symbols": [
+    "*equities"
+   ],
+   "forecast": null,
+   "previous": null,
+   "actual": null,
+   "confirmed": false,
+   "source": "rules",
+   "notes": "estimated date (BLS/BEA usual schedule); confirmed when the week's calendar lists it",
+   "id": "80322382a984"
+  },
+  {
+   "date": "2027-01-15",
+   "title": "Monthly options expiry",
+   "category": "options_expiry",
+   "importance": "low",
+   "country": "US",
+   "when": "2027-01-15T21:00:00+00:00",
+   "symbols": [
+    "*equities"
+   ],
+   "forecast": null,
+   "previous": null,
+   "actual": null,
+   "confirmed": true,
+   "source": "rules",
+   "notes": "expiry of index and equity options; volume and volatility spikes are common",
+   "id": "b03046d9ca46"
+  },
+  {
+   "date": "2027-01-15",
+   "title": "BAC quarterly earnings",
+   "category": "earnings",
+   "importance": "high",
+   "country": "US",
+   "when": null,
+   "symbols": [
+    "BAC"
+   ],
+   "forecast": "EPS 1.12, revenue 30.2B",
+   "previous": null,
+   "actual": null,
+   "confirmed": true,
+   "source": "yahoo",
+   "notes": "consensus estimates from Yahoo",
+   "id": "ad04a3d52933"
+  },
+  {
+   "date": "2027-01-15",
+   "title": "ABBV ex-dividend date",
+   "category": "dividend",
+   "importance": "low",
+   "country": "US",
+   "when": null,
+   "symbols": [
+    "ABBV"
+   ],
+   "forecast": null,
+   "previous": null,
+   "actual": null,
+   "confirmed": true,
+   "source": "yahoo",
+   "notes": "buyers from this date do not receive the next dividend",
+   "id": "dd573f7ed691"
+  },
+  {
+   "date": "2027-01-15",
+   "title": "ABT ex-dividend date",
+   "category": "dividend",
+   "importance": "low",
+   "country": "US",
+   "when": null,
+   "symbols": [
+    "ABT"
+   ],
+   "forecast": null,
+   "previous": null,
+   "actual": null,
+   "confirmed": true,
+   "source": "yahoo",
+   "notes": "buyers from this date do not receive the next dividend",
+   "id": "106b2ec65f60"
   }
  ],
  "sources": {
   "fomc": "federalreserve.gov",
   "forexfactory": "21 events this week",
-  "companies": "22 earnings/dividend events"
+  "companies": "25 earnings/dividend events"
  },
  "errors": {},
  "researched_at": null
