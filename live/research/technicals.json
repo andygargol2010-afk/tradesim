@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T01:28:41.575146+00:00",
+ "generated_at": "2026-12-17T02:20:49.113764+00:00",
  "symbols": {
   "SPY": {
    "symbol": "SPY",
@@ -555,7 +555,7 @@
    "symbol": "EEM",
    "as_of": "2026-12-15T00:00:00+00:00",
    "close": 54.79,
-   "score": -0.345,
+   "score": -0.551,
    "trend": {
     "direction": "bearish",
     "change_pct": -17.89,
@@ -577,19 +577,19 @@
    ],
    "resistance": [
     {
-     "price": 56.823,
-     "touches": 3,
+     "price": 55.665,
+     "touches": 2,
+     "bars_since_touch": 195
+    },
+    {
+     "price": 57.157,
+     "touches": 2,
      "bars_since_touch": 27
     },
     {
      "price": 59.938,
      "touches": 6,
      "bars_since_touch": 8
-    },
-    {
-     "price": 62.27,
-     "touches": 6,
-     "bars_since_touch": 23
     }
    ],
    "indicators": {
@@ -604,6 +604,18 @@
     "volume_ratio_20": 1.31
    },
    "patterns": [
+    {
+     "name": "support_breakdown",
+     "kind": "chart",
+     "direction": "bearish",
+     "strength": 0.52,
+     "bars_ago": 0,
+     "status": "confirmed",
+     "levels": {
+      "level": 55.665
+     },
+     "note": "closed below a 2-touch support"
+    },
     {
      "name": "macd_bearish_cross",
      "kind": "indicator",
@@ -898,9 +910,9 @@
      "bars_since_touch": 7
     },
     {
-     "price": 77.741,
-     "touches": 12,
-     "bars_since_touch": 59
+     "price": 77.73,
+     "touches": 11,
+     "bars_since_touch": 60
     },
     {
      "price": 78.366,
@@ -2208,8 +2220,8 @@
      "bars_since_touch": 10
     },
     {
-     "price": 309.49,
-     "touches": 6,
+     "price": 309.23,
+     "touches": 5,
      "bars_since_touch": 21
     }
    ],
@@ -5327,7 +5339,7 @@
   "DIS": {
    "symbol": "DIS",
    "as_of": "2026-12-15T00:00:00+00:00",
-   "close": 129.72,
+   "close": 128.72,
    "score": -0.14,
    "trend": {
     "direction": "bullish",
@@ -5338,17 +5350,17 @@
    },
    "support": [
     {
-     "price": 123.37,
+     "price": 122.42,
      "touches": 1,
      "bars_since_touch": 18
     },
     {
-     "price": 120.8,
+     "price": 119.87,
      "touches": 1,
      "bars_since_touch": 27
     },
     {
-     "price": 115.64,
+     "price": 114.75,
      "touches": 2,
      "bars_since_touch": 19
     }
@@ -5357,12 +5369,12 @@
    "indicators": {
     "rsi_14": 61.1,
     "atr_pct": 2.07,
-    "sma_20": 127.46,
-    "sma_50": 118.5,
-    "sma_200": 105.63,
+    "sma_20": 126.48,
+    "sma_50": 117.58,
+    "sma_200": 104.81,
     "dist_sma200_pct": 22.81,
-    "high_52w": 134.39,
-    "low_52w": 91.489,
+    "high_52w": 133.35,
+    "low_52w": 90.784,
     "volume_ratio_20": 1.1
    },
    "patterns": [
@@ -6584,7 +6596,7 @@
      "bars_since_touch": 14
     },
     {
-     "price": 47.943,
+     "price": 47.944,
      "touches": 7,
      "bars_since_touch": 24
     }
