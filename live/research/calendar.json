@@ -1,118 +1,10 @@
 {
- "generated_at": "2026-12-17T04:20:33.672018+00:00",
+ "generated_at": "2026-12-17T05:20:48.647459+00:00",
  "window": [
-  "2026-12-09",
-  "2027-01-15"
+  "2026-12-10",
+  "2027-01-16"
  ],
  "events": [
-  {
-   "date": "2026-12-09",
-   "title": "BOC Rate Statement",
-   "category": "central_bank",
-   "importance": "high",
-   "country": "CA",
-   "when": "2026-12-09T14:45:00+00:00",
-   "symbols": [
-    "*equities"
-   ],
-   "forecast": null,
-   "previous": null,
-   "actual": null,
-   "confirmed": true,
-   "source": "forexfactory",
-   "notes": "",
-   "id": "e80746205717"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Overnight Rate",
-   "category": "central_bank",
-   "importance": "high",
-   "country": "CA",
-   "when": "2026-12-09T14:45:00+00:00",
-   "symbols": [
-    "*equities"
-   ],
-   "forecast": "2.75%",
-   "previous": "2.50%",
-   "actual": null,
-   "confirmed": true,
-   "source": "forexfactory",
-   "notes": "",
-   "id": "611c83f38e93"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "BOC Press Conference",
-   "category": "central_bank",
-   "importance": "high",
-   "country": "CA",
-   "when": "2026-12-09T15:30:00+00:00",
-   "symbols": [
-    "*equities"
-   ],
-   "forecast": null,
-   "previous": null,
-   "actual": null,
-   "confirmed": true,
-   "source": "forexfactory",
-   "notes": "",
-   "id": "d55d0effb9e6"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "FOMC rate decision + economic projections (SEP) and Powell press conference",
-   "category": "central_bank",
-   "importance": "high",
-   "country": "US",
-   "when": "2026-12-09T19:00:00+00:00",
-   "symbols": [
-    "*all"
-   ],
-   "forecast": null,
-   "previous": null,
-   "actual": null,
-   "confirmed": true,
-   "source": "federalreserve.gov",
-   "notes": "meeting 2026-12-08 to 2026-12-09; statement 14:00 ET, press conference 14:30 ET",
-   "id": "14e10be3c3b4"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Federal Funds Rate",
-   "category": "central_bank",
-   "importance": "high",
-   "country": "US",
-   "when": "2026-12-09T19:00:00+00:00",
-   "symbols": [
-    "*all"
-   ],
-   "forecast": "4.25%",
-   "previous": "4.00%",
-   "actual": null,
-   "confirmed": true,
-   "source": "forexfactory",
-   "notes": "",
-   "id": "f4831d37f2e8"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "FOMC Economic Projections",
-   "category": "central_bank",
-   "importance": "high",
-   "country": "US",
-   "when": "2026-12-09T19:00:00+00:00",
-   "symbols": [
-    "*all"
-   ],
-   "forecast": null,
-   "previous": null,
-   "actual": null,
-   "confirmed": true,
-   "source": "forexfactory",
-   "notes": "",
-   "id": "60d4b42e3774"
-  },
   {
    "date": "2026-12-10",
    "title": "Core CPI m/m",
@@ -1184,6 +1076,24 @@
    "id": "81bfcf5cb53c"
   },
   {
+   "date": "2027-01-11",
+   "title": "T ex-dividend date",
+   "category": "dividend",
+   "importance": "low",
+   "country": "US",
+   "when": null,
+   "symbols": [
+    "T"
+   ],
+   "forecast": null,
+   "previous": null,
+   "actual": null,
+   "confirmed": true,
+   "source": "yahoo",
+   "notes": "buyers from this date do not receive the next dividend",
+   "id": "c99eb8720d40"
+  },
+  {
    "date": "2027-01-12",
    "title": "CPI (consumer prices)",
    "category": "inflation",
@@ -1423,7 +1333,7 @@
  "sources": {
   "fomc": "federalreserve.gov",
   "forexfactory": "21 events this week",
-  "companies": "24 earnings/dividend events"
+  "companies": "25 earnings/dividend events"
  },
  "errors": {},
  "researched_at": null
