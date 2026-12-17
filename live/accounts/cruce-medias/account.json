@@ -12270,6 +12270,13 @@
     "18.61562482296000000000000000000000",
     "76.699265719973743058733528",
     "76.699265719973743058733528"
+   ],
+   [
+    "2026-12-17T00:24:29.268067+00:00",
+    "95.31489054293374305873352800000000",
+    "18.61562482296000000000000000000000",
+    "76.699265719973743058733528",
+    "76.699265719973743058733528"
    ]
   ],
   "total_fees": "0.01754526",
@@ -43137,17 +43144,38 @@
    "limit_price": null,
    "stop_price": "215.37",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-16T17:22:35.925658+00:00",
+   "updated_at": "2026-12-17T00:24:31.831610+00:00",
+   "reject_reason": "exits replaced",
+   "tag": "stop-loss: 4.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-TXN-1470"
+  },
+  {
+   "id": "O00001471",
+   "symbol": "TXN",
+   "side": "sell",
+   "quantity": "0.003060252",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "220.22",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-17T00:24:31.831688+00:00",
    "updated_at": null,
    "reject_reason": null,
    "tag": "stop-loss: 4.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
-   "oco_group": "exits-TXN-1470"
+   "oco_group": "exits-TXN-1471"
   }
  ],
  "open_order_ids": [
@@ -43185,9 +43213,9 @@
   "O00001467",
   "O00001468",
   "O00001469",
-  "O00001470"
+  "O00001471"
  ],
- "order_id_counter": 1471,
+ "order_id_counter": 1472,
  "fill_id_counter": 128,
  "rng_exec": {
   "bit_generator": "PCG64",
@@ -43198,7 +43226,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-16T22:46:17.090757+00:00",
+ "last_sync": "2026-12-17T00:24:29.268067+00:00",
  "bankrupt": false,
  "path_checked": {
   "AAPL": "2026-12-16T21:00:00+00:00",
