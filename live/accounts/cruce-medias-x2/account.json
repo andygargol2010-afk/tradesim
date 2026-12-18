@@ -10994,6 +10994,13 @@
     "11.60289909662000000000000000000000",
     "78.60541572574578789813603",
     "78.60541572574578789813603"
+   ],
+   [
+    "2026-12-18T00:22:42.053946+00:00",
+    "90.20831482236578789813603000000000",
+    "11.60289909662000000000000000000000",
+    "78.60541572574578789813603",
+    "78.60541572574578789813603"
    ]
   ],
   "total_fees": "0.04251061",
@@ -17774,14 +17781,14 @@
    "limit_price": null,
    "stop_price": "50.55",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-17T15:42:42.314638+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-18T00:22:42.068501+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: 4.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-INDA-323"
@@ -17953,13 +17960,33 @@
    "tag": "stop-loss: 4.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-MCD-331"
+  },
+  {
+   "id": "O00000332",
+   "symbol": "INDA",
+   "side": "sell",
+   "quantity": "0.182442578",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "50.82",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-18T00:22:42.068547+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 4.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-INDA-332"
   }
  ],
  "open_order_ids": [
   "O00000312",
   "O00000315",
   "O00000321",
-  "O00000323",
   "O00000324",
   "O00000325",
   "O00000326",
@@ -17967,9 +17994,10 @@
   "O00000328",
   "O00000329",
   "O00000330",
-  "O00000331"
+  "O00000331",
+  "O00000332"
  ],
- "order_id_counter": 332,
+ "order_id_counter": 333,
  "fill_id_counter": 76,
  "rng_exec": {
   "bit_generator": "PCG64",
@@ -17980,7 +18008,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-17T23:22:52.585649+00:00",
+ "last_sync": "2026-12-18T00:22:42.053946+00:00",
  "bankrupt": false,
  "path_checked": {
   "AAVE-USD": "2026-10-30T15:45:00+00:00",
