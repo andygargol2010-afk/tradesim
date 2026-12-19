@@ -1,8 +1,7 @@
 {
- "started_at": "2026-12-19T00:20:42.358156+00:00",
+ "started_at": "2026-12-19T01:20:35.683949+00:00",
  "errors": {
-  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/",
-  "news:google:fed": "https://news.google.com/rss/search?q=%22Federal+Reserve%22+OR+FOMC+OR+Powell+rates+when%3A2d&hl=en-US&gl=US&ceid=US:en: HTTP 429 for https://news.google.com/rss/search?q=%22Federal+Reserve%22+OR+FOMC+"
+  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/"
  },
  "llm": "local",
  "engines": [
@@ -16,13 +15,13 @@
   "researched_at": null
  },
  "news_engines": {
-  "local": 73
+  "local": 63
  },
  "news": {
-  "fetched": 1923,
-  "new": 48,
-  "stored": 10172,
-  "triaged": 48,
+  "fetched": 1962,
+  "new": 38,
+  "stored": 10187,
+  "triaged": 38,
   "deep_analyses": 25,
   "untriaged_backlog": 0
  },
@@ -33,7 +32,7 @@
   "by_model": {},
   "cost_usd_estimate": 0.0
  },
- "duration_s": 52.9,
+ "duration_s": 53.6,
  "llm_usage_total": {
   "by_model": {},
   "cost_usd_estimate": 0.0
