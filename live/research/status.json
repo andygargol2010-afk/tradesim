@@ -1,6 +1,22 @@
 {
- "started_at": "2026-12-19T02:20:55.276600+00:00",
+ "started_at": "2026-12-19T03:20:46.069813+00:00",
  "errors": {
+  "macro:fed_funds": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2024-10-10",
+  "macro:ust_2y": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2024-10-10",
+  "macro:ust_10y": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2024-10-10",
+  "macro:curve_10y_2y": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y&cosd=2024-10-10",
+  "macro:real_10y": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2024-10-10",
+  "macro:hy_spread": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2024-10-10",
+  "macro:cpi_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2024-10-10",
+  "macro:core_cpi_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL&cosd=2024-10-10",
+  "macro:core_pce_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE&cosd=2024-10-10",
+  "macro:unemployment": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2024-10-10",
+  "macro:payrolls_change": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=2024-10-10",
+  "macro:jobless_claims": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA&cosd=2024-10-10",
+  "macro:gdp_growth": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA&cosd=2024-10-10",
+  "macro:retail_sales_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS&cosd=2024-10-10",
+  "macro:consumer_sentiment": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UMCSENT&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=UMCSENT&cosd=2024-10-10",
+  "macro:m2_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL&cosd=2024-10-10",
   "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/"
  },
  "llm": "local",
@@ -15,13 +31,13 @@
   "researched_at": null
  },
  "news_engines": {
-  "local": 57
+  "local": 53
  },
  "news": {
-  "fetched": 1943,
-  "new": 32,
-  "stored": 10200,
-  "triaged": 32,
+  "fetched": 1945,
+  "new": 28,
+  "stored": 10213,
+  "triaged": 28,
   "deep_analyses": 25,
   "untriaged_backlog": 0
  },
@@ -32,7 +48,7 @@
   "by_model": {},
   "cost_usd_estimate": 0.0
  },
- "duration_s": 43.6,
+ "duration_s": 197.4,
  "llm_usage_total": {
   "by_model": {},
   "cost_usd_estimate": 0.0
