@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-19T17:20:36.109920+00:00",
+ "started_at": "2026-12-19T18:20:48.188982+00:00",
  "errors": {
   "macro:fed_funds": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2024-10-10",
   "macro:ust_10y": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2024-10-10",
@@ -15,8 +15,7 @@
   "macro:retail_sales_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS&cosd=2024-10-10",
   "macro:consumer_sentiment": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UMCSENT&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=UMCSENT&cosd=2024-10-10",
   "macro:m2_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL&cosd=2024-10-10",
-  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/",
-  "technicals:UNI-USD": "yfinance history(UNI-USD, 1d): $UNI-USD: possibly delisted; no timezone found"
+  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/"
  },
  "llm": "local",
  "engines": [
@@ -30,24 +29,24 @@
   "researched_at": null
  },
  "news_engines": {
-  "local": 69
+  "local": 63
  },
  "news": {
-  "fetched": 1915,
-  "new": 44,
-  "stored": 10256,
-  "triaged": 44,
+  "fetched": 1903,
+  "new": 38,
+  "stored": 10274,
+  "triaged": 38,
   "deep_analyses": 25,
   "untriaged_backlog": 0
  },
  "technicals": {
-  "symbols": 99
+  "symbols": 100
  },
  "llm_usage": {
   "by_model": {},
   "cost_usd_estimate": 0.0
  },
- "duration_s": 178.4,
+ "duration_s": 172.2,
  "llm_usage_total": {
   "by_model": {},
   "cost_usd_estimate": 0.0
