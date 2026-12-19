@@ -1,11 +1,10 @@
 {
- "started_at": "2026-12-19T22:20:49.841056+00:00",
+ "started_at": "2026-12-19T23:12:59.942852+00:00",
  "errors": {
   "macro:fed_funds": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2024-10-10",
   "macro:curve_10y_2y": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y&cosd=2024-10-10",
   "macro:real_10y": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2024-10-10",
   "macro:hy_spread": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2024-10-10",
-  "macro:cpi_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2024-10-10",
   "macro:core_cpi_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL&cosd=2024-10-10",
   "macro:core_pce_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE&cosd=2024-10-10",
   "macro:payrolls_change": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=2024-10-10",
@@ -26,13 +25,13 @@
   "researched_at": null
  },
  "news_engines": {
-  "local": 50
+  "local": 41
  },
  "news": {
-  "fetched": 1871,
-  "new": 25,
-  "stored": 10318,
-  "triaged": 25,
+  "fetched": 1870,
+  "new": 16,
+  "stored": 10320,
+  "triaged": 16,
   "deep_analyses": 25,
   "untriaged_backlog": 0
  },
@@ -43,7 +42,7 @@
   "by_model": {},
   "cost_usd_estimate": 0.0
  },
- "duration_s": 153.9,
+ "duration_s": 138.2,
  "llm_usage_total": {
   "by_model": {},
   "cost_usd_estimate": 0.0
