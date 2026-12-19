@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-19T15:30:53.630741+00:00",
+ "started_at": "2026-12-19T15:40:59.081372+00:00",
  "errors": {
   "macro:fed_funds": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2024-10-10",
   "macro:ust_2y": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2024-10-10",
@@ -16,7 +16,8 @@
   "macro:retail_sales_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS&cosd=2024-10-10",
   "macro:consumer_sentiment": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UMCSENT&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=UMCSENT&cosd=2024-10-10",
   "macro:m2_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL&cosd=2024-10-10: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL&cosd=2024-10-10",
-  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/"
+  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/",
+  "technicals:UNI-USD": "yfinance history(UNI-USD, 1d): $UNI-USD: possibly delisted; no timezone found"
  },
  "llm": "local",
  "engines": [
@@ -30,24 +31,24 @@
   "researched_at": null
  },
  "news_engines": {
-  "local": 36
+  "local": 31
  },
  "news": {
   "fetched": 1911,
-  "new": 11,
-  "stored": 10232,
-  "triaged": 11,
+  "new": 6,
+  "stored": 10231,
+  "triaged": 6,
   "deep_analyses": 25,
   "untriaged_backlog": 0
  },
  "technicals": {
-  "symbols": 100
+  "symbols": 99
  },
  "llm_usage": {
   "by_model": {},
   "cost_usd_estimate": 0.0
  },
- "duration_s": 178.0,
+ "duration_s": 168.1,
  "llm_usage_total": {
   "by_model": {},
   "cost_usd_estimate": 0.0
