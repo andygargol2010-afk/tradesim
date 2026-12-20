@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:33:06.391394+00:00",
+ "generated_at": "2026-12-20T20:20:39.439029+00:00",
  "indicators": {
   "fed_funds": {
    "id": "fed_funds",
@@ -39,8 +39,7 @@
    "source": "fred",
    "series": "DGS10",
    "trend": "up",
-   "fetched_at": "2026-12-19T19:16:04.430447+00:00",
-   "stale": true
+   "fetched_at": "2026-12-20T20:20:39.439029+00:00"
   },
   "curve_10y_2y": {
    "id": "curve_10y_2y",
@@ -228,7 +227,7 @@
    "series": "^VIX",
    "change_1m_pct": -38.85,
    "trend": "down",
-   "fetched_at": "2026-12-20T19:33:06.391394+00:00"
+   "fetched_at": "2026-12-20T20:20:39.439029+00:00"
   },
   "ust_10y_live": {
    "id": "ust_10y_live",
@@ -242,7 +241,7 @@
    "series": "^TNX",
    "change_1m_pct": -1.72,
    "trend": "up",
-   "fetched_at": "2026-12-20T19:33:06.391394+00:00"
+   "fetched_at": "2026-12-20T20:20:39.439029+00:00"
   },
   "ust_3m_live": {
    "id": "ust_3m_live",
@@ -256,7 +255,7 @@
    "series": "^IRX",
    "change_1m_pct": 3.5,
    "trend": "up",
-   "fetched_at": "2026-12-20T19:33:06.391394+00:00"
+   "fetched_at": "2026-12-20T20:20:39.439029+00:00"
   },
   "dxy": {
    "id": "dxy",
@@ -270,7 +269,7 @@
    "series": "DX-Y.NYB",
    "change_1m_pct": 2.34,
    "trend": "up",
-   "fetched_at": "2026-12-20T19:33:06.391394+00:00"
+   "fetched_at": "2026-12-20T20:20:39.439029+00:00"
   },
   "wti": {
    "id": "wti",
@@ -284,7 +283,7 @@
    "series": "CL=F",
    "change_1m_pct": -3.09,
    "trend": "up",
-   "fetched_at": "2026-12-20T19:33:06.391394+00:00"
+   "fetched_at": "2026-12-20T20:20:39.439029+00:00"
   },
   "gold": {
    "id": "gold",
@@ -298,7 +297,7 @@
    "series": "GC=F",
    "change_1m_pct": -1.71,
    "trend": "down",
-   "fetched_at": "2026-12-20T19:33:06.391394+00:00"
+   "fetched_at": "2026-12-20T20:20:39.439029+00:00"
   },
   "copper": {
    "id": "copper",
@@ -312,12 +311,11 @@
    "series": "HG=F",
    "change_1m_pct": -3.7,
    "trend": "up",
-   "fetched_at": "2026-12-20T19:33:06.391394+00:00"
+   "fetched_at": "2026-12-20T20:20:39.439029+00:00"
   }
  },
  "errors": {
   "fed_funds": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2024-10-11",
-  "ust_10y": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2024-10-11",
   "cpi_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2024-10-11",
   "core_pce_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE&cosd=2024-10-11",
   "payrolls_change": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=2024-10-11",
