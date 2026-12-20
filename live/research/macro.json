@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:20:48.828014+00:00",
+ "generated_at": "2026-12-20T19:26:58.948532+00:00",
  "indicators": {
   "fed_funds": {
    "id": "fed_funds",
@@ -26,8 +26,7 @@
    "source": "fred",
    "series": "DGS2",
    "trend": "up",
-   "fetched_at": "2026-12-20T06:21:04.832822+00:00",
-   "stale": true
+   "fetched_at": "2026-12-20T19:26:58.948532+00:00"
   },
   "ust_10y": {
    "id": "ust_10y",
@@ -46,16 +45,15 @@
   "curve_10y_2y": {
    "id": "curve_10y_2y",
    "name": "Curva 10a-2a",
-   "value": 0.18,
-   "previous": 0.19,
+   "value": 0.17,
+   "previous": 0.18,
    "change": -0.01,
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "unit": "pp",
    "source": "fred",
    "series": "T10Y2Y",
-   "trend": "up",
-   "fetched_at": "2026-12-18T14:21:02.533934+00:00",
-   "stale": true
+   "trend": "flat",
+   "fetched_at": "2026-12-20T19:26:58.948532+00:00"
   },
   "real_10y": {
    "id": "real_10y",
@@ -108,8 +106,7 @@
    "source": "fred",
    "series": "CPILFESL",
    "trend": "up",
-   "fetched_at": "2026-12-20T06:21:04.832822+00:00",
-   "stale": true
+   "fetched_at": "2026-12-20T19:26:58.948532+00:00"
   },
   "core_pce_yoy": {
    "id": "core_pce_yoy",
@@ -196,16 +193,15 @@
   "consumer_sentiment": {
    "id": "consumer_sentiment",
    "name": "Confianza del consumidor (UMich)",
-   "value": 48.0,
-   "previous": 48.1,
-   "change": -0.1,
-   "as_of": "2026-10-01",
+   "value": 51.5,
+   "previous": 48.0,
+   "change": 3.5,
+   "as_of": "2026-11-01",
    "unit": "",
    "source": "fred",
    "series": "UMCSENT",
    "trend": "down",
-   "fetched_at": "2026-12-18T14:21:02.533934+00:00",
-   "stale": true
+   "fetched_at": "2026-12-20T19:26:58.948532+00:00"
   },
   "m2_yoy": {
    "id": "m2_yoy",
@@ -232,7 +228,7 @@
    "series": "^VIX",
    "change_1m_pct": -38.85,
    "trend": "down",
-   "fetched_at": "2026-12-20T19:20:48.828014+00:00"
+   "fetched_at": "2026-12-20T19:26:58.948532+00:00"
   },
   "ust_10y_live": {
    "id": "ust_10y_live",
@@ -246,7 +242,7 @@
    "series": "^TNX",
    "change_1m_pct": -1.72,
    "trend": "up",
-   "fetched_at": "2026-12-20T19:20:48.828014+00:00"
+   "fetched_at": "2026-12-20T19:26:58.948532+00:00"
   },
   "ust_3m_live": {
    "id": "ust_3m_live",
@@ -260,7 +256,7 @@
    "series": "^IRX",
    "change_1m_pct": 3.5,
    "trend": "up",
-   "fetched_at": "2026-12-20T19:20:48.828014+00:00"
+   "fetched_at": "2026-12-20T19:26:58.948532+00:00"
   },
   "dxy": {
    "id": "dxy",
@@ -274,7 +270,7 @@
    "series": "DX-Y.NYB",
    "change_1m_pct": 2.34,
    "trend": "up",
-   "fetched_at": "2026-12-20T19:20:48.828014+00:00"
+   "fetched_at": "2026-12-20T19:26:58.948532+00:00"
   },
   "wti": {
    "id": "wti",
@@ -288,7 +284,7 @@
    "series": "CL=F",
    "change_1m_pct": -3.09,
    "trend": "up",
-   "fetched_at": "2026-12-20T19:20:48.828014+00:00"
+   "fetched_at": "2026-12-20T19:26:58.948532+00:00"
   },
   "gold": {
    "id": "gold",
@@ -302,7 +298,7 @@
    "series": "GC=F",
    "change_1m_pct": -1.71,
    "trend": "down",
-   "fetched_at": "2026-12-20T19:20:48.828014+00:00"
+   "fetched_at": "2026-12-20T19:26:58.948532+00:00"
   },
   "copper": {
    "id": "copper",
@@ -316,20 +312,16 @@
    "series": "HG=F",
    "change_1m_pct": -3.7,
    "trend": "up",
-   "fetched_at": "2026-12-20T19:20:48.828014+00:00"
+   "fetched_at": "2026-12-20T19:26:58.948532+00:00"
   }
  },
  "errors": {
   "fed_funds": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2024-10-11",
-  "ust_2y": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2024-10-11",
   "ust_10y": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2024-10-11",
-  "curve_10y_2y": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y&cosd=2024-10-11",
   "cpi_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2024-10-11",
-  "core_cpi_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL&cosd=2024-10-11",
   "core_pce_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE&cosd=2024-10-11",
   "payrolls_change": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=2024-10-11",
   "gdp_growth": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA&cosd=2024-10-11",
-  "retail_sales_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS&cosd=2024-10-11",
-  "consumer_sentiment": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UMCSENT&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=UMCSENT&cosd=2024-10-11"
+  "retail_sales_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS&cosd=2024-10-11"
  }
 }
