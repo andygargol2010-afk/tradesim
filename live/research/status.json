@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-20T09:20:51.352127+00:00",
+ "started_at": "2026-12-20T10:20:57.762441+00:00",
  "errors": {
   "macro:fed_funds": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2024-10-11",
   "macro:ust_10y": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2024-10-11",
@@ -12,7 +12,6 @@
   "macro:gdp_growth": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA&cosd=2024-10-11",
   "macro:retail_sales_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS&cosd=2024-10-11",
   "macro:consumer_sentiment": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UMCSENT&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=UMCSENT&cosd=2024-10-11",
-  "macro:m2_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL&cosd=2024-10-11",
   "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/"
  },
  "llm": "local",
@@ -30,9 +29,9 @@
   "local": 62
  },
  "news": {
-  "fetched": 1828,
+  "fetched": 1833,
   "new": 37,
-  "stored": 10378,
+  "stored": 10395,
   "triaged": 37,
   "deep_analyses": 25,
   "untriaged_backlog": 0
@@ -44,7 +43,7 @@
   "by_model": {},
   "cost_usd_estimate": 0.0
  },
- "duration_s": 170.6,
+ "duration_s": 145.5,
  "llm_usage_total": {
   "by_model": {},
   "cost_usd_estimate": 0.0
