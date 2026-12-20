@@ -1,7 +1,8 @@
 {
- "started_at": "2026-12-20T03:20:43.745302+00:00",
+ "started_at": "2026-12-20T04:20:48.657697+00:00",
  "errors": {
   "macro:fed_funds": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2024-10-11",
+  "macro:ust_2y": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2024-10-11",
   "macro:curve_10y_2y": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y&cosd=2024-10-11",
   "macro:real_10y": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2024-10-11",
   "macro:core_cpi_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL&cosd=2024-10-11: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL&cosd=2024-10-11",
@@ -25,13 +26,13 @@
   "researched_at": null
  },
  "news_engines": {
-  "local": 45
+  "local": 37
  },
  "news": {
-  "fetched": 1859,
-  "new": 20,
-  "stored": 10343,
-  "triaged": 20,
+  "fetched": 1860,
+  "new": 12,
+  "stored": 10341,
+  "triaged": 12,
   "deep_analyses": 25,
   "untriaged_backlog": 0
  },
@@ -42,7 +43,7 @@
   "by_model": {},
   "cost_usd_estimate": 0.0
  },
- "duration_s": 137.4,
+ "duration_s": 142.1,
  "llm_usage_total": {
   "by_model": {},
   "cost_usd_estimate": 0.0
