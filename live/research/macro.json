@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T18:20:45.510810+00:00",
+ "generated_at": "2026-12-21T19:20:50.270392+00:00",
  "indicators": {
   "fed_funds": {
    "id": "fed_funds",
@@ -12,7 +12,8 @@
    "source": "fred",
    "series": "DFF",
    "trend": "flat",
-   "fetched_at": "2026-12-21T06:20:48.329507+00:00"
+   "fetched_at": "2026-12-21T06:20:48.329507+00:00",
+   "stale": true
   },
   "ust_2y": {
    "id": "ust_2y",
@@ -218,16 +219,16 @@
   "vix": {
    "id": "vix",
    "name": "VIX (volatilidad S&P 500)",
-   "value": 17.35,
+   "value": 17.2,
    "previous": 17.39,
-   "change": -0.04,
+   "change": -0.19,
    "as_of": "2026-12-21",
    "unit": "",
    "source": "yahoo",
    "series": "^VIX",
-   "change_1m_pct": -51.66,
+   "change_1m_pct": -52.08,
    "trend": "down",
-   "fetched_at": "2026-12-21T18:20:45.510810+00:00"
+   "fetched_at": "2026-12-21T19:20:50.270392+00:00"
   },
   "ust_10y_live": {
    "id": "ust_10y_live",
@@ -241,7 +242,7 @@
    "series": "^TNX",
    "change_1m_pct": -0.71,
    "trend": "up",
-   "fetched_at": "2026-12-21T18:20:45.510810+00:00"
+   "fetched_at": "2026-12-21T19:20:50.270392+00:00"
   },
   "ust_3m_live": {
    "id": "ust_3m_live",
@@ -255,66 +256,67 @@
    "series": "^IRX",
    "change_1m_pct": 3.76,
    "trend": "up",
-   "fetched_at": "2026-12-21T18:20:45.510810+00:00"
+   "fetched_at": "2026-12-21T19:20:50.270392+00:00"
   },
   "dxy": {
    "id": "dxy",
    "name": "\u00cdndice d\u00f3lar (DXY)",
-   "value": 106.205,
+   "value": 106.154,
    "previous": 106.29,
-   "change": -0.085,
+   "change": -0.136,
    "as_of": "2026-12-21",
    "unit": "",
    "source": "yahoo",
    "series": "DX-Y.NYB",
-   "change_1m_pct": 2.22,
+   "change_1m_pct": 2.17,
    "trend": "down",
-   "fetched_at": "2026-12-21T18:20:45.510810+00:00"
+   "fetched_at": "2026-12-21T19:20:50.270392+00:00"
   },
   "wti": {
    "id": "wti",
    "name": "Petr\u00f3leo WTI",
-   "value": 81.22,
+   "value": 81.51,
    "previous": 81.25,
-   "change": -0.03,
+   "change": 0.26,
    "as_of": "2026-12-21",
    "unit": "USD",
    "source": "yahoo",
    "series": "CL=F",
-   "change_1m_pct": -2.39,
+   "change_1m_pct": -2.04,
    "trend": "up",
-   "fetched_at": "2026-12-21T18:20:45.510810+00:00"
+   "fetched_at": "2026-12-21T19:20:50.270392+00:00"
   },
   "gold": {
    "id": "gold",
    "name": "Oro (futuro)",
-   "value": 3632.7,
+   "value": 3637.8999,
    "previous": 3677.8999,
-   "change": -45.2,
+   "change": -40.0,
    "as_of": "2026-12-21",
    "unit": "USD",
    "source": "yahoo",
    "series": "GC=F",
-   "change_1m_pct": -1.43,
+   "change_1m_pct": -1.29,
    "trend": "down",
-   "fetched_at": "2026-12-21T18:20:45.510810+00:00"
+   "fetched_at": "2026-12-21T19:20:50.270392+00:00"
   },
   "copper": {
    "id": "copper",
    "name": "Cobre (futuro)",
-   "value": 5.4875,
+   "value": 5.4925,
    "previous": 5.383,
-   "change": 0.1045,
+   "change": 0.1095,
    "as_of": "2026-12-21",
    "unit": "USD",
    "source": "yahoo",
    "series": "HG=F",
-   "change_1m_pct": -2.44,
+   "change_1m_pct": -2.36,
    "trend": "up",
-   "fetched_at": "2026-12-21T18:20:45.510810+00:00"
+   "fetched_at": "2026-12-21T19:20:50.270392+00:00"
   }
  },
  "errors": {
+  "fed_funds": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2024-10-12: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2024-10-12",
   "ust_2y": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2024-10-12: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2024-10-12",
   "curve_10y_2y": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y&cosd=2024-10-12: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y&cosd=2024-10-12",
   "hy_spread": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2024-10-12: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2024-10-12",
