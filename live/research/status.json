@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-21T19:20:50.270392+00:00",
+ "started_at": "2026-12-21T20:20:49.904286+00:00",
  "errors": {
   "macro:fed_funds": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2024-10-12: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2024-10-12",
   "macro:ust_2y": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2024-10-12: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2024-10-12",
@@ -7,6 +7,8 @@
   "macro:hy_spread": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2024-10-12: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2024-10-12",
   "macro:core_cpi_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL&cosd=2024-10-12: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL&cosd=2024-10-12",
   "macro:core_pce_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE&cosd=2024-10-12: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE&cosd=2024-10-12",
+  "macro:unemployment": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2024-10-12: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2024-10-12",
+  "macro:consumer_sentiment": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UMCSENT&cosd=2024-10-12: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=UMCSENT&cosd=2024-10-12",
   "macro:m2_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL&cosd=2024-10-12: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL&cosd=2024-10-12",
   "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/"
  },
@@ -22,13 +24,13 @@
   "researched_at": null
  },
  "news_engines": {
-  "local": 111
+  "local": 97
  },
  "news": {
-  "fetched": 1575,
-  "new": 86,
-  "stored": 10286,
-  "triaged": 86,
+  "fetched": 1574,
+  "new": 72,
+  "stored": 10312,
+  "triaged": 72,
   "deep_analyses": 25,
   "untriaged_backlog": 0
  },
@@ -39,7 +41,7 @@
   "by_model": {},
   "cost_usd_estimate": 0.0
  },
- "duration_s": 133.4,
+ "duration_s": 138.7,
  "llm_usage_total": {
   "by_model": {},
   "cost_usd_estimate": 0.0
