@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-21T02:20:52.401015+00:00",
+ "started_at": "2026-12-21T03:20:50.338835+00:00",
  "errors": {
   "macro:fed_funds": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2024-10-12: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2024-10-12",
   "macro:real_10y": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2024-10-12: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2024-10-12",
@@ -8,6 +8,7 @@
   "macro:core_pce_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE&cosd=2024-10-12: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE&cosd=2024-10-12",
   "macro:unemployment": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2024-10-12: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2024-10-12",
   "macro:payrolls_change": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=2024-10-12: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=2024-10-12",
+  "macro:jobless_claims": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA&cosd=2024-10-12: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA&cosd=2024-10-12",
   "macro:gdp_growth": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA&cosd=2024-10-12: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA&cosd=2024-10-12",
   "macro:retail_sales_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS&cosd=2024-10-12: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS&cosd=2024-10-12",
   "macro:m2_yoy": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL&cosd=2024-10-12: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL&cosd=2024-10-12",
@@ -25,14 +26,14 @@
   "researched_at": null
  },
  "news_engines": {
-  "local": 64
+  "local": 75
  },
  "news": {
-  "fetched": 1522,
-  "new": 40,
-  "stored": 10487,
-  "triaged": 40,
-  "deep_analyses": 24,
+  "fetched": 1529,
+  "new": 50,
+  "stored": 10496,
+  "triaged": 50,
+  "deep_analyses": 25,
   "untriaged_backlog": 0
  },
  "technicals": {
@@ -42,7 +43,7 @@
   "by_model": {},
   "cost_usd_estimate": 0.0
  },
- "duration_s": 137.2,
+ "duration_s": 153.5,
  "llm_usage_total": {
   "by_model": {},
   "cost_usd_estimate": 0.0
