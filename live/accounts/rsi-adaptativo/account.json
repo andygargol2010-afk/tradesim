@@ -256,7 +256,7 @@
     "opened_at": "2026-12-17T15:41:50.275484+00:00",
     "realized_pnl": "-0.31184168865",
     "fees_paid": "0.00026692",
-    "mark_price": "458.760009765625",
+    "mark_price": "462.42999267578125",
     "entry_order_id": "O00000159"
    },
    {
@@ -267,7 +267,7 @@
     "opened_at": "2026-12-07T15:41:31.980851+00:00",
     "realized_pnl": "0.00874554946",
     "fees_paid": "0.00006894",
-    "mark_price": "63.06999969482422",
+    "mark_price": "63.6254997253418",
     "entry_order_id": "O00000117"
    },
    {
@@ -278,7 +278,7 @@
     "opened_at": "2026-12-07T15:41:32.157384+00:00",
     "realized_pnl": "0.24753380600",
     "fees_paid": "0.00007320",
-    "mark_price": "120.9800033569336",
+    "mark_price": "118.44499969482422",
     "entry_order_id": "O00000118"
    },
    {
@@ -289,7 +289,7 @@
     "opened_at": "2026-12-17T15:41:52.923670+00:00",
     "realized_pnl": "-0.83336518290",
     "fees_paid": "0.00024423",
-    "mark_price": "155.35000610351562",
+    "mark_price": "155.19500732421875",
     "entry_order_id": "O00000160"
    },
    {
@@ -311,7 +311,7 @@
     "opened_at": "2026-12-17T15:41:45.924734+00:00",
     "realized_pnl": "-0.00060967191",
     "fees_paid": "0.00003640",
-    "mark_price": "60.54999923706055",
+    "mark_price": "61.595001220703125",
     "entry_order_id": "O00000158"
    },
    {
@@ -322,7 +322,7 @@
     "opened_at": "2026-12-17T15:41:53.262825+00:00",
     "realized_pnl": "-0.00023897166",
     "fees_paid": "0.00003369",
-    "mark_price": "305.92999267578125",
+    "mark_price": "306.5150146484375",
     "entry_order_id": "O00000161"
    },
    {
@@ -333,7 +333,7 @@
     "opened_at": "2026-12-17T15:41:54.793193+00:00",
     "realized_pnl": "-0.00031749984",
     "fees_paid": "0.00003434",
-    "mark_price": "155.89999389648438",
+    "mark_price": "159.0850067138672",
     "entry_order_id": "O00000162"
    },
    {
@@ -344,7 +344,7 @@
     "opened_at": "2026-12-18T15:42:17.189993+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "26.110000610351562",
+    "mark_price": "26.31999969482422",
     "entry_order_id": "O00000184"
    }
   ],
@@ -12196,6 +12196,13 @@
     "24.78569120477284600000000000000000",
     "57.411260405321240204000482",
     "57.411260405321240204000482"
+   ],
+   [
+    "2026-12-22T15:22:33.258232+00:00",
+    "82.49432476261964530243589500000000",
+    "24.78569120477284600000000000000000",
+    "57.708633557846799302435895",
+    "57.708633557846799302435895"
    ]
   ],
   "total_fees": "0.48533978",
@@ -16204,14 +16211,14 @@
    "limit_price": null,
    "stop_price": "57.95",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-21T15:23:59.866726+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-22T15:22:34.177863+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-NFLX-191"
@@ -16225,14 +16232,14 @@
    "limit_price": null,
    "stop_price": "147.2",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-21T15:23:59.870773+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-22T15:22:34.182270+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-XOM-192"
@@ -16267,14 +16274,14 @@
    "limit_price": null,
    "stop_price": "57.38",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-21T19:23:39.484697+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-22T15:22:34.180552+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-XLE-194"
@@ -16288,17 +16295,101 @@
    "limit_price": null,
    "stop_price": "24.31",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-21T20:23:34.948824+00:00",
+   "updated_at": "2026-12-22T15:22:34.183144+00:00",
+   "reject_reason": "exits replaced",
+   "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-PFE-195"
+  },
+  {
+   "id": "O00000196",
+   "symbol": "NFLX",
+   "side": "sell",
+   "quantity": "0.099879499",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "58.57",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-22T15:22:34.177929+00:00",
    "updated_at": null,
    "reject_reason": null,
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
-   "oco_group": "exits-PFE-195"
+   "oco_group": "exits-NFLX-196"
+  },
+  {
+   "id": "O00000197",
+   "symbol": "XLE",
+   "side": "sell",
+   "quantity": "0.117413071",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "58.51",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-22T15:22:34.180597+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-XLE-197"
+  },
+  {
+   "id": "O00000198",
+   "symbol": "XOM",
+   "side": "sell",
+   "quantity": "0.045859047",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "150.7",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-22T15:22:34.182302+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-XOM-198"
+  },
+  {
+   "id": "O00000199",
+   "symbol": "PFE",
+   "side": "sell",
+   "quantity": "0.316938351",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "24.54",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-22T15:22:34.183168+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-PFE-199"
   }
  ],
  "open_order_ids": [
@@ -16306,12 +16397,12 @@
   "O00000179",
   "O00000187",
   "O00000190",
-  "O00000191",
-  "O00000192",
-  "O00000194",
-  "O00000195"
+  "O00000196",
+  "O00000197",
+  "O00000198",
+  "O00000199"
  ],
- "order_id_counter": 196,
+ "order_id_counter": 200,
  "fill_id_counter": 85,
  "rng_exec": {
   "bit_generator": "PCG64",
@@ -16322,7 +16413,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-22T14:21:54.044847+00:00",
+ "last_sync": "2026-12-22T15:22:33.258232+00:00",
  "bankrupt": false,
  "path_checked": {
   "FXI": "2026-12-15T15:20:00+00:00",
@@ -16343,14 +16434,14 @@
   "TIP": "2026-12-18T15:20:00+00:00",
   "AVAX-USD": "2026-12-04T23:20:00+00:00",
   "XLM-USD": "2026-12-04T23:20:00+00:00",
-  "MSFT": "2026-12-21T21:00:00+00:00",
-  "NFLX": "2026-12-21T21:00:00+00:00",
-  "ORCL": "2026-12-21T21:00:00+00:00",
-  "CRM": "2026-12-21T21:00:00+00:00",
+  "MSFT": "2026-12-22T15:20:00+00:00",
+  "NFLX": "2026-12-22T15:20:00+00:00",
+  "ORCL": "2026-12-22T15:20:00+00:00",
+  "CRM": "2026-12-22T15:20:00+00:00",
   "ADBE": "2026-12-10T15:20:00+00:00",
-  "XLE": "2026-12-21T21:00:00+00:00",
-  "JPM": "2026-12-21T21:00:00+00:00",
-  "XOM": "2026-12-21T21:00:00+00:00",
-  "PFE": "2026-12-21T21:00:00+00:00"
+  "XLE": "2026-12-22T15:20:00+00:00",
+  "JPM": "2026-12-22T15:20:00+00:00",
+  "XOM": "2026-12-22T15:20:00+00:00",
+  "PFE": "2026-12-22T15:20:00+00:00"
  }
 }
