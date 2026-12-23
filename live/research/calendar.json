@@ -1,100 +1,10 @@
 {
- "generated_at": "2026-12-23T04:20:52.249194+00:00",
+ "generated_at": "2026-12-23T06:21:00.483585+00:00",
  "window": [
-  "2026-12-15",
-  "2027-01-21"
+  "2026-12-16",
+  "2027-01-22"
  ],
  "events": [
-  {
-   "date": "2026-12-15",
-   "title": "Unemployment Rate",
-   "category": "employment",
-   "importance": "high",
-   "country": "UK",
-   "when": "2026-12-15T07:00:00+00:00",
-   "symbols": [
-    "*equities"
-   ],
-   "forecast": "4.6%",
-   "previous": "4.6%",
-   "actual": null,
-   "confirmed": true,
-   "source": "forexfactory",
-   "notes": "",
-   "id": "44e3032644ee"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Core PPI m/m",
-   "category": "inflation",
-   "importance": "high",
-   "country": "US",
-   "when": "2026-12-15T13:30:00+00:00",
-   "symbols": [
-    "*all"
-   ],
-   "forecast": "0.2%",
-   "previous": "0.3%",
-   "actual": null,
-   "confirmed": true,
-   "source": "forexfactory",
-   "notes": "",
-   "id": "59a6fb831e09"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "PPI m/m",
-   "category": "inflation",
-   "importance": "high",
-   "country": "US",
-   "when": "2026-12-15T13:30:00+00:00",
-   "symbols": [
-    "*all"
-   ],
-   "forecast": "-0.1%",
-   "previous": "0.3%",
-   "actual": null,
-   "confirmed": true,
-   "source": "forexfactory",
-   "notes": "",
-   "id": "f4a12948c0b6"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "MRK ex-dividend date",
-   "category": "dividend",
-   "importance": "low",
-   "country": "US",
-   "when": null,
-   "symbols": [
-    "MRK"
-   ],
-   "forecast": null,
-   "previous": null,
-   "actual": null,
-   "confirmed": true,
-   "source": "yahoo",
-   "notes": "buyers from this date do not receive the next dividend",
-   "id": "eb0639cd5873"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "TMO ex-dividend date",
-   "category": "dividend",
-   "importance": "low",
-   "country": "US",
-   "when": null,
-   "symbols": [
-    "TMO"
-   ],
-   "forecast": null,
-   "previous": null,
-   "actual": null,
-   "confirmed": true,
-   "source": "yahoo",
-   "notes": "buyers from this date do not receive the next dividend",
-   "id": "3a0b2e29bdb6"
-  },
   {
    "date": "2026-12-16",
    "title": "CPI y/y",
@@ -1256,12 +1166,84 @@
    "source": "yahoo",
    "notes": "consensus estimates from Yahoo",
    "id": "74bf8c0edb35"
+  },
+  {
+   "date": "2027-01-22",
+   "title": "PG quarterly earnings",
+   "category": "earnings",
+   "importance": "high",
+   "country": "US",
+   "when": null,
+   "symbols": [
+    "PG"
+   ],
+   "forecast": "EPS 1.81, revenue 22.8B",
+   "previous": null,
+   "actual": null,
+   "confirmed": true,
+   "source": "yahoo",
+   "notes": "consensus estimates from Yahoo",
+   "id": "e7ca2bcd1af3"
+  },
+  {
+   "date": "2027-01-22",
+   "title": "SLB quarterly earnings",
+   "category": "earnings",
+   "importance": "high",
+   "country": "US",
+   "when": null,
+   "symbols": [
+    "SLB"
+   ],
+   "forecast": "EPS 0.74, revenue 10.0B",
+   "previous": null,
+   "actual": null,
+   "confirmed": true,
+   "source": "yahoo",
+   "notes": "consensus estimates from Yahoo",
+   "id": "9118c7c329f7"
+  },
+  {
+   "date": "2027-01-22",
+   "title": "PFE ex-dividend date",
+   "category": "dividend",
+   "importance": "low",
+   "country": "US",
+   "when": null,
+   "symbols": [
+    "PFE"
+   ],
+   "forecast": null,
+   "previous": null,
+   "actual": null,
+   "confirmed": true,
+   "source": "yahoo",
+   "notes": "buyers from this date do not receive the next dividend",
+   "id": "00755f473a05"
+  },
+  {
+   "date": "2027-01-22",
+   "title": "CAT ex-dividend date",
+   "category": "dividend",
+   "importance": "low",
+   "country": "US",
+   "when": null,
+   "symbols": [
+    "CAT"
+   ],
+   "forecast": null,
+   "previous": null,
+   "actual": null,
+   "confirmed": true,
+   "source": "yahoo",
+   "notes": "buyers from this date do not receive the next dividend",
+   "id": "38f39815ed69"
   }
  ],
  "sources": {
   "fomc": "federalreserve.gov",
   "forexfactory": "6 events this week",
-  "companies": "25 earnings/dividend events"
+  "companies": "27 earnings/dividend events"
  },
  "errors": {},
  "researched_at": null
