@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:20:46.742580+00:00",
+ "generated_at": "2026-12-24T23:06:07.159614+00:00",
  "symbols": {
   "SPY": {
    "symbol": "SPY",
@@ -925,9 +925,14 @@
    ],
    "resistance": [
     {
-     "price": 77.375,
-     "touches": 12,
-     "bars_since_touch": 80
+     "price": 77.301,
+     "touches": 11,
+     "bars_since_touch": 67
+    },
+    {
+     "price": 77.933,
+     "touches": 1,
+     "bars_since_touch": 83
     }
    ],
    "indicators": {
@@ -999,8 +1004,8 @@
      "bars_since_touch": 9
     },
     {
-     "price": 107.03,
-     "touches": 13,
+     "price": 107.06,
+     "touches": 12,
      "bars_since_touch": 85
     }
    ],
@@ -1880,7 +1885,7 @@
    "symbol": "MSFT",
    "as_of": "2026-12-24T00:00:00+00:00",
    "close": 466.63,
-   "score": -0.485,
+   "score": -0.318,
    "trend": {
     "direction": "bearish",
     "change_pct": -18.94,
@@ -1934,16 +1939,6 @@
     "volume_ratio_20": 0.26
    },
    "patterns": [
-    {
-     "name": "hanging_man",
-     "kind": "candlestick",
-     "direction": "bearish",
-     "strength": 0.4,
-     "bars_ago": 0,
-     "status": "confirmed",
-     "levels": {},
-     "note": "hammer shape after a rally: selling appeared intraday"
-    },
     {
      "name": "hanging_man",
      "kind": "candlestick",
@@ -5125,18 +5120,7 @@
     "low_52w": 106.37,
     "volume_ratio_20": 0.39
    },
-   "patterns": [
-    {
-     "name": "doji",
-     "kind": "candlestick",
-     "direction": "neutral",
-     "strength": 0.3,
-     "bars_ago": 0,
-     "status": "confirmed",
-     "levels": {},
-     "note": "open ~ close: indecision"
-    }
-   ]
+   "patterns": []
   },
   "DIS": {
    "symbol": "DIS",
