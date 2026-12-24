@@ -146,7 +146,7 @@
     "opened_at": "2026-10-26T16:03:44.987954+00:00",
     "realized_pnl": "0.2705766997416996345013026566205484",
     "fees_paid": "0.00020199",
-    "mark_price": "726.5178833007812",
+    "mark_price": "728.27001953125",
     "entry_order_id": "O00000009"
    },
    {
@@ -212,7 +212,7 @@
     "opened_at": "2026-11-05T15:42:01.795038+00:00",
     "realized_pnl": "-0.14117219802",
     "fees_paid": "0.00004569",
-    "mark_price": "1347.06005859375",
+    "mark_price": "1349.81005859375",
     "entry_order_id": "O00000130"
    },
    {
@@ -223,7 +223,7 @@
     "opened_at": "2026-11-10T15:41:46.724949+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "624.9099731445312",
+    "mark_price": "624.7899780273438",
     "entry_order_id": "O00000164"
    },
    {
@@ -234,7 +234,7 @@
     "opened_at": "2026-11-10T15:41:37.451872+00:00",
     "realized_pnl": "0.04385908847",
     "fees_paid": "0.00013195",
-    "mark_price": "446.69000244140625",
+    "mark_price": "447.4100036621094",
     "entry_order_id": "O00000165"
    },
    {
@@ -245,7 +245,7 @@
     "opened_at": "2026-11-12T15:41:49.549456+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "683.510009765625",
+    "mark_price": "685.489990234375",
     "entry_order_id": "O00000206"
    },
    {
@@ -267,7 +267,7 @@
     "opened_at": "2026-12-03T17:29:32.536683+00:00",
     "realized_pnl": "-0.05628089005",
     "fees_paid": "0.00005380",
-    "mark_price": "136.0399932861328",
+    "mark_price": "136.27000427246094",
     "entry_order_id": "O00000258"
    },
    {
@@ -289,7 +289,7 @@
     "opened_at": "2026-12-17T15:42:03.218720+00:00",
     "realized_pnl": "-0.50861125751",
     "fees_paid": "0.00013487",
-    "mark_price": "219.41000366210938",
+    "mark_price": "219.39999389648438",
     "entry_order_id": "O00000319"
    },
    {
@@ -300,7 +300,7 @@
     "opened_at": "2026-12-03T17:29:27.476203+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "286.6600036621094",
+    "mark_price": "287.0299987792969",
     "entry_order_id": "O00000261"
    },
    {
@@ -311,7 +311,7 @@
     "opened_at": "2026-12-17T15:41:48.137492+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "51.915000915527344",
+    "mark_price": "51.939998626708984",
     "entry_order_id": "O00000318"
    },
    {
@@ -12489,6 +12489,13 @@
     "9.114529346840000000000000000000000",
     "83.597156170687209712377954",
     "83.597156170687209712377954"
+   ],
+   [
+    "2026-12-24T19:22:41.668420+00:00",
+    "92.79706463548286996253016400000000",
+    "9.114529346840000000000000000000000",
+    "83.682535288642869962530164",
+    "83.682535288642869962530164"
    ]
   ],
   "total_fees": "0.04268826",
@@ -20676,14 +20683,14 @@
    "limit_price": null,
    "stop_price": "631.24",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-24T15:43:35.216620+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-24T19:22:42.472545+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: 4.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-MA-390"
@@ -20897,6 +20904,27 @@
    "tag": "stop-loss: 4.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-CSCO-400"
+  },
+  {
+   "id": "O00000401",
+   "symbol": "MA",
+   "side": "sell",
+   "quantity": "0.011130998",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "634.14",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-24T19:22:42.472575+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 4.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-MA-401"
   }
  ],
  "open_order_ids": [
@@ -20905,15 +20933,15 @@
   "O00000387",
   "O00000388",
   "O00000389",
-  "O00000390",
   "O00000391",
   "O00000392",
   "O00000393",
   "O00000394",
   "O00000395",
-  "O00000400"
+  "O00000400",
+  "O00000401"
  ],
- "order_id_counter": 401,
+ "order_id_counter": 402,
  "fill_id_counter": 81,
  "rng_exec": {
   "bit_generator": "PCG64",
@@ -20924,7 +20952,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-24T18:22:21.967562+00:00",
+ "last_sync": "2026-12-24T19:22:41.668420+00:00",
  "bankrupt": false,
  "path_checked": {
   "AAVE-USD": "2026-10-30T15:45:00+00:00",
