@@ -12219,6 +12219,13 @@
     "11.60289909662000000000000000000000",
     "80.56256858704050410647973",
     "80.56256858704050410647973"
+   ],
+   [
+    "2026-12-24T00:23:04.755509+00:00",
+    "92.16546768366050410647973000000000",
+    "11.60289909662000000000000000000000",
+    "80.56256858704050410647973",
+    "80.56256858704050410647973"
    ]
   ],
   "total_fees": "0.04251061",
@@ -19125,14 +19132,14 @@
    "limit_price": null,
    "stop_price": "1176.93",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-17T20:41:34.703488+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-24T00:23:04.765800+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: 4.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-LLY-329"
@@ -19976,10 +19983,30 @@
    "tag": "stop-loss: 4.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-DIS-369"
+  },
+  {
+   "id": "O00000370",
+   "symbol": "LLY",
+   "side": "sell",
+   "quantity": "0.00440274",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "1191.09",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-24T00:23:04.765834+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 4.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-LLY-370"
   }
  ],
  "open_order_ids": [
-  "O00000329",
   "O00000332",
   "O00000339",
   "O00000352",
@@ -19990,9 +20017,10 @@
   "O00000366",
   "O00000367",
   "O00000368",
-  "O00000369"
+  "O00000369",
+  "O00000370"
  ],
- "order_id_counter": 370,
+ "order_id_counter": 371,
  "fill_id_counter": 76,
  "rng_exec": {
   "bit_generator": "PCG64",
@@ -20003,7 +20031,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-23T23:52:48.051961+00:00",
+ "last_sync": "2026-12-24T00:23:04.755509+00:00",
  "bankrupt": false,
  "path_checked": {
   "AAVE-USD": "2026-10-30T15:45:00+00:00",

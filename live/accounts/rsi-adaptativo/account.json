@@ -12525,6 +12525,13 @@
     "24.78569120477284600000000000000000",
     "57.782144470200167737027677",
     "57.782144470200167737027677"
+   ],
+   [
+    "2026-12-24T00:22:28.972476+00:00",
+    "82.56783567497301373702767700000000",
+    "24.78569120477284600000000000000000",
+    "57.782144470200167737027677",
+    "57.782144470200167737027677"
    ]
   ],
   "total_fees": "0.48533978",
@@ -16701,14 +16708,14 @@
    "limit_price": null,
    "stop_price": "24.54",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-22T15:22:34.183168+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-24T00:22:30.038535+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-PFE-199"
@@ -16754,6 +16761,27 @@
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-JPM-201"
+  },
+  {
+   "id": "O00000202",
+   "symbol": "PFE",
+   "side": "sell",
+   "quantity": "0.316938351",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "24.72",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-24T00:22:30.038593+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-PFE-202"
   }
  ],
  "open_order_ids": [
@@ -16762,11 +16790,11 @@
   "O00000190",
   "O00000197",
   "O00000198",
-  "O00000199",
   "O00000200",
-  "O00000201"
+  "O00000201",
+  "O00000202"
  ],
- "order_id_counter": 202,
+ "order_id_counter": 203,
  "fill_id_counter": 85,
  "rng_exec": {
   "bit_generator": "PCG64",
@@ -16777,7 +16805,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-23T23:52:09.553934+00:00",
+ "last_sync": "2026-12-24T00:22:28.972476+00:00",
  "bankrupt": false,
  "path_checked": {
   "FXI": "2026-12-15T15:20:00+00:00",
