@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-25T17:21:53.379679+00:00",
+  "generated_at": "2026-12-25T17:52:44.120618+00:00",
   "symbols": [
    "SPY",
    "QQQ",
@@ -340,9 +340,9 @@
   "stocks_data": "auto"
  },
  "last_run": {
-  "started_at": "2026-12-25T17:20:54.048246+00:00",
+  "started_at": "2026-12-25T17:51:38.906135+00:00",
   "mode": "research",
-  "duration_s": 59.33,
+  "duration_s": 65.21,
   "accounts": {
    "aprendiz": {
     "status": "synced",
@@ -365,7 +365,7 @@
    "buy-hold": {
     "status": "synced",
     "message": "",
-    "equity": 91.78119429874604,
+    "equity": 91.7550475361433,
     "fills_on_sync": 0
    },
    "analista": {
@@ -377,7 +377,7 @@
    "inversor": {
     "status": "synced",
     "message": "",
-    "equity": 94.53715793850559,
+    "equity": 94.52574064050559,
     "fills_on_sync": 0
    },
    "aprendiz-x2": {
@@ -389,7 +389,7 @@
    "rsi-x2": {
     "status": "synced",
     "message": "",
-    "equity": 85.61327630246699,
+    "equity": 85.53550600726699,
     "fills_on_sync": 0
    },
    "cruce-medias-x2": {
@@ -407,7 +407,7 @@
    "inversor-x2": {
     "status": "synced",
     "message": "",
-    "equity": 92.95122468042057,
+    "equity": 92.93961897082056,
     "fills_on_sync": 0
    },
    "combinador": {
@@ -425,38 +425,38 @@
    "meta": {
     "status": "synced",
     "message": "",
-    "equity": 97.55690025369017,
+    "equity": 97.54619255197017,
     "fills_on_sync": 0
    }
   },
   "data_errors": {
    "bars:XLE": "yfinance returned no 5m bars for XLE",
-   "bars:MSFT": "yfinance history(MSFT, 1h): $MSFT: possibly delisted; no price data found  (1h 2026-12-24 23:22:04.641702+00:00 -> 2026-12-25 17:21:51.483644+00:00)",
-   "bars:NFLX": "yfinance history(NFLX, 1h): $NFLX: possibly delisted; no price data found  (1h 2026-12-24 23:22:00.130666+00:00 -> 2026-12-25 17:21:47.632345+00:00)",
-   "bars:PFE": "yfinance history(PFE, 1h): $PFE: possibly delisted; no price data found  (1h 2026-12-24 23:22:00.137851+00:00 -> 2026-12-25 17:21:47.632345+00:00)",
-   "bars:DIS": "yfinance history(DIS, 5m): $DIS: possibly delisted; no price data found  (5m 2026-12-25 15:37:55.687800+00:00 -> 2026-12-25 17:21:52.972776+00:00)",
+   "bars:MSFT": "yfinance history(MSFT, 1h): $MSFT: possibly delisted; no price data found  (1h 2026-12-24 23:22:04.641702+00:00 -> 2026-12-25 17:52:42.308258+00:00)",
+   "bars:NFLX": "yfinance history(NFLX, 1h): $NFLX: possibly delisted; no price data found  (1h 2026-12-24 23:22:00.130666+00:00 -> 2026-12-25 17:52:38.268919+00:00)",
+   "bars:PFE": "yfinance history(PFE, 1h): $PFE: possibly delisted; no price data found  (1h 2026-12-24 23:22:00.137851+00:00 -> 2026-12-25 17:52:38.268919+00:00)",
+   "bars:DIS": "yfinance history(DIS, 5m): $DIS: possibly delisted; no price data found  (5m 2026-12-25 15:37:55.687800+00:00 -> 2026-12-25 17:52:43.668062+00:00)",
    "bars:TMO": "yfinance returned no 5m bars for TMO",
    "bars:V": "yfinance returned no 5m bars for V",
-   "bars:IBM": "yfinance history(IBM, 5m): $IBM: possibly delisted; no price data found  (5m 2026-12-25 15:37:55.687679+00:00 -> 2026-12-25 17:21:52.972776+00:00)",
+   "bars:IBM": "yfinance history(IBM, 5m): $IBM: possibly delisted; no price data found  (5m 2026-12-25 15:37:55.687679+00:00 -> 2026-12-25 17:52:43.668062+00:00)",
    "bars:INDA": "yfinance returned no 5m bars for INDA",
    "bars:XLU": "yfinance returned no 5m bars for XLU",
-   "bars:VNQ": "yfinance history(VNQ, 5m): $VNQ: possibly delisted; no price data found  (5m 2026-12-24 18:17:21.317263+00:00 -> 2026-12-25 17:21:48.203295+00:00)",
-   "bars:MA": "yfinance history(MA, 1h): $MA: possibly delisted; no price data found  (1h 2026-12-24 18:22:42.472575+00:00 -> 2026-12-25 17:21:52.216687+00:00)",
-   "bars:PG": "yfinance history(PG, 1h): $PG: possibly delisted; no price data found  (1h 2026-12-25 14:42:55.687521+00:00 -> 2026-12-25 17:21:52.972776+00:00)",
-   "bars:COST": "yfinance history(COST, 1h): $COST: possibly delisted; no price data found  (1h 2026-12-25 14:42:55.687858+00:00 -> 2026-12-25 17:21:52.972776+00:00)",
-   "bars:LLY": "yfinance history(LLY, 1h): $LLY: possibly delisted; no price data found  (1h 2026-12-24 23:22:05.154394+00:00 -> 2026-12-25 17:21:52.216687+00:00)",
-   "bars:WMT": "yfinance history(WMT, 1h): $WMT: possibly delisted; no price data found  (1h 2026-12-24 23:22:05.153028+00:00 -> 2026-12-25 17:21:52.216687+00:00)",
-   "bars:HON": "yfinance history(HON, 1h): $HON: possibly delisted; no price data found  (1h 2026-12-24 23:22:03.461696+00:00 -> 2026-12-25 17:21:48.203295+00:00)",
-   "bars:LMT": "yfinance history(LMT, 1h): $LMT: possibly delisted; no price data found  (1h 2026-12-24 23:22:05.155789+00:00 -> 2026-12-25 17:21:52.216687+00:00)",
-   "bars:HD": "yfinance history(HD, 1h): $HD: possibly delisted; no price data found  (1h 2026-12-25 14:42:47.360843+00:00 -> 2026-12-25 17:21:50.783637+00:00)",
-   "bars:LOW": "yfinance history(LOW, 1h): $LOW: possibly delisted; no price data found  (1h 2026-12-25 14:42:55.687740+00:00 -> 2026-12-25 17:21:52.972776+00:00)",
-   "bars:NEE": "yfinance history(NEE, 1h): $NEE: possibly delisted; no price data found  (1h 2026-12-24 23:22:03.470436+00:00 -> 2026-12-25 17:21:48.203295+00:00)",
-   "bars:NKE": "yfinance history(NKE, 1h): $NKE: possibly delisted; no price data found  (1h 2026-12-24 23:22:03.471716+00:00 -> 2026-12-25 17:21:48.203295+00:00)",
-   "bars:MCD": "yfinance history(MCD, 5m): $MCD: possibly delisted; no price data found  (5m 2026-12-25 15:37:55.687615+00:00 -> 2026-12-25 17:21:52.972776+00:00)",
-   "bars:SBUX": "yfinance history(SBUX, 1h): $SBUX: possibly delisted; no price data found  (1h 2026-12-24 23:22:03.475324+00:00 -> 2026-12-25 17:21:48.203295+00:00)",
-   "bars:IEF": "yfinance history(IEF, 1h): $IEF: possibly delisted; no price data found  (1h 2026-12-24 23:22:03.476587+00:00 -> 2026-12-25 17:21:48.203295+00:00)",
-   "bars:AVGO": "yfinance history(AVGO, 1h): $AVGO: possibly delisted; no price data found  (1h 2026-12-24 23:22:03.483478+00:00 -> 2026-12-25 17:21:48.203295+00:00)",
-   "bars:XLV": "yfinance history(XLV, 1h): $XLV: possibly delisted; no price data found  (1h 2026-12-25 14:42:47.360898+00:00 -> 2026-12-25 17:21:50.783637+00:00)"
+   "bars:VNQ": "yfinance history(VNQ, 5m): $VNQ: possibly delisted; no price data found  (5m 2026-12-24 18:17:21.317263+00:00 -> 2026-12-25 17:52:38.858772+00:00)",
+   "bars:MA": "yfinance history(MA, 1h): $MA: possibly delisted; no price data found  (1h 2026-12-24 18:22:42.472575+00:00 -> 2026-12-25 17:52:42.907941+00:00)",
+   "bars:PG": "yfinance history(PG, 1h): $PG: possibly delisted; no price data found  (1h 2026-12-25 14:42:55.687521+00:00 -> 2026-12-25 17:52:43.668062+00:00)",
+   "bars:COST": "yfinance history(COST, 1h): $COST: possibly delisted; no price data found  (1h 2026-12-25 14:42:55.687858+00:00 -> 2026-12-25 17:52:43.668062+00:00)",
+   "bars:LLY": "yfinance history(LLY, 1h): $LLY: possibly delisted; no price data found  (1h 2026-12-24 23:22:05.154394+00:00 -> 2026-12-25 17:52:42.907941+00:00)",
+   "bars:WMT": "yfinance history(WMT, 1h): $WMT: possibly delisted; no price data found  (1h 2026-12-24 23:22:05.153028+00:00 -> 2026-12-25 17:52:42.907941+00:00)",
+   "bars:HON": "yfinance history(HON, 1h): $HON: possibly delisted; no price data found  (1h 2026-12-24 23:22:03.461696+00:00 -> 2026-12-25 17:52:38.858772+00:00)",
+   "bars:LMT": "yfinance history(LMT, 1h): $LMT: possibly delisted; no price data found  (1h 2026-12-24 23:22:05.155789+00:00 -> 2026-12-25 17:52:42.907941+00:00)",
+   "bars:HD": "yfinance history(HD, 1h): $HD: possibly delisted; no price data found  (1h 2026-12-25 14:42:47.360843+00:00 -> 2026-12-25 17:52:41.612463+00:00)",
+   "bars:LOW": "yfinance history(LOW, 1h): $LOW: possibly delisted; no price data found  (1h 2026-12-25 14:42:55.687740+00:00 -> 2026-12-25 17:52:43.668062+00:00)",
+   "bars:NEE": "yfinance history(NEE, 1h): $NEE: possibly delisted; no price data found  (1h 2026-12-24 23:22:03.470436+00:00 -> 2026-12-25 17:52:38.858772+00:00)",
+   "bars:NKE": "yfinance history(NKE, 1h): $NKE: possibly delisted; no price data found  (1h 2026-12-24 23:22:03.471716+00:00 -> 2026-12-25 17:52:38.858772+00:00)",
+   "bars:MCD": "yfinance history(MCD, 5m): $MCD: possibly delisted; no price data found  (5m 2026-12-25 15:37:55.687615+00:00 -> 2026-12-25 17:52:43.668062+00:00)",
+   "bars:SBUX": "yfinance history(SBUX, 1h): $SBUX: possibly delisted; no price data found  (1h 2026-12-24 23:22:03.475324+00:00 -> 2026-12-25 17:52:38.858772+00:00)",
+   "bars:IEF": "yfinance history(IEF, 1h): $IEF: possibly delisted; no price data found  (1h 2026-12-24 23:22:03.476587+00:00 -> 2026-12-25 17:52:38.858772+00:00)",
+   "bars:AVGO": "yfinance history(AVGO, 1h): $AVGO: possibly delisted; no price data found  (1h 2026-12-24 23:22:03.483478+00:00 -> 2026-12-25 17:52:38.858772+00:00)",
+   "bars:XLV": "yfinance history(XLV, 1h): $XLV: possibly delisted; no price data found  (1h 2026-12-25 14:42:47.360898+00:00 -> 2026-12-25 17:52:41.612463+00:00)"
   }
  },
  "prices": {
@@ -466,7 +466,7 @@
    "ask": 740.22998046875,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:30.495738+00:00",
+   "time": "2026-12-25T17:52:21.629361+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -476,7 +476,7 @@
    "ask": 680.8400268554688,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:30.668982+00:00",
+   "time": "2026-12-25T17:52:21.797319+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -486,7 +486,7 @@
    "ask": 268.07000732421875,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:30.844203+00:00",
+   "time": "2026-12-25T17:52:21.966993+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -496,7 +496,7 @@
    "ask": 504.5299987792969,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:31.017892+00:00",
+   "time": "2026-12-25T17:52:22.140723+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -506,7 +506,7 @@
    "ask": 332.44000244140625,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:31.170122+00:00",
+   "time": "2026-12-25T17:52:22.336241+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -516,7 +516,7 @@
    "ask": 38.29999923706055,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:31.318629+00:00",
+   "time": "2026-12-25T17:52:22.480787+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -526,7 +526,7 @@
    "ask": 79.66999816894531,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:31.488796+00:00",
+   "time": "2026-12-25T17:52:22.650463+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -536,7 +536,7 @@
    "ask": 57.11000061035156,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:31.667268+00:00",
+   "time": "2026-12-25T17:52:22.818761+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -546,7 +546,7 @@
    "ask": 62.08000183105469,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:31.858721+00:00",
+   "time": "2026-12-25T17:52:22.992259+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -556,7 +556,7 @@
    "ask": 56.099998474121094,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:32.045453+00:00",
+   "time": "2026-12-25T17:52:23.156909+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -566,7 +566,7 @@
    "ask": 90.7300033569336,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:32.221206+00:00",
+   "time": "2026-12-25T17:52:23.326564+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -576,7 +576,7 @@
    "ask": 76.37000274658203,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:32.393733+00:00",
+   "time": "2026-12-25T17:52:23.489666+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -586,7 +586,7 @@
    "ask": 104.12000274658203,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:32.577659+00:00",
+   "time": "2026-12-25T17:52:23.674286+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -596,7 +596,7 @@
    "ask": 100.62000274658203,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:32.746267+00:00",
+   "time": "2026-12-25T17:52:23.841891+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -606,7 +606,7 @@
    "ask": 89.87000274658203,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:32.927161+00:00",
+   "time": "2026-12-25T17:52:24.011898+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -616,7 +616,7 @@
    "ask": 31.770000457763672,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:33.092101+00:00",
+   "time": "2026-12-25T17:52:24.174958+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -626,7 +626,7 @@
    "ask": 51.939998626708984,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:33.256532+00:00",
+   "time": "2026-12-25T17:52:24.345697+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -636,7 +636,7 @@
    "ask": 167.55999755859375,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:33.430940+00:00",
+   "time": "2026-12-25T17:52:24.518552+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -646,7 +646,7 @@
    "ask": 181.47999572753906,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:33.605029+00:00",
+   "time": "2026-12-25T17:52:24.688402+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -656,7 +656,7 @@
    "ask": 43.689998626708984,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:33.783230+00:00",
+   "time": "2026-12-25T17:52:24.866483+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -666,7 +666,7 @@
    "ask": 98.04000091552734,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:33.949217+00:00",
+   "time": "2026-12-25T17:52:25.037722+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -676,7 +676,7 @@
    "ask": 136.02000427246094,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:34.099320+00:00",
+   "time": "2026-12-25T17:52:25.186213+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -686,7 +686,7 @@
    "ask": 345.6700134277344,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:34.285731+00:00",
+   "time": "2026-12-25T17:52:25.365421+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -696,7 +696,7 @@
    "ask": 466.6300048828125,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:34.458281+00:00",
+   "time": "2026-12-25T17:52:25.543447+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -706,7 +706,7 @@
    "ask": 141.8300018310547,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:34.626651+00:00",
+   "time": "2026-12-25T17:52:25.713467+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -716,7 +716,7 @@
    "ask": 274.2099914550781,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:34.791156+00:00",
+   "time": "2026-12-25T17:52:25.875116+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -726,7 +726,7 @@
    "ask": 292.9100036621094,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:34.953564+00:00",
+   "time": "2026-12-25T17:52:26.062798+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -736,7 +736,7 @@
    "ask": 736.8900146484375,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:35.121348+00:00",
+   "time": "2026-12-25T17:52:26.236808+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -746,7 +746,7 @@
    "ask": 393.5199890136719,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:35.273850+00:00",
+   "time": "2026-12-25T17:52:26.393901+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -756,7 +756,7 @@
    "ask": 398.3800048828125,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:35.442049+00:00",
+   "time": "2026-12-25T17:52:26.560477+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -766,7 +766,7 @@
    "ask": 481.1000061035156,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:35.602606+00:00",
+   "time": "2026-12-25T17:52:26.721913+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -776,7 +776,7 @@
    "ask": 65.58999633789062,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:35.783292+00:00",
+   "time": "2026-12-25T17:52:26.874462+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -786,7 +786,7 @@
    "ask": 120.04000091552734,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:35.966591+00:00",
+   "time": "2026-12-25T17:52:27.045460+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -796,7 +796,7 @@
    "ask": 156.6699981689453,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:36.132644+00:00",
+   "time": "2026-12-25T17:52:27.209013+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -806,7 +806,7 @@
    "ask": 311.5,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:36.371933+00:00",
+   "time": "2026-12-25T17:52:27.388996+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -816,7 +816,7 @@
    "ask": 47.45000076293945,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:36.558227+00:00",
+   "time": "2026-12-25T17:52:27.561371+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -826,7 +826,7 @@
    "ask": 819.1900024414062,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:36.744063+00:00",
+   "time": "2026-12-25T17:52:27.787654+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -836,7 +836,7 @@
    "ask": 447.4100036621094,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:36.912104+00:00",
+   "time": "2026-12-25T17:52:27.947733+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -846,7 +846,7 @@
    "ask": 685.489990234375,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:37.080987+00:00",
+   "time": "2026-12-25T17:52:28.116891+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -856,7 +856,7 @@
    "ask": 160.16000366210938,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:37.287337+00:00",
+   "time": "2026-12-25T17:52:28.306160+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -866,7 +866,7 @@
    "ask": 209.72999572753906,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:37.481458+00:00",
+   "time": "2026-12-25T17:52:28.506719+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -876,7 +876,7 @@
    "ask": 257.760009765625,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:37.679391+00:00",
+   "time": "2026-12-25T17:52:28.698265+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -886,7 +886,7 @@
    "ask": 350.3500061035156,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:37.918333+00:00",
+   "time": "2026-12-25T17:52:28.872347+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -896,7 +896,7 @@
    "ask": 1349.81005859375,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:38.108247+00:00",
+   "time": "2026-12-25T17:52:29.068005+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -906,7 +906,7 @@
    "ask": 26.709999084472656,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:38.299231+00:00",
+   "time": "2026-12-25T17:52:29.251063+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -916,7 +916,7 @@
    "ask": 176.49000549316406,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:38.497061+00:00",
+   "time": "2026-12-25T17:52:29.450106+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -926,7 +926,7 @@
    "ask": 94.06999969482422,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:38.712451+00:00",
+   "time": "2026-12-25T17:52:29.639513+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -936,7 +936,7 @@
    "ask": 141.92999267578125,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:38.899165+00:00",
+   "time": "2026-12-25T17:52:29.821905+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -946,7 +946,7 @@
    "ask": 124.70999908447266,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:39.099583+00:00",
+   "time": "2026-12-25T17:52:30.023662+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -956,7 +956,7 @@
    "ask": 1051.81005859375,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:39.290744+00:00",
+   "time": "2026-12-25T17:52:30.199914+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -966,7 +966,7 @@
    "ask": 332.3999938964844,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:39.466987+00:00",
+   "time": "2026-12-25T17:52:30.379453+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -976,7 +976,7 @@
    "ask": 287.0299987792969,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:39.670808+00:00",
+   "time": "2026-12-25T17:52:30.572301+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -986,7 +986,7 @@
    "ask": 588.780029296875,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:39.860935+00:00",
+   "time": "2026-12-25T17:52:30.761040+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -996,7 +996,7 @@
    "ask": 162.22000122070312,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:40.051737+00:00",
+   "time": "2026-12-25T17:52:30.939558+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1006,7 +1006,7 @@
    "ask": 209.3000030517578,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:40.220410+00:00",
+   "time": "2026-12-25T17:52:31.103889+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1016,7 +1016,7 @@
    "ask": 57.06999969482422,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:40.396226+00:00",
+   "time": "2026-12-25T17:52:31.268235+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1026,7 +1026,7 @@
    "ask": 164.86000061035156,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:40.568726+00:00",
+   "time": "2026-12-25T17:52:31.434351+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1036,7 +1036,7 @@
    "ask": 133.22999572753906,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:40.738727+00:00",
+   "time": "2026-12-25T17:52:31.605947+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1046,7 +1046,7 @@
    "ask": 284.5299987792969,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:40.936753+00:00",
+   "time": "2026-12-25T17:52:31.790476+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1056,7 +1056,7 @@
    "ask": 293.69000244140625,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:41.141523+00:00",
+   "time": "2026-12-25T17:52:32.023030+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1066,7 +1066,7 @@
    "ask": 760.1900024414062,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:41.340128+00:00",
+   "time": "2026-12-25T17:52:32.189670+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1076,7 +1076,7 @@
    "ask": 80.26000213623047,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:41.516034+00:00",
+   "time": "2026-12-25T17:52:32.352209+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1086,7 +1086,7 @@
    "ask": 61.66999816894531,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:41.672539+00:00",
+   "time": "2026-12-25T17:52:32.505108+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1096,7 +1096,7 @@
    "ask": 208.16000366210938,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:41.826313+00:00",
+   "time": "2026-12-25T17:52:32.657871+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1106,7 +1106,7 @@
    "ask": 136.27000427246094,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:42.013363+00:00",
+   "time": "2026-12-25T17:52:32.850768+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1116,7 +1116,7 @@
    "ask": 33.290000915527344,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:42.197420+00:00",
+   "time": "2026-12-25T17:52:33.025650+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1126,7 +1126,7 @@
    "ask": 106.66000366210938,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:42.376079+00:00",
+   "time": "2026-12-25T17:52:33.187685+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1136,7 +1136,7 @@
    "ask": 219.39999389648438,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:42.562247+00:00",
+   "time": "2026-12-25T17:52:33.393760+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1146,7 +1146,7 @@
    "ask": 79.83999633789062,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:42.759631+00:00",
+   "time": "2026-12-25T17:52:33.578899+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1156,7 +1156,7 @@
    "ask": 168.66000366210938,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:42.969219+00:00",
+   "time": "2026-12-25T17:52:33.749558+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1166,7 +1166,7 @@
    "ask": 1142.030029296875,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:43.151801+00:00",
+   "time": "2026-12-25T17:52:33.921596+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1176,7 +1176,7 @@
    "ask": 306.6600036621094,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:43.345439+00:00",
+   "time": "2026-12-25T17:52:34.102954+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1186,7 +1186,7 @@
    "ask": 138.86000061035156,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:43.545961+00:00",
+   "time": "2026-12-25T17:52:34.293653+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1196,7 +1196,7 @@
    "ask": 292.6199951171875,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:43.708340+00:00",
+   "time": "2026-12-25T17:52:34.457416+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1206,7 +1206,7 @@
    "ask": 728.27001953125,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:43.888968+00:00",
+   "time": "2026-12-25T17:52:34.632303+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1216,7 +1216,7 @@
    "ask": 108.02999877929688,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:44.073549+00:00",
+   "time": "2026-12-25T17:52:34.824167+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1226,7 +1226,7 @@
    "ask": 184.3699951171875,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:44.246891+00:00",
+   "time": "2026-12-25T17:52:35.000131+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1236,7 +1236,7 @@
    "ask": 136.24000549316406,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:44.434300+00:00",
+   "time": "2026-12-25T17:52:35.268163+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1246,7 +1246,7 @@
    "ask": 47.029998779296875,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:44.619714+00:00",
+   "time": "2026-12-25T17:52:35.444689+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1256,7 +1256,7 @@
    "ask": 234.47999572753906,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:44.829047+00:00",
+   "time": "2026-12-25T17:52:35.646343+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1266,7 +1266,7 @@
    "ask": 360.1199951171875,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:45.041974+00:00",
+   "time": "2026-12-25T17:52:35.833899+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1276,7 +1276,7 @@
    "ask": 641.239990234375,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:45.232505+00:00",
+   "time": "2026-12-25T17:52:36.027924+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1286,7 +1286,7 @@
    "ask": 624.7899780273438,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:45.433064+00:00",
+   "time": "2026-12-25T17:52:36.222117+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1296,7 +1296,7 @@
    "ask": 83.94999694824219,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:45.626112+00:00",
+   "time": "2026-12-25T17:52:36.416839+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1306,7 +1306,7 @@
    "ask": 24.440000534057617,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:45.815866+00:00",
+   "time": "2026-12-25T17:52:36.592448+00:00",
    "source": "yfinance",
    "market_open": false
   },
@@ -1316,152 +1316,158 @@
    "ask": 508.25,
    "spread_bps": 0.0,
    "modelled_spread": true,
-   "time": "2026-12-25T17:21:46.035692+00:00",
+   "time": "2026-12-25T17:52:36.763869+00:00",
    "source": "yfinance",
    "market_open": false
   },
   "BTC-USD": {
-   "last": 49500.94,
-   "bid": 49500.27,
-   "ask": 49500.28,
+   "last": 49355.59,
+   "bid": 49355.59,
+   "ask": 49355.6,
    "spread_bps": 0.002,
    "modelled_spread": false,
-   "time": "2026-12-25T17:21:45.681000+00:00",
+   "time": "2026-12-25T17:52:35.928000+00:00",
    "source": "ccxt:coinbase",
    "market_open": true
   },
   "ETH-USD": {
-   "last": 1571.92,
-   "bid": 1572.34,
-   "ask": 1572.35,
+   "last": 1568.78,
+   "bid": 1568.7,
+   "ask": 1568.71,
    "spread_bps": 0.064,
    "modelled_spread": false,
-   "time": "2026-12-25T17:21:45.287000+00:00",
+   "time": "2026-12-25T17:52:34.349000+00:00",
    "source": "ccxt:coinbase",
    "market_open": true
   },
   "SOL-USD": {
-   "last": 60.89,
-   "bid": 60.87,
-   "ask": 60.88,
-   "spread_bps": 1.643,
+   "last": 60.78,
+   "bid": 60.76,
+   "ask": 60.77,
+   "spread_bps": 1.646,
    "modelled_spread": false,
-   "time": "2026-12-25T17:21:45.725000+00:00",
+   "time": "2026-12-25T17:52:31.122000+00:00",
    "source": "ccxt:coinbase",
    "market_open": true
   },
   "XRP-USD": {
-   "last": 0.8109,
-   "bid": 0.8108,
-   "ask": 0.811,
-   "spread_bps": 2.466,
+   "last": 0.8086,
+   "bid": 0.8086,
+   "ask": 0.8087,
+   "spread_bps": 1.237,
    "modelled_spread": false,
-   "time": "2026-12-25T17:21:45.584000+00:00",
+   "time": "2026-12-25T17:52:36.853000+00:00",
    "source": "ccxt:coinbase",
    "market_open": true
   },
   "ADA-USD": {
-   "last": 0.12948,
-   "bid": 0.1294,
-   "ask": 0.12941,
-   "spread_bps": 0.773,
+   "last": 0.12915,
+   "bid": 0.12911,
+   "ask": 0.12912,
+   "spread_bps": 0.775,
    "modelled_spread": false,
-   "time": "2026-12-25T17:21:01.986000+00:00",
+   "time": "2026-12-25T17:52:15.097000+00:00",
    "source": "ccxt:coinbase",
    "market_open": true
   },
   "DOGE-USD": {
-   "last": 0.04995,
-   "bid": 0.04993,
-   "ask": 0.04997,
-   "spread_bps": 8.008,
+   "last": 0.04974,
+   "bid": 0.04973,
+   "ask": 0.04974,
+   "spread_bps": 2.011,
    "modelled_spread": false,
-   "time": "2026-12-25T17:21:45.009000+00:00",
+   "time": "2026-12-25T17:52:07.759000+00:00",
    "source": "ccxt:coinbase",
    "market_open": true
   },
   "LINK-USD": {
-   "last": 7.828,
-   "bid": 7.825,
-   "ask": 7.827,
-   "spread_bps": 2.556,
+   "last": 7.796,
+   "bid": 7.796,
+   "ask": 7.797,
+   "spread_bps": 1.283,
    "modelled_spread": false,
-   "time": "2026-12-25T17:21:44.280000+00:00",
+   "time": "2026-12-25T17:52:34.397000+00:00",
    "source": "ccxt:coinbase",
    "market_open": true
   },
   "LTC-USD": {
-   "last": 42.218,
-   "bid": 42.193,
-   "ask": 42.212,
-   "spread_bps": 4.502,
+   "last": 42.165,
+   "bid": 42.145,
+   "ask": 42.168,
+   "spread_bps": 5.456,
    "modelled_spread": false,
-   "time": "2026-12-25T17:21:41.594000+00:00",
+   "time": "2026-12-25T17:52:35.687000+00:00",
    "source": "ccxt:coinbase",
    "market_open": true
   },
   "AVAX-USD": {
-   "last": 5.9,
-   "bid": 5.899,
-   "ask": 5.901,
-   "spread_bps": 3.39,
+   "last": 5.892,
+   "bid": 5.891,
+   "ask": 5.892,
+   "spread_bps": 1.697,
    "modelled_spread": false,
-   "time": "2026-12-25T17:21:45.269000+00:00",
+   "time": "2026-12-25T17:52:06.425000+00:00",
    "source": "ccxt:coinbase",
    "market_open": true
   },
   "DOT-USD": {
-   "last": 0.561,
-   "bid": 0.5607,
-   "ask": 0.561,
-   "spread_bps": 5.349,
+   "last": 0.5581,
+   "bid": 0.5581,
+   "ask": 0.5584,
+   "spread_bps": 5.374,
    "modelled_spread": false,
-   "time": "2026-12-25T17:21:45.274000+00:00",
+   "time": "2026-12-25T17:52:18.406000+00:00",
    "source": "ccxt:coinbase",
    "market_open": true
   },
   "BCH-USD": {
-   "last": 185.77,
-   "bid": 185.76,
-   "ask": 185.83,
-   "spread_bps": 3.768,
+   "last": 185.57,
+   "bid": 185.51,
+   "ask": 185.59,
+   "spread_bps": 4.312,
    "modelled_spread": false,
-   "time": "2026-12-25T17:21:19.403000+00:00",
+   "time": "2026-12-25T17:51:23.687000+00:00",
    "source": "ccxt:coinbase",
    "market_open": true
   },
   "UNI-USD": {
-   "last": 4.4184,
-   "bid": 4.4182,
-   "ask": 4.419,
-   "spread_bps": 1.811,
+   "last": 4.4023,
+   "bid": 4.4022,
+   "ask": 4.4031,
+   "spread_bps": 2.044,
    "modelled_spread": false,
-   "time": "2026-12-25T17:21:45.130000+00:00",
+   "time": "2026-12-25T17:52:28.694000+00:00",
    "source": "ccxt:coinbase",
    "market_open": true
   },
   "AAVE-USD": {
-   "last": 94.37,
-   "bid": 94.39,
-   "ask": 94.44,
-   "spread_bps": 5.296,
+   "last": 94.21,
+   "bid": 94.21,
+   "ask": 94.27,
+   "spread_bps": 6.367,
    "modelled_spread": false,
-   "time": "2026-12-25T17:21:07.904000+00:00",
+   "time": "2026-12-25T17:52:36.813000+00:00",
    "source": "ccxt:coinbase",
    "market_open": true
   },
   "XLM-USD": {
-   "last": 0.118049,
-   "bid": 0.118042,
-   "ask": 0.118104,
-   "spread_bps": 5.251,
+   "last": 0.117556,
+   "bid": 0.117544,
+   "ask": 0.117596,
+   "spread_bps": 4.423,
    "modelled_spread": false,
-   "time": "2026-12-25T17:21:45.191000+00:00",
+   "time": "2026-12-25T17:52:06.306000+00:00",
    "source": "ccxt:coinbase",
    "market_open": true
   }
  },
  "runs": [
+  {
+   "started_at": "2026-12-25T17:51:38.906135+00:00",
+   "mode": "research",
+   "duration_s": 65.21,
+   "errors": 27
+  },
   {
    "started_at": "2026-12-25T17:20:54.048246+00:00",
    "mode": "research",
@@ -1635,12 +1641,6 @@
    "mode": "research",
    "duration_s": 112.41,
    "errors": 15
-  },
-  {
-   "started_at": "2026-12-24T19:45:52.629605+00:00",
-   "mode": "mark",
-   "duration_s": 44.88,
-   "errors": 15
   }
  ],
  "accounts": [
@@ -1661,7 +1661,7 @@
    "initial_cash": 100,
    "meta": {
     "created_at": "2026-10-25T17:25:18.654484+00:00",
-    "last_run": "2026-12-25T17:20:54.048246+00:00",
+    "last_run": "2026-12-25T17:51:38.906135+00:00",
     "last_status": "synced",
     "risk_peak": 100.4247947202559,
     "last_decision_date": "2026-12-25"
@@ -3182,7 +3182,8 @@
      "2026-12-25T15:42:10.942666+00:00",
      "2026-12-25T15:42:12.646441+00:00",
      "2026-12-25T16:22:08.073194+00:00",
-     "2026-12-25T17:21:47.620496+00:00"
+     "2026-12-25T17:21:47.620496+00:00",
+     "2026-12-25T17:52:38.252764+00:00"
     ],
     "equity": [
      100.0,
@@ -4285,6 +4286,7 @@
      97.91446,
      97.89799,
      97.88701,
+     97.870498,
      97.870498,
      97.870498,
      97.870498,
@@ -13681,9 +13683,9 @@
     ],
     "p_sharpe_positive": 0.075,
     "days_to_significant_sharpe": null,
-    "p_beats_buy_hold": 0.77,
-    "excess_return_ann_pct": 24.9,
-    "days_to_significant_vs_buy_hold": 452,
+    "p_beats_buy_hold": 0.771,
+    "excess_return_ann_pct": 25.02,
+    "days_to_significant_vs_buy_hold": 447,
     "rank_ic": {
      "mean": 0.0022,
      "t": 0.07,
@@ -13704,7 +13706,7 @@
    "initial_cash": 100,
    "meta": {
     "created_at": "2026-10-25T17:25:18.655382+00:00",
-    "last_run": "2026-12-25T17:20:54.048246+00:00",
+    "last_run": "2026-12-25T17:51:38.906135+00:00",
     "last_status": "synced",
     "risk_peak": 100.77960676317589,
     "last_decision_date": "2026-12-25"
@@ -15277,7 +15279,8 @@
      "2026-12-25T15:42:13.971487+00:00",
      "2026-12-25T15:42:14.585666+00:00",
      "2026-12-25T16:22:08.085143+00:00",
-     "2026-12-25T17:21:47.632345+00:00"
+     "2026-12-25T17:21:47.632345+00:00",
+     "2026-12-25T17:52:38.268919+00:00"
     ],
     "equity": [
      100.0,
@@ -16815,6 +16818,7 @@
      83.264922,
      83.264922,
      83.264922,
+     83.264922,
      83.264922
     ]
    },
@@ -16823,7 +16827,7 @@
      "symbol": "PFE",
      "name": "Pfizer",
      "opened_at": "2026-12-18T15:42:17.189993+00:00",
-     "days_held": 7.069,
+     "days_held": 7.091,
      "quantity": "0.316938351",
      "avg_price": 25.7,
      "allocated": 8.1453156,
@@ -16842,7 +16846,7 @@
      "symbol": "ORCL",
      "name": "Oracle Corporation",
      "opened_at": "2026-12-07T15:41:32.157384+00:00",
-     "days_held": 18.07,
+     "days_held": 18.09,
      "quantity": "0.06222896",
      "avg_price": 94.44,
      "allocated": 5.876903,
@@ -16861,7 +16865,7 @@
      "symbol": "XOM",
      "name": "ExxonMobil",
      "opened_at": "2026-12-17T15:41:54.793193+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.045859047",
      "avg_price": 149.71,
      "allocated": 6.8655579,
@@ -16880,7 +16884,7 @@
      "symbol": "MSFT",
      "name": "Microsoft",
      "opened_at": "2026-12-17T15:41:50.275484+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.015708811",
      "avg_price": 437.03,
      "allocated": 6.8652217,
@@ -16899,7 +16903,7 @@
      "symbol": "XLE",
      "name": "Energy Select Sector SPDR",
      "opened_at": "2026-12-17T15:41:45.924734+00:00",
-     "days_held": 8.07,
+     "days_held": 8.091,
      "quantity": "0.117413071",
      "avg_price": 58.48,
      "allocated": 6.8663164,
@@ -16918,7 +16922,7 @@
      "symbol": "JPM",
      "name": "JPMorgan Chase",
      "opened_at": "2026-12-17T15:41:53.262825+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.023011063",
      "avg_price": 298.35,
      "allocated": 6.8653506,
@@ -16937,7 +16941,7 @@
      "symbol": "CRM",
      "name": "Salesforce",
      "opened_at": "2026-12-17T15:41:52.923670+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.043791469",
      "avg_price": 156.77,
      "allocated": 6.8651886,
@@ -16956,7 +16960,7 @@
      "symbol": "NFLX",
      "name": "Netflix",
      "opened_at": "2026-12-07T15:41:31.980851+00:00",
-     "days_held": 18.07,
+     "days_held": 18.09,
      "quantity": "0.099879499",
      "avg_price": 58.84,
      "allocated": 5.8769097,
@@ -28914,8 +28918,8 @@
     ],
     "p_sharpe_positive": 0.053,
     "days_to_significant_sharpe": null,
-    "p_beats_buy_hold": 0.099,
-    "excess_return_ann_pct": -39.39,
+    "p_beats_buy_hold": 0.1,
+    "excess_return_ann_pct": -39.28,
     "days_to_significant_vs_buy_hold": null
    }
   },
@@ -28933,7 +28937,7 @@
    "initial_cash": 100,
    "meta": {
     "created_at": "2026-10-25T17:25:18.656124+00:00",
-    "last_run": "2026-12-25T17:20:54.048246+00:00",
+    "last_run": "2026-12-25T17:51:38.906135+00:00",
     "last_status": "synced",
     "risk_peak": 100.78620271825592,
     "last_decision_date": "2026-12-25"
@@ -30519,7 +30523,8 @@
      "2026-12-25T15:42:20.173187+00:00",
      "2026-12-25T15:42:23.269278+00:00",
      "2026-12-25T16:22:09.039839+00:00",
-     "2026-12-25T17:21:48.203295+00:00"
+     "2026-12-25T17:21:48.203295+00:00",
+     "2026-12-25T17:52:38.858772+00:00"
     ],
     "equity": [
      100.0,
@@ -32070,6 +32075,7 @@
      98.08744,
      98.08744,
      98.08744,
+     98.08744,
      98.08744
     ]
    },
@@ -32078,7 +32084,7 @@
      "symbol": "IEF",
      "name": "iShares 7-10 Year Treasury Bond",
      "opened_at": "2026-11-10T15:41:32.519114+00:00",
-     "days_held": 45.07,
+     "days_held": 45.09,
      "quantity": "0.09437628",
      "avg_price": 91.135586,
      "allocated": 8.6010376,
@@ -32097,7 +32103,7 @@
      "symbol": "INDA",
      "name": "iShares MSCI India",
      "opened_at": "2026-11-10T15:41:33.593298+00:00",
-     "days_held": 45.07,
+     "days_held": 45.09,
      "quantity": "0.096190591",
      "avg_price": 52.126316,
      "allocated": 5.0140612,
@@ -32116,7 +32122,7 @@
      "symbol": "TLT",
      "name": "iShares 20+ Year Treasury Bond",
      "opened_at": "2026-11-10T15:41:31.737325+00:00",
-     "days_held": 45.07,
+     "days_held": 45.09,
      "quantity": "0.061735095",
      "avg_price": 80.886433,
      "allocated": 4.9935316,
@@ -32135,7 +32141,7 @@
      "symbol": "PG",
      "name": "Procter & Gamble",
      "opened_at": "2026-10-26T16:01:07.399072+00:00",
-     "days_held": 60.06,
+     "days_held": 60.08,
      "quantity": "0.026234791",
      "avg_price": 167.61808,
      "allocated": 4.3974254,
@@ -32154,7 +32160,7 @@
      "symbol": "VNQ",
      "name": "Vanguard Real Estate",
      "opened_at": "2026-12-03T17:29:15.426325+00:00",
-     "days_held": 21.99,
+     "days_held": 22.02,
      "quantity": "0.042894543",
      "avg_price": 95.265321,
      "allocated": 4.0863624,
@@ -32173,7 +32179,7 @@
      "symbol": "WMT",
      "name": "Walmart",
      "opened_at": "2026-10-26T16:01:08.305641+00:00",
-     "days_held": 60.06,
+     "days_held": 60.08,
      "quantity": "0.02863837",
      "avg_price": 121.74005,
      "allocated": 3.4864367,
@@ -32192,7 +32198,7 @@
      "symbol": "MA",
      "name": "Mastercard",
      "opened_at": "2026-10-26T16:01:04.515293+00:00",
-     "days_held": 60.06,
+     "days_held": 60.08,
      "quantity": "0.004893511",
      "avg_price": 631.59361,
      "allocated": 3.0907103,
@@ -32211,7 +32217,7 @@
      "symbol": "T",
      "name": "AT&T",
      "opened_at": "2026-12-17T15:42:08.883406+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.135986125",
      "avg_price": 22.56,
      "allocated": 3.067847,
@@ -32230,7 +32236,7 @@
      "symbol": "COST",
      "name": "Costco",
      "opened_at": "2026-12-17T15:41:57.756110+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.003136134",
      "avg_price": 1018.23,
      "allocated": 3.1933057,
@@ -32249,7 +32255,7 @@
      "symbol": "MCD",
      "name": "McDonald's",
      "opened_at": "2026-11-05T15:42:05.126950+00:00",
-     "days_held": 50.07,
+     "days_held": 50.09,
      "quantity": "0.011353079",
      "avg_price": 279.27317,
      "allocated": 3.1706104,
@@ -32268,7 +32274,7 @@
      "symbol": "V",
      "name": "Visa Inc.",
      "opened_at": "2026-10-26T16:01:04.087191+00:00",
-     "days_held": 60.06,
+     "days_held": 60.08,
      "quantity": "0.007188894",
      "avg_price": 414.0113,
      "allocated": 2.9762834,
@@ -32287,7 +32293,7 @@
      "symbol": "XLU",
      "name": "Utilities Select Sector SPDR",
      "opened_at": "2026-10-30T15:44:44.076872+00:00",
-     "days_held": 56.07,
+     "days_held": 56.09,
      "quantity": "0.073562618",
      "avg_price": 43.52,
      "allocated": 3.2014451,
@@ -32306,7 +32312,7 @@
      "symbol": "HD",
      "name": "Home Depot (The)",
      "opened_at": "2026-11-03T15:42:10.958719+00:00",
-     "days_held": 52.07,
+     "days_held": 52.09,
      "quantity": "0.009317797",
      "avg_price": 333.63527,
      "allocated": 3.1087458,
@@ -32325,7 +32331,7 @@
      "symbol": "LLY",
      "name": "Lilly (Eli)",
      "opened_at": "2026-10-26T16:01:06.596551+00:00",
-     "days_held": 60.06,
+     "days_held": 60.08,
      "quantity": "0.002260823",
      "avg_price": 1306.8266,
      "allocated": 2.9545035,
@@ -32344,7 +32350,7 @@
      "symbol": "PEP",
      "name": "PepsiCo",
      "opened_at": "2026-11-05T15:42:03.466728+00:00",
-     "days_held": 50.07,
+     "days_held": 50.09,
      "quantity": "0.020900416",
      "avg_price": 141.16252,
      "allocated": 2.9503553,
@@ -32363,7 +32369,7 @@
      "symbol": "NEE",
      "name": "NextEra Energy",
      "opened_at": "2026-12-17T15:42:08.531514+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.035063723",
      "avg_price": 80.83,
      "allocated": 2.8342007,
@@ -32382,7 +32388,7 @@
      "symbol": "LIN",
      "name": "Linde plc",
      "opened_at": "2026-12-17T15:42:09.300093+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.005709118",
      "avg_price": 491.25,
      "allocated": 2.8046042,
@@ -32401,7 +32407,7 @@
      "symbol": "DIS",
      "name": "Walt Disney Company (The)",
      "opened_at": "2026-10-26T16:01:13.693765+00:00",
-     "days_held": 60.06,
+     "days_held": 60.08,
      "quantity": "0.016511857",
      "avg_price": 110.16,
      "allocated": 1.8189462,
@@ -32420,7 +32426,7 @@
      "symbol": "TMO",
      "name": "Thermo Fisher Scientific",
      "opened_at": "2026-10-26T16:01:19.852719+00:00",
-     "days_held": 60.06,
+     "days_held": 60.08,
      "quantity": "0.002743821",
      "avg_price": 677.66,
      "allocated": 1.8593777,
@@ -32439,7 +32445,7 @@
      "symbol": "AMZN",
      "name": "Amazon",
      "opened_at": "2026-12-24T15:42:47.970893+00:00",
-     "days_held": 1.069,
+     "days_held": 1.09,
      "quantity": "0.007186581",
      "avg_price": 274.41,
      "allocated": 1.9720697,
@@ -32458,7 +32464,7 @@
      "symbol": "SBUX",
      "name": "Starbucks",
      "opened_at": "2026-11-05T15:42:11.177238+00:00",
-     "days_held": 50.07,
+     "days_held": 50.09,
      "quantity": "0.017219434",
      "avg_price": 109.2,
      "allocated": 1.8803622,
@@ -32477,7 +32483,7 @@
      "symbol": "LOW",
      "name": "Lowe's",
      "opened_at": "2026-11-03T15:42:17.211610+00:00",
-     "days_held": 52.07,
+     "days_held": 52.09,
      "quantity": "0.008172775",
      "avg_price": 214.95,
      "allocated": 1.756738,
@@ -32496,7 +32502,7 @@
      "symbol": "HON",
      "name": "Honeywell Technologies",
      "opened_at": "2026-10-27T15:42:05.942495+00:00",
-     "days_held": 59.07,
+     "days_held": 59.09,
      "quantity": "0.007292339",
      "avg_price": 217.25,
      "allocated": 1.5842606,
@@ -32515,7 +32521,7 @@
      "symbol": "LMT",
      "name": "Lockheed Martin",
      "opened_at": "2026-10-29T15:42:17.434509+00:00",
-     "days_held": 57.07,
+     "days_held": 57.09,
      "quantity": "0.002342448",
      "avg_price": 644.08,
      "allocated": 1.5087239,
@@ -32534,7 +32540,7 @@
      "symbol": "GE",
      "name": "GE Aerospace",
      "opened_at": "2026-12-03T17:29:38.852967+00:00",
-     "days_held": 21.99,
+     "days_held": 22.02,
      "quantity": "0.00386837",
      "avg_price": 339.06,
      "allocated": 1.3116095,
@@ -32553,7 +32559,7 @@
      "symbol": "META",
      "name": "Meta Platforms",
      "opened_at": "2026-12-22T15:41:53.684800+00:00",
-     "days_held": 3.069,
+     "days_held": 3.091,
      "quantity": "0.001886232",
      "avg_price": 733.44,
      "allocated": 1.383438,
@@ -32572,7 +32578,7 @@
      "symbol": "CSCO",
      "name": "Cisco",
      "opened_at": "2026-12-17T15:42:00.092081+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.00933351",
      "avg_price": 124.31,
      "allocated": 1.1602486,
@@ -32591,7 +32597,7 @@
      "symbol": "PLTR",
      "name": "Palantir Technologies",
      "opened_at": "2026-12-24T15:42:58.904692+00:00",
-     "days_held": 1.069,
+     "days_held": 1.09,
      "quantity": "0.005918932",
      "avg_price": 208.73,
      "allocated": 1.2354587,
@@ -32610,7 +32616,7 @@
      "symbol": "IBM",
      "name": "IBM",
      "opened_at": "2026-10-29T15:42:07.611912+00:00",
-     "days_held": 57.07,
+     "days_held": 57.09,
      "quantity": "0.004060738",
      "avg_price": 253.78,
      "allocated": 1.0305341,
@@ -32629,7 +32635,7 @@
      "symbol": "AVGO",
      "name": "Broadcom",
      "opened_at": "2026-12-22T15:41:54.393370+00:00",
-     "days_held": 3.069,
+     "days_held": 3.091,
      "quantity": "0.002628012",
      "avg_price": 383.12,
      "allocated": 1.006844,
@@ -32648,7 +32654,7 @@
      "symbol": "TSLA",
      "name": "Tesla, Inc.",
      "opened_at": "2026-12-24T15:42:48.794116+00:00",
-     "days_held": 1.069,
+     "days_held": 1.09,
      "quantity": "0.002643425",
      "avg_price": 394.22,
      "allocated": 1.042091,
@@ -32667,7 +32673,7 @@
      "symbol": "NKE",
      "name": "Nike, Inc.",
      "opened_at": "2026-12-04T15:41:44.282105+00:00",
-     "days_held": 21.07,
+     "days_held": 21.09,
      "quantity": "0.028093352",
      "avg_price": 35.94,
      "allocated": 1.0096751,
@@ -32686,7 +32692,7 @@
      "symbol": "TXN",
      "name": "Texas Instruments",
      "opened_at": "2026-10-26T16:01:12.108893+00:00",
-     "days_held": 60.06,
+     "days_held": 60.08,
      "quantity": "0.003060252",
      "avg_price": 291.61,
      "allocated": 0.89240009,
@@ -50202,8 +50208,8 @@
     "p_sharpe_positive": 0.388,
     "days_to_significant_sharpe": null,
     "p_beats_buy_hold": 0.895,
-    "excess_return_ann_pct": 26.38,
-    "days_to_significant_vs_buy_hold": 188
+    "excess_return_ann_pct": 26.5,
+    "days_to_significant_vs_buy_hold": 186
    }
   },
   {
@@ -50271,7 +50277,7 @@
    "initial_cash": 100,
    "meta": {
     "created_at": "2026-10-25T17:25:18.657211+00:00",
-    "last_run": "2026-12-25T17:20:54.048246+00:00",
+    "last_run": "2026-12-25T17:51:38.906135+00:00",
     "last_status": "synced",
     "risk_peak": 100.59597715597896,
     "last_decision_date": "2026-12-25"
@@ -50279,22 +50285,22 @@
    "status": "synced",
    "started_at": "2026-10-25T17:25:18.657170+00:00",
    "summary": {
-    "equity": 91.781194,
+    "equity": 91.755048,
     "cash": 4.9420476,
-    "invested": 86.839147,
-    "invested_pct": 94.62,
-    "pnl": -8.2188057,
-    "pnl_pct": -8.21881,
-    "day_pnl": -0.0453341,
-    "day_pnl_pct": -0.049369,
+    "invested": 86.813,
+    "invested_pct": 94.61,
+    "pnl": -8.2449525,
+    "pnl_pct": -8.24495,
+    "day_pnl": -0.0714809,
+    "day_pnl_pct": -0.077843,
     "realized_pnl": 0.0,
-    "unrealized_pnl": -8.1808334,
+    "unrealized_pnl": -8.2069802,
     "fees": 0.0379723,
     "slippage_cost": 0.0210596,
     "max_drawdown_pct": 14.253,
-    "current_drawdown_pct": 8.884,
-    "sharpe": -2.222,
-    "sortino": -2.831,
+    "current_drawdown_pct": 8.9099,
+    "sharpe": -2.229,
+    "sortino": -2.841,
     "volatility_annual_pct": 22.01,
     "days_live": 62,
     "num_trades": 0,
@@ -51785,7 +51791,8 @@
      "2026-12-25T15:42:26.500051+00:00",
      "2026-12-25T15:42:26.565363+00:00",
      "2026-12-25T16:22:12.864558+00:00",
-     "2026-12-25T17:21:50.744248+00:00"
+     "2026-12-25T17:21:50.744248+00:00",
+     "2026-12-25T17:52:41.555365+00:00"
     ],
     "equity": [
      100.0,
@@ -53264,7 +53271,8 @@
      91.753674,
      91.753674,
      91.781961,
-     91.781194
+     91.781194,
+     91.755048
     ]
    },
    "positions": [
@@ -53272,7 +53280,7 @@
      "symbol": "AVGO",
      "name": "Broadcom",
      "opened_at": "2026-10-26T16:14:49.784075+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.005754262",
      "avg_price": 330.22,
      "allocated": 1.9001724,
@@ -53291,7 +53299,7 @@
      "symbol": "MCD",
      "name": "McDonald's",
      "opened_at": "2026-10-26T16:15:00.227023+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.007597872",
      "avg_price": 250.13,
      "allocated": 1.9004557,
@@ -53300,7 +53308,7 @@
      "market_value": 2.1808172,
      "unrealized_pnl": 0.280361,
      "unrealized_pct": 14.752,
-     "weight_pct": 2.376,
+     "weight_pct": 2.377,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53310,7 +53318,7 @@
      "symbol": "META",
      "name": "Meta Platforms",
      "opened_at": "2026-10-26T16:14:48.817522+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.002958119",
      "avg_price": 642.36,
      "allocated": 1.9001773,
@@ -53319,7 +53327,7 @@
      "market_value": 2.1798084,
      "unrealized_pnl": 0.279631,
      "unrealized_pct": 14.716,
-     "weight_pct": 2.375,
+     "weight_pct": 2.376,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53329,7 +53337,7 @@
      "symbol": "MA",
      "name": "Mastercard",
      "opened_at": "2026-10-26T16:14:53.263182+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.003097767",
      "avg_price": 613.39,
      "allocated": 1.9001393,
@@ -53348,7 +53356,7 @@
      "symbol": "V",
      "name": "Visa Inc.",
      "opened_at": "2026-10-26T16:14:52.859537+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.004712126",
      "avg_price": 403.25,
      "allocated": 1.9001648,
@@ -53357,7 +53365,7 @@
      "market_value": 2.1082523,
      "unrealized_pnl": 0.208088,
      "unrealized_pct": 10.951,
-     "weight_pct": 2.297,
+     "weight_pct": 2.298,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53367,7 +53375,7 @@
      "symbol": "PG",
      "name": "Procter & Gamble",
      "opened_at": "2026-10-26T16:14:57.058541+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.011883912",
      "avg_price": 159.92,
      "allocated": 1.9004752,
@@ -53376,7 +53384,7 @@
      "market_value": 2.0973917,
      "unrealized_pnl": 0.196916,
      "unrealized_pct": 10.361,
-     "weight_pct": 2.285,
+     "weight_pct": 2.286,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53386,7 +53394,7 @@
      "symbol": "AMZN",
      "name": "Amazon",
      "opened_at": "2026-10-26T16:14:47.334965+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.00764649",
      "avg_price": 248.51,
      "allocated": 1.9002292,
@@ -53405,7 +53413,7 @@
      "symbol": "LLY",
      "name": "Lilly (Eli)",
      "opened_at": "2026-10-26T16:14:55.930117+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.001484369",
      "avg_price": 1280.5,
      "allocated": 1.9007345,
@@ -53414,7 +53422,7 @@
      "market_value": 2.0036162,
      "unrealized_pnl": 0.102882,
      "unrealized_pct": 5.4127,
-     "weight_pct": 2.183,
+     "weight_pct": 2.184,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53424,7 +53432,7 @@
      "symbol": "COST",
      "name": "Costco",
      "opened_at": "2026-10-26T16:14:59.237900+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.00189545",
      "avg_price": 1004.81,
      "allocated": 1.9045671,
@@ -53433,7 +53441,7 @@
      "market_value": 1.9936534,
      "unrealized_pnl": 0.0890863,
      "unrealized_pct": 4.6775,
-     "weight_pct": 2.172,
+     "weight_pct": 2.173,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53443,7 +53451,7 @@
      "symbol": "PEP",
      "name": "PepsiCo",
      "opened_at": "2026-10-26T16:14:58.207546+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.013982411",
      "avg_price": 135.94,
      "allocated": 1.900769,
@@ -53452,7 +53460,7 @@
      "market_value": 1.9845235,
      "unrealized_pnl": 0.0837545,
      "unrealized_pct": 4.4064,
-     "weight_pct": 2.162,
+     "weight_pct": 2.163,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53462,7 +53470,7 @@
      "symbol": "HD",
      "name": "Home Depot (The)",
      "opened_at": "2026-10-26T16:14:59.649861+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.005967242",
      "avg_price": 318.5,
      "allocated": 1.9005666,
@@ -53471,7 +53479,7 @@
      "market_value": 1.9835112,
      "unrealized_pnl": 0.0829446,
      "unrealized_pct": 4.3642,
-     "weight_pct": 2.161,
+     "weight_pct": 2.162,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53481,7 +53489,7 @@
      "symbol": "WMT",
      "name": "Walmart",
      "opened_at": "2026-10-26T16:14:58.804250+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.01576371",
      "avg_price": 120.54,
      "allocated": 1.9001576,
@@ -53490,7 +53498,7 @@
      "market_value": 1.9658923,
      "unrealized_pnl": 0.0657347,
      "unrealized_pct": 3.4594,
-     "weight_pct": 2.142,
+     "weight_pct": 2.143,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53500,7 +53508,7 @@
      "symbol": "NFLX",
      "name": "Netflix",
      "opened_at": "2026-10-26T16:14:50.528242+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.029961601",
      "avg_price": 63.42,
      "allocated": 1.9001647,
@@ -53509,7 +53517,7 @@
      "market_value": 1.9651813,
      "unrealized_pnl": 0.0650166,
      "unrealized_pct": 3.4216,
-     "weight_pct": 2.141,
+     "weight_pct": 2.142,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53519,7 +53527,7 @@
      "symbol": "KO",
      "name": "Coca-Cola Company (The)",
      "opened_at": "2026-10-26T16:14:57.597768+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.02056277",
      "avg_price": 92.41,
      "allocated": 1.9002056,
@@ -53538,7 +53546,7 @@
      "symbol": "AAPL",
      "name": "Apple Inc.",
      "opened_at": "2026-10-26T16:14:45.711824+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.005521169",
      "avg_price": 344.15,
      "allocated": 1.9001103,
@@ -53547,7 +53555,7 @@
      "market_value": 1.9085026,
      "unrealized_pnl": 0.00839225,
      "unrealized_pct": 0.44167,
-     "weight_pct": 2.079,
+     "weight_pct": 2.08,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53557,7 +53565,7 @@
      "symbol": "XLF",
      "name": "Financial Select Sector SPDR",
      "opened_at": "2026-10-26T16:14:39.584200+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.033931601",
      "avg_price": 56.01,
      "allocated": 1.900509,
@@ -53566,7 +53574,7 @@
      "market_value": 1.9035628,
      "unrealized_pnl": 0.00305379,
      "unrealized_pct": 0.16068,
-     "weight_pct": 2.074,
+     "weight_pct": 2.075,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53576,7 +53584,7 @@
      "symbol": "TSLA",
      "name": "Tesla, Inc.",
      "opened_at": "2026-10-26T16:14:49.377653+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.00481238",
      "avg_price": 396.14,
      "allocated": 1.9063762,
@@ -53585,7 +53593,7 @@
      "market_value": 1.8937677,
      "unrealized_pnl": -0.0126085,
      "unrealized_pct": -0.66139,
-     "weight_pct": 2.063,
+     "weight_pct": 2.064,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53595,7 +53603,7 @@
      "symbol": "TLT",
      "name": "iShares 20+ Year Treasury Bond",
      "opened_at": "2026-10-26T16:14:38.267582+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.023264357",
      "avg_price": 81.68,
      "allocated": 1.9002327,
@@ -53604,7 +53612,7 @@
      "market_value": 1.8534713,
      "unrealized_pnl": -0.0467614,
      "unrealized_pct": -2.4608,
-     "weight_pct": 2.019,
+     "weight_pct": 2.02,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53614,7 +53622,7 @@
      "symbol": "JNJ",
      "name": "Johnson & Johnson",
      "opened_at": "2026-10-26T16:14:54.601582+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.007146484",
      "avg_price": 265.92,
      "allocated": 1.900393,
@@ -53623,7 +53631,7 @@
      "market_value": 1.8420778,
      "unrealized_pnl": -0.0583152,
      "unrealized_pct": -3.0686,
-     "weight_pct": 2.007,
+     "weight_pct": 2.008,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53633,7 +53641,7 @@
      "symbol": "SPY",
      "name": "SPDR S&P 500 ETF Trust",
      "opened_at": "2026-10-26T16:14:35.785131+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.002482491",
      "avg_price": 765.45,
      "allocated": 1.9002227,
@@ -53642,7 +53650,7 @@
      "market_value": 1.8376143,
      "unrealized_pnl": -0.0626085,
      "unrealized_pct": -3.2948,
-     "weight_pct": 2.002,
+     "weight_pct": 2.003,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53652,7 +53660,7 @@
      "symbol": "DIA",
      "name": "SPDR Dow Jones Industrial Average",
      "opened_at": "2026-10-26T16:14:36.999805+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.003636676",
      "avg_price": 522.48,
      "allocated": 1.9000905,
@@ -53661,7 +53669,7 @@
      "market_value": 1.8348121,
      "unrealized_pnl": -0.0652783,
      "unrealized_pct": -3.4355,
-     "weight_pct": 1.999,
+     "weight_pct": 2.0,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53671,7 +53679,7 @@
      "symbol": "IWM",
      "name": "iShares Russell 2000",
      "opened_at": "2026-10-26T16:14:36.661894+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.006843271",
      "avg_price": 277.66,
      "allocated": 1.9001026,
@@ -53690,7 +53698,7 @@
      "symbol": "QQQ",
      "name": "Invesco QQQ Trust",
      "opened_at": "2026-10-26T16:14:36.230234+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.002665245",
      "avg_price": 712.92,
      "allocated": 1.9001065,
@@ -53699,7 +53707,7 @@
      "market_value": 1.8146055,
      "unrealized_pnl": -0.085501,
      "unrealized_pct": -4.4998,
-     "weight_pct": 1.977,
+     "weight_pct": 1.978,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53709,7 +53717,7 @@
      "symbol": "ORCL",
      "name": "Oracle Corporation",
      "opened_at": "2026-10-26T16:14:50.898537+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.015023325",
      "avg_price": 126.49,
      "allocated": 1.9003004,
@@ -53728,7 +53736,7 @@
      "symbol": "BAC",
      "name": "Bank of America",
      "opened_at": "2026-10-26T16:14:52.114483+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.037320762",
      "avg_price": 50.92,
      "allocated": 1.9003732,
@@ -53737,7 +53745,7 @@
      "market_value": 1.7708702,
      "unrealized_pnl": -0.129503,
      "unrealized_pct": -6.8146,
-     "weight_pct": 1.929,
+     "weight_pct": 1.93,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53747,7 +53755,7 @@
      "symbol": "JPM",
      "name": "JPMorgan Chase",
      "opened_at": "2026-10-26T16:14:51.760074+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.005683262",
      "avg_price": 334.33,
      "allocated": 1.900085,
@@ -53766,7 +53774,7 @@
      "symbol": "EEM",
      "name": "iShares MSCI Emerging Markets",
      "opened_at": "2026-10-26T16:14:38.677033+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.030716999",
      "avg_price": 61.87,
      "allocated": 1.9004607,
@@ -53775,7 +53783,7 @@
      "market_value": 1.7542478,
      "unrealized_pnl": -0.146213,
      "unrealized_pct": -7.6936,
-     "weight_pct": 1.911,
+     "weight_pct": 1.912,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53785,7 +53793,7 @@
      "symbol": "GOOGL",
      "name": "Alphabet Inc. (Class A)",
      "opened_at": "2026-10-26T16:14:48.005628+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.005943629",
      "avg_price": 320.98,
      "allocated": 1.907786,
@@ -53804,7 +53812,7 @@
      "symbol": "GS",
      "name": "Goldman Sachs",
      "opened_at": "2026-10-26T16:14:52.452525+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.002118986",
      "avg_price": 896.72,
      "allocated": 1.9001371,
@@ -53813,7 +53821,7 @@
      "market_value": 1.7358521,
      "unrealized_pnl": -0.164285,
      "unrealized_pct": -8.646,
-     "weight_pct": 1.891,
+     "weight_pct": 1.892,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53823,7 +53831,7 @@
      "symbol": "AMD",
      "name": "Advanced Micro Devices",
      "opened_at": "2026-10-26T16:14:50.116757+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.003586665",
      "avg_price": 529.8,
      "allocated": 1.9002151,
@@ -53832,7 +53840,7 @@
      "market_value": 1.7255446,
      "unrealized_pnl": -0.174671,
      "unrealized_pct": -9.1921,
-     "weight_pct": 1.88,
+     "weight_pct": 1.881,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53842,7 +53850,7 @@
      "symbol": "GLD",
      "name": "SPDR Gold Shares",
      "opened_at": "2026-10-26T16:14:37.393413+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.005160519",
      "avg_price": 368.2,
      "allocated": 1.9001031,
@@ -53851,7 +53859,7 @@
      "market_value": 1.7155629,
      "unrealized_pnl": -0.18454,
      "unrealized_pct": -9.7121,
-     "weight_pct": 1.869,
+     "weight_pct": 1.87,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53861,7 +53869,7 @@
      "symbol": "CVX",
      "name": "Chevron Corporation",
      "opened_at": "2026-10-26T16:14:54.206982+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.008172921",
      "avg_price": 232.51,
      "allocated": 1.9002859,
@@ -53880,7 +53888,7 @@
      "symbol": "XLE",
      "name": "Energy Select Sector SPDR",
      "opened_at": "2026-10-26T16:14:39.159767+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.027367662",
      "avg_price": 69.44,
      "allocated": 1.9004104,
@@ -53889,7 +53897,7 @@
      "market_value": 1.6989845,
      "unrealized_pnl": -0.201426,
      "unrealized_pct": -10.599,
-     "weight_pct": 1.851,
+     "weight_pct": 1.852,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53899,7 +53907,7 @@
      "symbol": "PFE",
      "name": "Pfizer",
      "opened_at": "2026-10-26T16:14:56.392579+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.063555778",
      "avg_price": 29.91,
      "allocated": 1.9009533,
@@ -53918,7 +53926,7 @@
      "symbol": "MSFT",
      "name": "Microsoft",
      "opened_at": "2026-10-26T16:14:46.180565+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.003585243",
      "avg_price": 529.99,
      "allocated": 1.9001429,
@@ -53937,7 +53945,7 @@
      "symbol": "XOM",
      "name": "ExxonMobil",
      "opened_at": "2026-10-26T16:14:53.832656+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.010343513",
      "avg_price": 183.74,
      "allocated": 1.9005171,
@@ -53956,7 +53964,7 @@
      "symbol": "BA",
      "name": "Boeing",
      "opened_at": "2026-10-26T16:15:01.503686+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.010095642",
      "avg_price": 188.28,
      "allocated": 1.9008075,
@@ -53965,7 +53973,7 @@
      "market_value": 1.6377151,
      "unrealized_pnl": -0.263092,
      "unrealized_pct": -13.841,
-     "weight_pct": 1.784,
+     "weight_pct": 1.785,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53975,7 +53983,7 @@
      "symbol": "UNH",
      "name": "UnitedHealth Group",
      "opened_at": "2026-10-26T16:14:55.322504+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.004619274",
      "avg_price": 411.41,
      "allocated": 1.9004155,
@@ -53984,7 +53992,7 @@
      "market_value": 1.6183627,
      "unrealized_pnl": -0.282053,
      "unrealized_pct": -14.842,
-     "weight_pct": 1.763,
+     "weight_pct": 1.764,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -53994,7 +54002,7 @@
      "symbol": "CAT",
      "name": "Caterpillar Inc.",
      "opened_at": "2026-10-26T16:15:00.838775+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.002740714",
      "avg_price": 693.32,
      "allocated": 1.9001918,
@@ -54003,7 +54011,7 @@
      "market_value": 1.6136777,
      "unrealized_pnl": -0.286514,
      "unrealized_pct": -15.078,
-     "weight_pct": 1.758,
+     "weight_pct": 1.759,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -54013,7 +54021,7 @@
      "symbol": "SLV",
      "name": "iShares Silver Trust",
      "opened_at": "2026-10-26T16:14:37.777208+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.038870703",
      "avg_price": 48.89,
      "allocated": 1.9003887,
@@ -54022,7 +54030,7 @@
      "market_value": 1.4887479,
      "unrealized_pnl": -0.411641,
      "unrealized_pct": -21.661,
-     "weight_pct": 1.622,
+     "weight_pct": 1.623,
      "entry_fees": 0.0,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -54032,16 +54040,16 @@
      "symbol": "LTC-USD",
      "name": "Litecoin",
      "opened_at": "2026-10-26T16:15:28.425000+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.03350054",
      "avg_price": 56.654,
      "allocated": 1.9026844,
      "allocated_pct_at_entry": 1.903,
-     "last_price": 42.2025,
-     "market_value": 1.4138065,
-     "unrealized_pnl": -0.488878,
-     "unrealized_pct": -25.694,
-     "weight_pct": 1.54,
+     "last_price": 42.1565,
+     "market_value": 1.4122655,
+     "unrealized_pnl": -0.490419,
+     "unrealized_pct": -25.775,
+     "weight_pct": 1.539,
      "entry_fees": 0.00474485,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -54051,16 +54059,16 @@
      "symbol": "LINK-USD",
      "name": "Chainlink",
      "opened_at": "2026-10-26T16:15:27.134000+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.1654836",
      "avg_price": 11.465,
      "allocated": 1.9020126,
      "allocated_pct_at_entry": 1.902,
-     "last_price": 7.826,
-     "market_value": 1.2950747,
-     "unrealized_pnl": -0.606938,
-     "unrealized_pct": -31.91,
-     "weight_pct": 1.411,
+     "last_price": 7.7965,
+     "market_value": 1.2901929,
+     "unrealized_pnl": -0.61182,
+     "unrealized_pct": -32.167,
+     "weight_pct": 1.406,
      "entry_fees": 0.00474317,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -54070,16 +54078,16 @@
      "symbol": "ETH-USD",
      "name": "Ethereum",
      "opened_at": "2026-10-26T16:15:32.568000+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.00081925",
      "avg_price": 2318.24,
      "allocated": 1.9039662,
      "allocated_pct_at_entry": 1.904,
-     "last_price": 1572.345,
-     "market_value": 1.2881436,
-     "unrealized_pnl": -0.615823,
-     "unrealized_pct": -32.344,
-     "weight_pct": 1.403,
+     "last_price": 1568.705,
+     "market_value": 1.2851616,
+     "unrealized_pnl": -0.618805,
+     "unrealized_pct": -32.501,
+     "weight_pct": 1.401,
      "entry_fees": 0.00474805,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -54089,7 +54097,7 @@
      "symbol": "NVDA",
      "name": "Nvidia",
      "opened_at": "2026-10-26T16:14:46.826714+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.008814046",
      "avg_price": 215.59,
      "allocated": 1.9002202,
@@ -54105,29 +54113,10 @@
      "take_profit": null
     },
     {
-     "symbol": "DOGE-USD",
-     "name": "Dogecoin",
-     "opened_at": "2026-10-26T16:15:26.590000+00:00",
-     "days_held": 60.05,
-     "quantity": "24.50822315",
-     "avg_price": 0.07745,
-     "allocated": 1.9029073,
-     "allocated_pct_at_entry": 1.903,
-     "last_price": 0.04995,
-     "market_value": 1.2241857,
-     "unrealized_pnl": -0.678722,
-     "unrealized_pct": -35.668,
-     "weight_pct": 1.334,
-     "entry_fees": 0.0047454,
-     "entry_reason": "rebalance",
-     "stop_loss": null,
-     "take_profit": null
-    },
-    {
      "symbol": "CRM",
      "name": "Salesforce",
      "opened_at": "2026-10-26T16:14:51.261264+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.007792953",
      "avg_price": 243.83,
      "allocated": 1.9001557,
@@ -54136,8 +54125,27 @@
      "market_value": 1.2209219,
      "unrealized_pnl": -0.679234,
      "unrealized_pct": -35.746,
-     "weight_pct": 1.33,
+     "weight_pct": 1.331,
      "entry_fees": 0.0,
+     "entry_reason": "rebalance",
+     "stop_loss": null,
+     "take_profit": null
+    },
+    {
+     "symbol": "DOGE-USD",
+     "name": "Dogecoin",
+     "opened_at": "2026-10-26T16:15:26.590000+00:00",
+     "days_held": 60.07,
+     "quantity": "24.50822315",
+     "avg_price": 0.07745,
+     "allocated": 1.9029073,
+     "allocated_pct_at_entry": 1.903,
+     "last_price": 0.049735,
+     "market_value": 1.2189165,
+     "unrealized_pnl": -0.683991,
+     "unrealized_pct": -35.945,
+     "weight_pct": 1.328,
+     "entry_fees": 0.0047454,
      "entry_reason": "rebalance",
      "stop_loss": null,
      "take_profit": null
@@ -54146,16 +54154,16 @@
      "symbol": "ADA-USD",
      "name": "Cardano",
      "opened_at": "2026-10-26T16:15:32.378000+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "9.23271295",
      "avg_price": 0.20551,
      "allocated": 1.9021584,
      "allocated_pct_at_entry": 1.902,
-     "last_price": 0.129405,
-     "market_value": 1.1947592,
-     "unrealized_pnl": -0.707399,
-     "unrealized_pct": -37.189,
-     "weight_pct": 1.302,
+     "last_price": 0.129115,
+     "market_value": 1.1920817,
+     "unrealized_pnl": -0.710077,
+     "unrealized_pct": -37.33,
+     "weight_pct": 1.299,
      "entry_fees": 0.00474354,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -54165,16 +54173,16 @@
      "symbol": "XRP-USD",
      "name": "XRP",
      "opened_at": "2026-10-26T16:15:32.743000+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "1.47013308",
      "avg_price": 1.2923,
      "allocated": 1.9046026,
      "allocated_pct_at_entry": 1.905,
-     "last_price": 0.8109,
-     "market_value": 1.1921309,
-     "unrealized_pnl": -0.712472,
-     "unrealized_pct": -37.408,
-     "weight_pct": 1.299,
+     "last_price": 0.80865,
+     "market_value": 1.1888231,
+     "unrealized_pnl": -0.715779,
+     "unrealized_pct": -37.582,
+     "weight_pct": 1.296,
      "entry_fees": 0.00474963,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -54184,16 +54192,16 @@
      "symbol": "BTC-USD",
      "name": "Bitcoin",
      "opened_at": "2026-10-26T16:15:32.444000+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.00002371",
      "avg_price": 80106.8,
      "allocated": 1.9040806,
      "allocated_pct_at_entry": 1.904,
-     "last_price": 49500.275,
-     "market_value": 1.1736515,
-     "unrealized_pnl": -0.730429,
-     "unrealized_pct": -38.361,
-     "weight_pct": 1.279,
+     "last_price": 49355.595,
+     "market_value": 1.1702212,
+     "unrealized_pnl": -0.733859,
+     "unrealized_pct": -38.541,
+     "weight_pct": 1.275,
      "entry_fees": 0.00474833,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -54203,16 +54211,16 @@
      "symbol": "SOL-USD",
      "name": "Solana",
      "opened_at": "2026-10-26T16:15:32.591000+00:00",
-     "days_held": 60.05,
+     "days_held": 60.07,
      "quantity": "0.01869986",
      "avg_price": 101.59,
      "allocated": 1.9044681,
      "allocated_pct_at_entry": 1.904,
-     "last_price": 60.875,
-     "market_value": 1.138354,
-     "unrealized_pnl": -0.766114,
-     "unrealized_pct": -40.227,
-     "weight_pct": 1.24,
+     "last_price": 60.765,
+     "market_value": 1.136297,
+     "unrealized_pnl": -0.768171,
+     "unrealized_pct": -40.335,
+     "weight_pct": 1.238,
      "entry_fees": 0.0047493,
      "entry_reason": "rebalance",
      "stop_loss": null,
@@ -57532,10 +57540,10 @@
    "learning": null,
    "significance": {
     "days": 61,
-    "sharpe": -1.846,
+    "sharpe": -1.852,
     "sharpe_ci95": [
-     -5.993,
-     2.212
+     -5.997,
+     2.196
     ],
     "p_sharpe_positive": 0.183,
     "days_to_significant_sharpe": null
@@ -57565,7 +57573,7 @@
    "initial_cash": 100,
    "meta": {
     "created_at": "2026-10-25T17:25:18.657939+00:00",
-    "last_run": "2026-12-25T17:20:54.048246+00:00",
+    "last_run": "2026-12-25T17:51:38.906135+00:00",
     "last_status": "synced",
     "risk_peak": 101.4776045672673,
     "last_decision_date": "2026-12-25"
@@ -59136,7 +59144,8 @@
      "2026-12-25T15:42:46.943334+00:00",
      "2026-12-25T15:42:47.360935+00:00",
      "2026-12-25T16:22:12.904374+00:00",
-     "2026-12-25T17:21:50.783637+00:00"
+     "2026-12-25T17:21:50.783637+00:00",
+     "2026-12-25T17:52:41.612463+00:00"
     ],
     "equity": [
      100.0,
@@ -60672,6 +60681,7 @@
      93.867283,
      93.867283,
      93.867283,
+     93.867283,
      93.867283
     ]
    },
@@ -60680,7 +60690,7 @@
      "symbol": "PG",
      "name": "Procter & Gamble",
      "opened_at": "2026-12-17T15:41:56.465756+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.069281379",
      "avg_price": 173.67064,
      "allocated": 12.032142,
@@ -60699,7 +60709,7 @@
      "symbol": "MA",
      "name": "Mastercard",
      "opened_at": "2026-12-17T15:41:54.463236+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.016928939",
      "avg_price": 668.11832,
      "allocated": 11.310534,
@@ -60718,7 +60728,7 @@
      "symbol": "MCD",
      "name": "McDonald's",
      "opened_at": "2026-12-17T15:41:58.343962+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.03669658",
      "avg_price": 279.05323,
      "allocated": 10.240299,
@@ -60737,7 +60747,7 @@
      "symbol": "LOW",
      "name": "Lowe's",
      "opened_at": "2026-12-18T15:42:28.723459+00:00",
-     "days_held": 7.069,
+     "days_held": 7.09,
      "quantity": "0.04007336",
      "avg_price": 217.86045,
      "allocated": 8.7304004,
@@ -60756,7 +60766,7 @@
      "symbol": "IBM",
      "name": "IBM",
      "opened_at": "2026-12-17T15:42:00.393631+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.03088384",
      "avg_price": 272.96455,
      "allocated": 8.4301934,
@@ -60775,7 +60785,7 @@
      "symbol": "DIS",
      "name": "Walt Disney Company (The)",
      "opened_at": "2026-12-03T17:29:32.536683+00:00",
-     "days_held": 21.99,
+     "days_held": 22.02,
      "quantity": "0.060363075",
      "avg_price": 130.94683,
      "allocated": 7.9043532,
@@ -60794,7 +60804,7 @@
      "symbol": "CSCO",
      "name": "Cisco",
      "opened_at": "2026-12-17T15:42:00.092081+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.051978479",
      "avg_price": 127.55875,
      "allocated": 6.6303096,
@@ -60813,7 +60823,7 @@
      "symbol": "GE",
      "name": "GE Aerospace",
      "opened_at": "2026-12-17T15:42:07.584700+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.016409457",
      "avg_price": 344.49076,
      "allocated": 5.6529063,
@@ -60832,7 +60842,7 @@
      "symbol": "TLT",
      "name": "iShares 20+ Year Treasury Bond",
      "opened_at": "2026-12-17T15:41:45.387717+00:00",
-     "days_held": 8.07,
+     "days_held": 8.091,
      "quantity": "0.05758774",
      "avg_price": 80.93,
      "allocated": 4.6605758,
@@ -60851,7 +60861,7 @@
      "symbol": "XLV",
      "name": "Health Care Select Sector SPDR",
      "opened_at": "2026-12-17T15:41:48.777173+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.012481734",
      "avg_price": 177.03,
      "allocated": 2.2096414,
@@ -60870,7 +60880,7 @@
      "symbol": "COST",
      "name": "Costco",
      "opened_at": "2026-12-17T15:41:57.756110+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.001911909",
      "avg_price": 1018.23,
      "allocated": 1.9467631,
@@ -60889,7 +60899,7 @@
      "symbol": "HD",
      "name": "Home Depot (The)",
      "opened_at": "2026-12-21T15:43:36.993273+00:00",
-     "days_held": 4.068,
+     "days_held": 4.09,
      "quantity": "0.004815293",
      "avg_price": 328.6,
      "allocated": 1.5823053,
@@ -120744,8 +120754,8 @@
     "p_sharpe_positive": 0.11,
     "days_to_significant_sharpe": null,
     "p_beats_buy_hold": 0.599,
-    "excess_return_ann_pct": 7.96,
-    "days_to_significant_vs_buy_hold": 3750
+    "excess_return_ann_pct": 8.08,
+    "days_to_significant_vs_buy_hold": 3640
    }
   },
   {
@@ -120760,7 +120770,7 @@
    "initial_cash": 100,
    "meta": {
     "created_at": "2026-10-25T20:21:21.118540+00:00",
-    "last_run": "2026-12-25T17:20:54.048246+00:00",
+    "last_run": "2026-12-25T17:51:38.906135+00:00",
     "last_status": "synced",
     "risk_peak": 100.8868875122072,
     "last_decision_date": "2026-12-25"
@@ -120768,22 +120778,22 @@
    "status": "synced",
    "started_at": "2026-10-25T20:21:21.118519+00:00",
    "summary": {
-    "equity": 94.537158,
+    "equity": 94.525741,
     "cash": 3.3754398,
-    "invested": 91.161718,
+    "invested": 91.150301,
     "invested_pct": 96.43,
-    "pnl": -5.4628421,
-    "pnl_pct": -5.46284,
-    "day_pnl": 0.0213264,
-    "day_pnl_pct": 0.022564,
+    "pnl": -5.4742594,
+    "pnl_pct": -5.47426,
+    "day_pnl": 0.00990914,
+    "day_pnl_pct": 0.010484,
     "realized_pnl": -0.44865975,
-    "unrealized_pnl": -4.9989524,
+    "unrealized_pnl": -5.0103697,
     "fees": 0.0152299,
     "slippage_cost": 0.0134694,
     "max_drawdown_pct": 10.013,
-    "current_drawdown_pct": 6.313,
-    "sharpe": -1.59,
-    "sortino": -2.077,
+    "current_drawdown_pct": 6.3243,
+    "sharpe": -1.593,
+    "sortino": -2.081,
     "volatility_annual_pct": 19.91,
     "days_live": 62,
     "num_trades": 5,
@@ -122285,7 +122295,8 @@
      "2026-12-25T15:42:47.989294+00:00",
      "2026-12-25T15:42:48.054911+00:00",
      "2026-12-25T16:22:13.908750+00:00",
-     "2026-12-25T17:21:51.454397+00:00"
+     "2026-12-25T17:21:51.454397+00:00",
+     "2026-12-25T17:52:42.267659+00:00"
     ],
     "equity": [
      100.0,
@@ -123775,7 +123786,8 @@
      94.518513,
      94.518513,
      94.531644,
-     94.537158
+     94.537158,
+     94.525741
     ]
    },
    "positions": [
@@ -123783,7 +123795,7 @@
      "symbol": "SPY",
      "name": "SPDR S&P 500 ETF Trust",
      "opened_at": "2026-10-26T16:00:46.279014+00:00",
-     "days_held": 60.06,
+     "days_held": 60.08,
      "quantity": "0.029098732",
      "avg_price": 760.78519,
      "allocated": 22.137884,
@@ -123792,7 +123804,7 @@
      "market_value": 21.539754,
      "unrealized_pnl": -0.598131,
      "unrealized_pct": -2.7018,
-     "weight_pct": 22.78,
+     "weight_pct": 22.79,
      "entry_fees": 0.0,
      "entry_reason": "rebalanceo: inversi\u00f3n inicial",
      "stop_loss": null,
@@ -123802,7 +123814,7 @@
      "symbol": "TLT",
      "name": "iShares 20+ Year Treasury Bond",
      "opened_at": "2026-10-26T16:00:48.553179+00:00",
-     "days_held": 60.06,
+     "days_held": 60.08,
      "quantity": "0.183812269",
      "avg_price": 81.61,
      "allocated": 15.000919,
@@ -123821,7 +123833,7 @@
      "symbol": "QQQ",
      "name": "Invesco QQQ Trust",
      "opened_at": "2026-10-26T16:00:46.637793+00:00",
-     "days_held": 60.06,
+     "days_held": 60.08,
      "quantity": "0.016840743",
      "avg_price": 712.56,
      "allocated": 12.00004,
@@ -123840,7 +123852,7 @@
      "symbol": "GLD",
      "name": "SPDR Gold Shares",
      "opened_at": "2026-10-26T16:00:47.663780+00:00",
-     "days_held": 60.06,
+     "days_held": 60.08,
      "quantity": "0.019016571",
      "avg_price": 368.11,
      "allocated": 7.00019,
@@ -123849,7 +123861,7 @@
      "market_value": 6.3218689,
      "unrealized_pnl": -0.678321,
      "unrealized_pct": -9.69,
-     "weight_pct": 6.687,
+     "weight_pct": 6.688,
      "entry_fees": 0.0,
      "entry_reason": "rebalanceo: inversi\u00f3n inicial",
      "stop_loss": null,
@@ -123859,7 +123871,7 @@
      "symbol": "EEM",
      "name": "iShares MSCI Emerging Markets",
      "opened_at": "2026-10-26T16:00:53.959400+00:00",
-     "days_held": 60.06,
+     "days_held": 60.08,
      "quantity": "0.09704027",
      "avg_price": 61.84,
      "allocated": 6.0009703,
@@ -123868,7 +123880,7 @@
      "market_value": 5.5419699,
      "unrealized_pnl": -0.459,
      "unrealized_pct": -7.6488,
-     "weight_pct": 5.862,
+     "weight_pct": 5.863,
      "entry_fees": 0.0,
      "entry_reason": "rebalanceo: inversi\u00f3n inicial",
      "stop_loss": null,
@@ -123878,7 +123890,7 @@
      "symbol": "V",
      "name": "Visa Inc.",
      "opened_at": "2026-10-26T16:01:04.087191+00:00",
-     "days_held": 60.06,
+     "days_held": 60.08,
      "quantity": "0.008681291",
      "avg_price": 403.17,
      "allocated": 3.5000361,
@@ -123897,7 +123909,7 @@
      "symbol": "SBUX",
      "name": "Starbucks",
      "opened_at": "2026-10-26T16:01:14.298413+00:00",
-     "days_held": 60.06,
+     "days_held": 60.08,
      "quantity": "0.034233472",
      "avg_price": 102.24,
      "allocated": 3.5000302,
@@ -123906,7 +123918,7 @@
      "market_value": 3.6513422,
      "unrealized_pnl": 0.151312,
      "unrealized_pct": 4.3232,
-     "weight_pct": 3.862,
+     "weight_pct": 3.863,
      "entry_fees": 0.0,
      "entry_reason": "rebalanceo: inversi\u00f3n inicial",
      "stop_loss": null,
@@ -123916,7 +123928,7 @@
      "symbol": "KO",
      "name": "Coca-Cola Company (The)",
      "opened_at": "2026-10-26T16:01:07.694128+00:00",
-     "days_held": 60.06,
+     "days_held": 60.08,
      "quantity": "0.037921446",
      "avg_price": 92.3,
      "allocated": 3.5001495,
@@ -123925,7 +123937,7 @@
      "market_value": 3.5672704,
      "unrealized_pnl": 0.0671209,
      "unrealized_pct": 1.9177,
-     "weight_pct": 3.773,
+     "weight_pct": 3.774,
      "entry_fees": 0.0,
      "entry_reason": "rebalanceo: inversi\u00f3n inicial",
      "stop_loss": null,
@@ -123935,7 +123947,7 @@
      "symbol": "DE",
      "name": "Deere & Company",
      "opened_at": "2026-10-26T16:01:22.221845+00:00",
-     "days_held": 60.06,
+     "days_held": 60.08,
      "quantity": "0.005501765",
      "avg_price": 636.17,
      "allocated": 3.5000578,
@@ -123954,7 +123966,7 @@
      "symbol": "LIN",
      "name": "Linde plc",
      "opened_at": "2026-10-26T16:01:23.573742+00:00",
-     "days_held": 60.06,
+     "days_held": 60.08,
      "quantity": "0.006853811",
      "avg_price": 510.67,
      "allocated": 3.5000357,
@@ -123973,7 +123985,7 @@
      "symbol": "MRK",
      "name": "Merck & Co.",
      "opened_at": "2026-10-26T16:01:19.130369+00:00",
-     "days_held": 60.06,
+     "days_held": 60.08,
      "quantity": "0.024706826",
      "avg_price": 141.67,
      "allocated": 3.500216,
@@ -123992,16 +124004,16 @@
      "symbol": "BTC-USD",
      "name": "Bitcoin",
      "opened_at": "2026-10-26T16:01:23.067000+00:00",
-     "days_held": 60.06,
+     "days_held": 60.08,
      "quantity": "0.00006267",
      "avg_price": 72113.716,
      "allocated": 4.530665,
      "allocated_pct_at_entry": 4.531,
-     "last_price": 49500.275,
-     "market_value": 3.1021822,
-     "unrealized_pnl": -1.42848,
-     "unrealized_pct": -31.529,
-     "weight_pct": 3.281,
+     "last_price": 49355.595,
+     "market_value": 3.0931151,
+     "unrealized_pnl": -1.43755,
+     "unrealized_pct": -31.729,
+     "weight_pct": 3.272,
      "entry_fees": 0.0112984,
      "entry_reason": "rebalanceo: inversi\u00f3n inicial",
      "stop_loss": null,
@@ -124011,7 +124023,7 @@
      "symbol": "XOM",
      "name": "ExxonMobil",
      "opened_at": "2026-10-26T16:01:04.984806+00:00",
-     "days_held": 60.06,
+     "days_held": 60.08,
      "quantity": "0.019038294",
      "avg_price": 183.85,
      "allocated": 3.5001904,
@@ -124020,7 +124032,7 @@
      "market_value": 3.0491732,
      "unrealized_pnl": -0.451017,
      "unrealized_pct": -12.886,
-     "weight_pct": 3.225,
+     "weight_pct": 3.226,
      "entry_fees": 0.0,
      "entry_reason": "rebalanceo: inversi\u00f3n inicial",
      "stop_loss": null,
@@ -124030,7 +124042,7 @@
      "symbol": "MU",
      "name": "Micron Technology",
      "opened_at": "2026-10-26T16:01:12.483704+00:00",
-     "days_held": 60.06,
+     "days_held": 60.08,
      "quantity": "0.003862843",
      "avg_price": 906.07,
      "allocated": 3.5000062,
@@ -124039,7 +124051,7 @@
      "market_value": 2.9364946,
      "unrealized_pnl": -0.563512,
      "unrealized_pct": -16.1,
-     "weight_pct": 3.106,
+     "weight_pct": 3.107,
      "entry_fees": 0.0,
      "entry_reason": "rebalanceo: inversi\u00f3n inicial",
      "stop_loss": null,
@@ -124049,16 +124061,16 @@
      "symbol": "ETH-USD",
      "name": "Ethereum",
      "opened_at": "2026-10-26T16:01:20.770000+00:00",
-     "days_held": 60.06,
+     "days_held": 60.08,
      "quantity": "0.00064566",
      "avg_price": 2324.1,
      "allocated": 1.5043299,
      "allocated_pct_at_entry": 1.504,
-     "last_price": 1572.345,
-     "market_value": 1.0152003,
-     "unrealized_pnl": -0.48913,
-     "unrealized_pct": -32.515,
-     "weight_pct": 1.074,
+     "last_price": 1568.705,
+     "market_value": 1.0128501,
+     "unrealized_pnl": -0.49148,
+     "unrealized_pct": -32.671,
+     "weight_pct": 1.072,
      "entry_fees": 0.00375145,
      "entry_reason": "rebalanceo: inversi\u00f3n inicial",
      "stop_loss": null,
@@ -132216,16 +132228,16 @@
    "learning": null,
    "significance": {
     "days": 61,
-    "sharpe": -1.321,
+    "sharpe": -1.324,
     "sharpe_ci95": [
-     -5.139,
-     2.371
+     -5.145,
+     2.368
     ],
-    "p_sharpe_positive": 0.241,
+    "p_sharpe_positive": 0.24,
     "days_to_significant_sharpe": null,
-    "p_beats_buy_hold": 0.844,
-    "excess_return_ann_pct": 11.91,
-    "days_to_significant_vs_buy_hold": 210
+    "p_beats_buy_hold": 0.846,
+    "excess_return_ann_pct": 11.97,
+    "days_to_significant_vs_buy_hold": 207
    }
   },
   {
@@ -132246,7 +132258,7 @@
    "initial_cash": 100,
    "meta": {
     "created_at": "2026-10-26T00:21:31.341612+00:00",
-    "last_run": "2026-12-25T17:20:54.048246+00:00",
+    "last_run": "2026-12-25T17:51:38.906135+00:00",
     "last_status": "synced",
     "risk_peak": 100.60600128383466,
     "last_decision_date": "2026-12-25"
@@ -133757,7 +133769,8 @@
      "2026-12-25T15:42:48.069381+00:00",
      "2026-12-25T15:42:49.581494+00:00",
      "2026-12-25T16:22:13.928002+00:00",
-     "2026-12-25T17:21:51.473595+00:00"
+     "2026-12-25T17:21:51.473595+00:00",
+     "2026-12-25T17:52:42.294002+00:00"
     ],
     "equity": [
      100.0,
@@ -134850,6 +134863,7 @@
      96.259264,
      96.233839,
      96.154763,
+     96.08711,
      96.08711,
      96.08711,
      96.08711,
@@ -144369,9 +144383,9 @@
     ],
     "p_sharpe_positive": 0.13,
     "days_to_significant_sharpe": null,
-    "p_beats_buy_hold": 0.702,
-    "excess_return_ann_pct": 16.85,
-    "days_to_significant_vs_buy_hold": 1041,
+    "p_beats_buy_hold": 0.703,
+    "excess_return_ann_pct": 16.97,
+    "days_to_significant_vs_buy_hold": 1025,
     "rank_ic": {
      "mean": 0.0027,
      "t": 0.09,
@@ -144395,7 +144409,7 @@
    "initial_cash": 100,
    "meta": {
     "created_at": "2026-10-26T00:21:31.342190+00:00",
-    "last_run": "2026-12-25T17:20:54.048246+00:00",
+    "last_run": "2026-12-25T17:51:38.906135+00:00",
     "last_status": "synced",
     "risk_peak": 100.7305287818188,
     "last_decision_date": "2026-12-25"
@@ -144403,23 +144417,23 @@
    "status": "synced",
    "started_at": "2026-10-26T00:21:31.342155+00:00",
    "summary": {
-    "equity": 85.613276,
+    "equity": 85.535506,
     "cash": 24.392343,
-    "invested": 61.220933,
-    "invested_pct": 71.51,
-    "pnl": -14.386724,
-    "pnl_pct": -14.3867,
-    "day_pnl": 0.171578,
-    "day_pnl_pct": 0.20081,
+    "invested": 61.143163,
+    "invested_pct": 71.48,
+    "pnl": -14.464494,
+    "pnl_pct": -14.4645,
+    "day_pnl": 0.0938077,
+    "day_pnl_pct": 0.10979,
     "realized_pnl": -19.584982,
-    "unrealized_pnl": 5.8370543,
+    "unrealized_pnl": 5.759284,
     "fees": 0.638796,
     "slippage_cost": 0.151145,
     "max_drawdown_pct": 21.762,
-    "current_drawdown_pct": 15.233,
-    "sharpe": -2.239,
-    "sortino": -2.561,
-    "volatility_annual_pct": 38.36,
+    "current_drawdown_pct": 15.31,
+    "sharpe": -2.253,
+    "sortino": -2.578,
+    "volatility_annual_pct": 38.35,
     "days_live": 61,
     "num_trades": 20,
     "num_fills": 34,
@@ -145959,7 +145973,8 @@
      "2026-12-25T15:42:50.498861+00:00",
      "2026-12-25T15:42:50.737950+00:00",
      "2026-12-25T16:22:13.938120+00:00",
-     "2026-12-25T17:21:51.483644+00:00"
+     "2026-12-25T17:21:51.483644+00:00",
+     "2026-12-25T17:52:42.308258+00:00"
     ],
     "equity": [
      100.0,
@@ -147488,7 +147503,8 @@
      85.489622,
      85.489622,
      85.598787,
-     85.613276
+     85.613276,
+     85.535506
     ]
    },
    "positions": [
@@ -147496,7 +147512,7 @@
      "symbol": "MSFT",
      "name": "Microsoft",
      "opened_at": "2026-12-17T15:41:50.275484+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.033812599",
      "avg_price": 437.03,
      "allocated": 14.77712,
@@ -147505,7 +147521,7 @@
      "market_value": 15.777973,
      "unrealized_pnl": 1.00085,
      "unrealized_pct": 6.773,
-     "weight_pct": 18.43,
+     "weight_pct": 18.45,
      "entry_fees": 0.0,
      "entry_reason": "RSI 26.5",
      "stop_loss": 433.01,
@@ -147515,7 +147531,7 @@
      "symbol": "XLE",
      "name": "Energy Select Sector SPDR",
      "opened_at": "2026-12-17T15:41:45.924734+00:00",
-     "days_held": 8.07,
+     "days_held": 8.091,
      "quantity": "0.252727115",
      "avg_price": 58.48,
      "allocated": 14.779482,
@@ -147524,7 +147540,7 @@
      "market_value": 15.6893,
      "unrealized_pnl": 0.909818,
      "unrealized_pct": 6.156,
-     "weight_pct": 18.33,
+     "weight_pct": 18.34,
      "entry_fees": 0.0,
      "entry_reason": "RSI 27.8",
      "stop_loss": 59.04,
@@ -147534,16 +147550,16 @@
      "symbol": "ETH-USD",
      "name": "Ethereum",
      "opened_at": "2026-12-05T22:28:33.914000+00:00",
-     "days_held": 19.79,
+     "days_held": 19.81,
      "quantity": "0.00962055",
      "avg_price": 1342.17,
      "allocated": 12.944695,
      "allocated_pct_at_entry": 15.88,
-     "last_price": 1572.345,
-     "market_value": 15.126824,
-     "unrealized_pnl": 2.18213,
-     "unrealized_pct": 16.857,
-     "weight_pct": 17.67,
+     "last_price": 1568.705,
+     "market_value": 15.091805,
+     "unrealized_pnl": 2.14711,
+     "unrealized_pct": 16.587,
+     "weight_pct": 17.64,
      "entry_fees": 0.032281,
      "entry_reason": "RSI 16.6",
      "stop_loss": 1398.17,
@@ -147553,16 +147569,16 @@
      "symbol": "BTC-USD",
      "name": "Bitcoin",
      "opened_at": "2026-12-05T22:28:33.921000+00:00",
-     "days_held": 19.79,
+     "days_held": 19.81,
      "quantity": "0.00029549",
      "avg_price": 43706.6,
      "allocated": 12.94715,
      "allocated_pct_at_entry": 15.89,
-     "last_price": 49500.275,
-     "market_value": 14.626836,
-     "unrealized_pnl": 1.67969,
-     "unrealized_pct": 12.973,
-     "weight_pct": 17.08,
+     "last_price": 49355.595,
+     "market_value": 14.584085,
+     "unrealized_pnl": 1.63693,
+     "unrealized_pct": 12.643,
+     "weight_pct": 17.05,
      "entry_fees": 0.0322872,
      "entry_reason": "RSI 11.7",
      "stop_loss": 44030.8,
@@ -158155,15 +158171,15 @@
    },
    "significance": {
     "days": 60,
-    "sharpe": -1.86,
+    "sharpe": -1.872,
     "sharpe_ci95": [
      -4.517,
-     2.394
+     2.377
     ],
-    "p_sharpe_positive": 0.197,
+    "p_sharpe_positive": 0.196,
     "days_to_significant_sharpe": null,
-    "p_beats_buy_hold": 0.339,
-    "excess_return_ann_pct": -25.81,
+    "p_beats_buy_hold": 0.337,
+    "excess_return_ann_pct": -26.08,
     "days_to_significant_vs_buy_hold": null
    }
   },
@@ -158183,7 +158199,7 @@
    "initial_cash": 100,
    "meta": {
     "created_at": "2026-10-26T00:21:31.342744+00:00",
-    "last_run": "2026-12-25T17:20:54.048246+00:00",
+    "last_run": "2026-12-25T17:51:38.906135+00:00",
     "last_status": "synced",
     "risk_peak": 100.54028082604681,
     "last_decision_date": "2026-12-25"
@@ -159752,7 +159768,8 @@
      "2026-12-25T15:42:51.928887+00:00",
      "2026-12-25T15:42:52.972834+00:00",
      "2026-12-25T16:22:14.517052+00:00",
-     "2026-12-25T17:21:52.216687+00:00"
+     "2026-12-25T17:21:52.216687+00:00",
+     "2026-12-25T17:52:42.907941+00:00"
     ],
     "equity": [
      100.0,
@@ -161286,6 +161303,7 @@
      92.797065,
      92.797065,
      92.797065,
+     92.797065,
      92.797065
     ]
    },
@@ -161294,7 +161312,7 @@
      "symbol": "INDA",
      "name": "iShares MSCI India",
      "opened_at": "2026-12-17T15:41:48.137492+00:00",
-     "days_held": 8.07,
+     "days_held": 8.091,
      "quantity": "0.232917136",
      "avg_price": 52.753294,
      "allocated": 12.287146,
@@ -161313,7 +161331,7 @@
      "symbol": "MCD",
      "name": "McDonald's",
      "opened_at": "2026-12-03T17:29:27.476203+00:00",
-     "days_held": 21.99,
+     "days_held": 22.02,
      "quantity": "0.028740354",
      "avg_price": 278.37512,
      "allocated": 8.0005996,
@@ -161332,7 +161350,7 @@
      "symbol": "MA",
      "name": "Mastercard",
      "opened_at": "2026-11-12T15:41:49.549456+00:00",
-     "days_held": 43.07,
+     "days_held": 43.09,
      "quantity": "0.011130998",
      "avg_price": 661.4,
      "allocated": 7.3620421,
@@ -161351,7 +161369,7 @@
      "symbol": "WMT",
      "name": "Walmart",
      "opened_at": "2026-10-29T15:42:02.947999+00:00",
-     "days_held": 57.07,
+     "days_held": 57.09,
      "quantity": "0.060659146",
      "avg_price": 120.83,
      "allocated": 7.3294446,
@@ -161370,7 +161388,7 @@
      "symbol": "LLY",
      "name": "Lilly (Eli)",
      "opened_at": "2026-11-05T15:42:01.795038+00:00",
-     "days_held": 50.07,
+     "days_held": 50.09,
      "quantity": "0.005474386",
      "avg_price": 1416.272,
      "allocated": 7.7532194,
@@ -161389,7 +161407,7 @@
      "symbol": "COST",
      "name": "Costco",
      "opened_at": "2026-12-17T15:41:57.756110+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.006936929",
      "avg_price": 1018.23,
      "allocated": 7.0633892,
@@ -161408,7 +161426,7 @@
      "symbol": "DIS",
      "name": "Walt Disney Company (The)",
      "opened_at": "2026-12-03T17:29:32.536683+00:00",
-     "days_held": 21.99,
+     "days_held": 22.02,
      "quantity": "0.050292248",
      "avg_price": 131.24559,
      "allocated": 6.6006357,
@@ -161427,7 +161445,7 @@
      "symbol": "V",
      "name": "Visa Inc.",
      "opened_at": "2026-11-10T15:41:37.451872+00:00",
-     "days_held": 45.07,
+     "days_held": 45.09,
      "quantity": "0.015211071",
      "avg_price": 420.46,
      "allocated": 6.3956469,
@@ -161446,7 +161464,7 @@
      "symbol": "LMT",
      "name": "Lockheed Martin",
      "opened_at": "2026-11-10T15:41:46.724949+00:00",
-     "days_held": 45.07,
+     "days_held": 45.09,
      "quantity": "0.00995162",
      "avg_price": 594.28,
      "allocated": 5.9140487,
@@ -161465,7 +161483,7 @@
      "symbol": "LOW",
      "name": "Lowe's",
      "opened_at": "2026-12-17T15:42:03.218720+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.025141827",
      "avg_price": 213.45,
      "allocated": 5.366523,
@@ -161484,7 +161502,7 @@
      "symbol": "TMO",
      "name": "Thermo Fisher Scientific",
      "opened_at": "2026-10-26T16:03:44.987954+00:00",
-     "days_held": 60.05,
+     "days_held": 60.08,
      "quantity": "0.006138371",
      "avg_price": 680.97469,
      "allocated": 4.1800753,
@@ -161503,7 +161521,7 @@
      "symbol": "CSCO",
      "name": "Cisco",
      "opened_at": "2026-12-24T15:42:57.256341+00:00",
-     "days_held": 1.069,
+     "days_held": 1.09,
      "quantity": "0.02695851",
      "avg_price": 133.89,
      "allocated": 3.6094749,
@@ -168803,9 +168821,9 @@
     ],
     "p_sharpe_positive": 0.155,
     "days_to_significant_sharpe": null,
-    "p_beats_buy_hold": 0.518,
-    "excess_return_ann_pct": 2.0,
-    "days_to_significant_vs_buy_hold": 49995
+    "p_beats_buy_hold": 0.519,
+    "excess_return_ann_pct": 2.12,
+    "days_to_significant_vs_buy_hold": 44513
    }
   },
   {
@@ -168832,7 +168850,7 @@
    "initial_cash": 100,
    "meta": {
     "created_at": "2026-10-26T00:21:31.343266+00:00",
-    "last_run": "2026-12-25T17:20:54.048246+00:00",
+    "last_run": "2026-12-25T17:51:38.906135+00:00",
     "last_status": "synced",
     "risk_peak": 100.88242090937594,
     "last_decision_date": "2026-12-25"
@@ -170381,7 +170399,8 @@
      "2026-12-25T15:42:55.353213+00:00",
      "2026-12-25T15:42:55.687895+00:00",
      "2026-12-25T16:22:15.568270+00:00",
-     "2026-12-25T17:21:52.972776+00:00"
+     "2026-12-25T17:21:52.972776+00:00",
+     "2026-12-25T17:52:43.668062+00:00"
     ],
     "equity": [
      100.0,
@@ -171895,6 +171914,7 @@
      90.768904,
      90.768904,
      90.768904,
+     90.768904,
      90.768904
     ]
    },
@@ -171903,7 +171923,7 @@
      "symbol": "PG",
      "name": "Procter & Gamble",
      "opened_at": "2026-12-17T15:41:56.465756+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.105451317",
      "avg_price": 173.53171,
      "allocated": 18.299147,
@@ -171922,7 +171942,7 @@
      "symbol": "MCD",
      "name": "McDonald's",
      "opened_at": "2026-12-17T15:41:58.343962+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.050936483",
      "avg_price": 279.37551,
      "allocated": 14.230406,
@@ -171941,7 +171961,7 @@
      "symbol": "IBM",
      "name": "IBM",
      "opened_at": "2026-12-17T15:42:00.393631+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.046999535",
      "avg_price": 276.16701,
      "allocated": 12.979721,
@@ -171960,7 +171980,7 @@
      "symbol": "DIS",
      "name": "Walt Disney Company (The)",
      "opened_at": "2026-12-03T17:29:32.536683+00:00",
-     "days_held": 21.99,
+     "days_held": 22.02,
      "quantity": "0.0919596",
      "avg_price": 132.38325,
      "allocated": 12.173911,
@@ -171979,7 +171999,7 @@
      "symbol": "LOW",
      "name": "Lowe's",
      "opened_at": "2026-12-21T15:43:40.196820+00:00",
-     "days_held": 4.068,
+     "days_held": 4.09,
      "quantity": "0.050683161",
      "avg_price": 216.65,
      "allocated": 10.980507,
@@ -171998,7 +172018,7 @@
      "symbol": "COST",
      "name": "Costco",
      "opened_at": "2026-12-17T15:41:57.756110+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.003232073",
      "avg_price": 1018.23,
      "allocated": 3.2909937,
@@ -219237,7 +219257,7 @@
     "p_sharpe_positive": 0.026,
     "days_to_significant_sharpe": null,
     "p_beats_buy_hold": 0.383,
-    "excess_return_ann_pct": -7.89,
+    "excess_return_ann_pct": -7.77,
     "days_to_significant_vs_buy_hold": null
    }
   },
@@ -219255,7 +219275,7 @@
    "initial_cash": 100,
    "meta": {
     "created_at": "2026-10-26T00:21:31.343815+00:00",
-    "last_run": "2026-12-25T17:20:54.048246+00:00",
+    "last_run": "2026-12-25T17:51:38.906135+00:00",
     "last_status": "synced",
     "risk_peak": 101.07451587278447,
     "last_decision_date": "2026-12-25"
@@ -219263,22 +219283,22 @@
    "status": "synced",
    "started_at": "2026-10-26T00:21:31.343783+00:00",
    "summary": {
-    "equity": 92.951225,
+    "equity": 92.939619,
     "cash": 5.3079736,
-    "invested": 87.643251,
+    "invested": 87.631645,
     "invested_pct": 94.29,
-    "pnl": -7.0487753,
-    "pnl_pct": -7.04878,
-    "day_pnl": 0.0216251,
-    "day_pnl_pct": 0.02327,
+    "pnl": -7.060381,
+    "pnl_pct": -7.06038,
+    "day_pnl": 0.0100194,
+    "day_pnl_pct": 0.010782,
     "realized_pnl": -0.67724382,
-    "unrealized_pnl": -6.3560556,
+    "unrealized_pnl": -6.3676614,
     "fees": 0.0154758,
     "slippage_cost": 0.0101432,
     "max_drawdown_pct": 11.666,
-    "current_drawdown_pct": 8.0556,
-    "sharpe": -1.969,
-    "sortino": -2.541,
+    "current_drawdown_pct": 8.0671,
+    "sharpe": -1.973,
+    "sortino": -2.546,
     "volatility_annual_pct": 21.23,
     "days_live": 61,
     "num_trades": 10,
@@ -220777,7 +220797,8 @@
      "2026-12-25T15:42:56.165995+00:00",
      "2026-12-25T15:42:56.229087+00:00",
      "2026-12-25T16:22:16.153881+00:00",
-     "2026-12-25T17:21:53.328608+00:00"
+     "2026-12-25T17:21:53.328608+00:00",
+     "2026-12-25T17:52:44.046481+00:00"
     ],
     "equity": [
      100.0,
@@ -222264,7 +222285,8 @@
      92.932265,
      92.932265,
      92.945573,
-     92.951225
+     92.951225,
+     92.939619
     ]
    },
    "positions": [
@@ -222272,7 +222294,7 @@
      "symbol": "SPY",
      "name": "SPDR S&P 500 ETF Trust",
      "opened_at": "2026-10-26T16:03:20.681411+00:00",
-     "days_held": 60.05,
+     "days_held": 60.08,
      "quantity": "0.027121639",
      "avg_price": 758.89562,
      "allocated": 20.582493,
@@ -222291,7 +222313,7 @@
      "symbol": "TLT",
      "name": "iShares 20+ Year Treasury Bond",
      "opened_at": "2026-10-26T16:03:22.576094+00:00",
-     "days_held": 60.05,
+     "days_held": 60.08,
      "quantity": "0.176909775",
      "avg_price": 81.242375,
      "allocated": 14.37257,
@@ -222300,7 +222322,7 @@
      "market_value": 14.094401,
      "unrealized_pnl": -0.278169,
      "unrealized_pct": -1.9354,
-     "weight_pct": 15.16,
+     "weight_pct": 15.17,
      "entry_fees": 0.0,
      "entry_reason": "rebalanceo: inversi\u00f3n inicial",
      "stop_loss": null,
@@ -222310,7 +222332,7 @@
      "symbol": "QQQ",
      "name": "Invesco QQQ Trust",
      "opened_at": "2026-10-26T16:03:20.980282+00:00",
-     "days_held": 60.05,
+     "days_held": 60.08,
      "quantity": "0.016834364",
      "avg_price": 712.83,
      "allocated": 12.00004,
@@ -222329,7 +222351,7 @@
      "symbol": "KO",
      "name": "Coca-Cola Company (The)",
      "opened_at": "2026-10-26T16:03:35.398931+00:00",
-     "days_held": 60.05,
+     "days_held": 60.08,
      "quantity": "0.075838785",
      "avg_price": 92.31,
      "allocated": 7.0006782,
@@ -222338,7 +222360,7 @@
      "market_value": 7.1341545,
      "unrealized_pnl": 0.133476,
      "unrealized_pct": 1.9066,
-     "weight_pct": 7.675,
+     "weight_pct": 7.676,
      "entry_fees": 0.0,
      "entry_reason": "rebalanceo: inversi\u00f3n inicial",
      "stop_loss": null,
@@ -222348,7 +222370,7 @@
      "symbol": "MRK",
      "name": "Merck & Co.",
      "opened_at": "2026-10-26T16:03:44.427424+00:00",
-     "days_held": 60.05,
+     "days_held": 60.08,
      "quantity": "0.049438081",
      "avg_price": 141.6,
      "allocated": 7.0004323,
@@ -222367,7 +222389,7 @@
      "symbol": "GLD",
      "name": "SPDR Gold Shares",
      "opened_at": "2026-10-26T16:03:21.937243+00:00",
-     "days_held": 60.05,
+     "days_held": 60.08,
      "quantity": "0.019005797",
      "avg_price": 368.31,
      "allocated": 7.0000251,
@@ -222376,7 +222398,7 @@
      "market_value": 6.3182872,
      "unrealized_pnl": -0.681738,
      "unrealized_pct": -9.7391,
-     "weight_pct": 6.797,
+     "weight_pct": 6.798,
      "entry_fees": 0.0,
      "entry_reason": "rebalanceo: inversi\u00f3n inicial",
      "stop_loss": null,
@@ -222386,7 +222408,7 @@
      "symbol": "XOM",
      "name": "ExxonMobil",
      "opened_at": "2026-10-26T16:03:33.009833+00:00",
-     "days_held": 60.05,
+     "days_held": 60.08,
      "quantity": "0.03812406",
      "avg_price": 183.62,
      "allocated": 7.0003399,
@@ -222395,7 +222417,7 @@
      "market_value": 6.1059496,
      "unrealized_pnl": -0.89439,
      "unrealized_pct": -12.776,
-     "weight_pct": 6.569,
+     "weight_pct": 6.57,
      "entry_fees": 0.0,
      "entry_reason": "rebalanceo: inversi\u00f3n inicial",
      "stop_loss": null,
@@ -222405,7 +222427,7 @@
      "symbol": "MU",
      "name": "Micron Technology",
      "opened_at": "2026-10-26T16:03:40.519357+00:00",
-     "days_held": 60.05,
+     "days_held": 60.08,
      "quantity": "0.007717219",
      "avg_price": 907.07,
      "allocated": 7.0000578,
@@ -222414,7 +222436,7 @@
      "market_value": 5.8665527,
      "unrealized_pnl": -1.13351,
      "unrealized_pct": -16.193,
-     "weight_pct": 6.311,
+     "weight_pct": 6.312,
      "entry_fees": 0.0,
      "entry_reason": "rebalanceo: inversi\u00f3n inicial",
      "stop_loss": null,
@@ -222424,7 +222446,7 @@
      "symbol": "EEM",
      "name": "iShares MSCI Emerging Markets",
      "opened_at": "2026-10-26T16:03:22.931330+00:00",
-     "days_held": 60.05,
+     "days_held": 60.08,
      "quantity": "0.096993522",
      "avg_price": 61.86,
      "allocated": 6.0000193,
@@ -222433,7 +222455,7 @@
      "market_value": 5.5393001,
      "unrealized_pnl": -0.460719,
      "unrealized_pct": -7.6786,
-     "weight_pct": 5.959,
+     "weight_pct": 5.96,
      "entry_fees": 0.0,
      "entry_reason": "rebalanceo: inversi\u00f3n inicial",
      "stop_loss": null,
@@ -222443,16 +222465,16 @@
      "symbol": "BTC-USD",
      "name": "Bitcoin",
      "opened_at": "2026-10-26T16:03:47.613000+00:00",
-     "days_held": 60.05,
+     "days_held": 60.08,
      "quantity": "0.00006397",
      "avg_price": 70999.897,
      "allocated": 4.5532181,
      "allocated_pct_at_entry": 4.553,
-     "last_price": 49500.275,
-     "market_value": 3.1665326,
-     "unrealized_pnl": -1.38669,
-     "unrealized_pct": -30.455,
-     "weight_pct": 3.407,
+     "last_price": 49355.595,
+     "market_value": 3.1572774,
+     "unrealized_pnl": -1.39594,
+     "unrealized_pct": -30.658,
+     "weight_pct": 3.397,
      "entry_fees": 0.0113547,
      "entry_reason": "rebalanceo: inversi\u00f3n inicial",
      "stop_loss": null,
@@ -222462,16 +222484,16 @@
      "symbol": "ETH-USD",
      "name": "Ethereum",
      "opened_at": "2026-10-26T16:03:47.433000+00:00",
-     "days_held": 60.05,
+     "days_held": 60.08,
      "quantity": "0.00064575",
      "avg_price": 2324.1,
      "allocated": 1.5045395,
      "allocated_pct_at_entry": 1.505,
-     "last_price": 1572.345,
-     "market_value": 1.0153418,
-     "unrealized_pnl": -0.489198,
-     "unrealized_pct": -32.515,
-     "weight_pct": 1.092,
+     "last_price": 1568.705,
+     "market_value": 1.0129913,
+     "unrealized_pnl": -0.491548,
+     "unrealized_pct": -32.671,
+     "weight_pct": 1.09,
      "entry_fees": 0.00375197,
      "entry_reason": "rebalanceo: inversi\u00f3n inicial",
      "stop_loss": null,
@@ -229675,16 +229697,16 @@
    "learning": null,
    "significance": {
     "days": 60,
-    "sharpe": -1.636,
+    "sharpe": -1.639,
     "sharpe_ci95": [
-     -5.411,
-     2.276
+     -5.42,
+     2.268
     ],
     "p_sharpe_positive": 0.188,
     "days_to_significant_sharpe": null,
-    "p_beats_buy_hold": 0.62,
-    "excess_return_ann_pct": 4.61,
-    "days_to_significant_vs_buy_hold": 2357
+    "p_beats_buy_hold": 0.623,
+    "excess_return_ann_pct": 4.68,
+    "days_to_significant_vs_buy_hold": 2289
    }
   },
   {
@@ -229699,7 +229721,7 @@
    "initial_cash": 100,
    "meta": {
     "created_at": "2026-10-25T21:21:36.251622+00:00",
-    "last_run": "2026-12-25T17:20:54.048246+00:00",
+    "last_run": "2026-12-25T17:51:38.906135+00:00",
     "last_status": "synced",
     "risk_peak": 100.0,
     "last_decision_date": "2026-12-25",
@@ -231214,9 +231236,11 @@
      "2026-12-25T15:42:56.241637+00:00",
      "2026-12-25T15:42:56.420237+00:00",
      "2026-12-25T16:22:16.170249+00:00",
-     "2026-12-25T17:21:53.344833+00:00"
+     "2026-12-25T17:21:53.344833+00:00",
+     "2026-12-25T17:52:44.069671+00:00"
     ],
     "equity": [
+     100.0,
      100.0,
      100.0,
      100.0,
@@ -237090,7 +237114,7 @@
    "initial_cash": 100,
    "meta": {
     "created_at": "2026-10-26T00:21:31.345340+00:00",
-    "last_run": "2026-12-25T17:20:54.048246+00:00",
+    "last_run": "2026-12-25T17:51:38.906135+00:00",
     "last_status": "synced",
     "risk_peak": 100.0,
     "last_decision_date": "2026-12-25",
@@ -238601,9 +238625,11 @@
      "2026-12-25T15:42:56.446918+00:00",
      "2026-12-25T15:42:56.621920+00:00",
      "2026-12-25T16:22:16.178137+00:00",
-     "2026-12-25T17:21:53.352557+00:00"
+     "2026-12-25T17:21:53.352557+00:00",
+     "2026-12-25T17:52:44.080919+00:00"
     ],
     "equity": [
+     100.0,
      100.0,
      100.0,
      100.0,
@@ -244469,7 +244495,7 @@
    "initial_cash": 100,
    "meta": {
     "created_at": "2026-10-25T21:21:36.252268+00:00",
-    "last_run": "2026-12-25T17:20:54.048246+00:00",
+    "last_run": "2026-12-25T17:51:38.906135+00:00",
     "last_status": "synced",
     "risk_peak": 100.08378034356787,
     "last_decision_date": "2026-12-25"
@@ -244477,22 +244503,22 @@
    "status": "synced",
    "started_at": "2026-10-25T21:21:36.252241+00:00",
    "summary": {
-    "equity": 97.5569,
+    "equity": 97.546193,
     "cash": 56.351503,
-    "invested": 41.205398,
-    "invested_pct": 42.24,
-    "pnl": -2.4430997,
-    "pnl_pct": -2.4431,
-    "day_pnl": 0.0212326,
-    "day_pnl_pct": 0.021769,
+    "invested": 41.19469,
+    "invested_pct": 42.23,
+    "pnl": -2.4538074,
+    "pnl_pct": -2.45381,
+    "day_pnl": 0.0105249,
+    "day_pnl_pct": 0.010791,
     "realized_pnl": -1.5135437,
-    "unrealized_pnl": -0.87289022,
+    "unrealized_pnl": -0.88359792,
     "fees": 0.0566658,
     "slippage_cost": 0.0251861,
     "max_drawdown_pct": 4.8669,
-    "current_drawdown_pct": 2.5248,
-    "sharpe": -1.395,
-    "sortino": -2.064,
+    "current_drawdown_pct": 2.5355,
+    "sharpe": -1.402,
+    "sortino": -2.074,
     "volatility_annual_pct": 10.24,
     "days_live": 62,
     "num_trades": 17,
@@ -245986,7 +246012,8 @@
      "2026-12-25T15:42:56.650526+00:00",
      "2026-12-25T15:42:56.871694+00:00",
      "2026-12-25T16:22:16.187313+00:00",
-     "2026-12-25T17:21:53.361517+00:00"
+     "2026-12-25T17:21:53.361517+00:00",
+     "2026-12-25T17:52:44.093816+00:00"
     ],
     "equity": [
      100.0,
@@ -247468,7 +247495,8 @@
      97.540722,
      97.540722,
      97.556263,
-     97.5569
+     97.5569,
+     97.546193
     ]
    },
    "positions": [
@@ -247476,7 +247504,7 @@
      "symbol": "SPY",
      "name": "SPDR S&P 500 ETF Trust",
      "opened_at": "2026-10-26T16:03:20.681411+00:00",
-     "days_held": 60.05,
+     "days_held": 60.08,
      "quantity": "0.00557981",
      "avg_price": 765.26,
      "allocated": 4.2700054,
@@ -247495,7 +247523,7 @@
      "symbol": "MCD",
      "name": "McDonald's",
      "opened_at": "2026-12-17T15:41:58.343962+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.009195983",
      "avg_price": 278.39,
      "allocated": 2.5600697,
@@ -247514,7 +247542,7 @@
      "symbol": "PG",
      "name": "Procter & Gamble",
      "opened_at": "2026-12-18T15:42:17.661185+00:00",
-     "days_held": 7.069,
+     "days_held": 7.091,
      "quantity": "0.014066825",
      "avg_price": 174.17,
      "allocated": 2.4500189,
@@ -247533,7 +247561,7 @@
      "symbol": "MRK",
      "name": "Merck & Co.",
      "opened_at": "2026-11-04T15:42:17.245543+00:00",
-     "days_held": 51.07,
+     "days_held": 51.09,
      "quantity": "0.017352146",
      "avg_price": 147.54,
      "allocated": 2.5601356,
@@ -247552,7 +247580,7 @@
      "symbol": "TLT",
      "name": "iShares 20+ Year Treasury Bond",
      "opened_at": "2026-10-26T16:03:22.576094+00:00",
-     "days_held": 60.05,
+     "days_held": 60.08,
      "quantity": "0.028296721",
      "avg_price": 81.64,
      "allocated": 2.3101443,
@@ -247571,16 +247599,16 @@
      "symbol": "ETH-USD",
      "name": "Ethereum",
      "opened_at": "2026-12-03T17:29:40.503000+00:00",
-     "days_held": 21.99,
+     "days_held": 22.02,
      "quantity": "0.00142864",
      "avg_price": 1602.32,
      "allocated": 2.2948613,
      "allocated_pct_at_entry": 2.343,
-     "last_price": 1572.345,
-     "market_value": 2.246315,
-     "unrealized_pnl": -0.0485463,
-     "unrealized_pct": -2.1154,
-     "weight_pct": 2.303,
+     "last_price": 1568.705,
+     "market_value": 2.2411147,
+     "unrealized_pnl": -0.0537466,
+     "unrealized_pct": -2.342,
+     "weight_pct": 2.297,
      "entry_fees": 0.00572285,
      "entry_reason": "Hedge: m\u00e1s peso",
      "stop_loss": null,
@@ -247590,7 +247618,7 @@
      "symbol": "DIS",
      "name": "Walt Disney Company (The)",
      "opened_at": "2026-12-17T15:42:02.290303+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.016371401",
      "avg_price": 126.45,
      "allocated": 2.0701637,
@@ -247609,7 +247637,7 @@
      "symbol": "COST",
      "name": "Costco",
      "opened_at": "2026-12-17T15:41:57.756110+00:00",
-     "days_held": 8.069,
+     "days_held": 8.091,
      "quantity": "0.002042767",
      "avg_price": 1018.23,
      "allocated": 2.0800066,
@@ -247618,7 +247646,7 @@
      "market_value": 2.1486029,
      "unrealized_pnl": 0.0685962,
      "unrealized_pct": 3.2979,
-     "weight_pct": 2.202,
+     "weight_pct": 2.203,
      "entry_fees": 0.0,
      "entry_reason": "Hedge: m\u00e1s peso",
      "stop_loss": null,
@@ -247628,7 +247656,7 @@
      "symbol": "LOW",
      "name": "Lowe's",
      "opened_at": "2026-12-21T15:43:40.196820+00:00",
-     "days_held": 4.068,
+     "days_held": 4.09,
      "quantity": "0.009647341",
      "avg_price": 216.65,
      "allocated": 2.0900964,
@@ -247647,7 +247675,7 @@
      "symbol": "SBUX",
      "name": "Starbucks",
      "opened_at": "2026-12-07T15:41:39.301829+00:00",
-     "days_held": 18.07,
+     "days_held": 18.09,
      "quantity": "0.019389063",
      "avg_price": 110.38,
      "allocated": 2.1401648,
@@ -247666,7 +247694,7 @@
      "symbol": "XLU",
      "name": "Utilities Select Sector SPDR",
      "opened_at": "2026-11-17T15:41:46.922450+00:00",
-     "days_held": 38.07,
+     "days_held": 38.09,
      "quantity": "0.04730498",
      "avg_price": 43.98,
      "allocated": 2.080473,
@@ -247685,7 +247713,7 @@
      "symbol": "XLV",
      "name": "Health Care Select Sector SPDR",
      "opened_at": "2026-10-29T15:41:50.618745+00:00",
-     "days_held": 57.07,
+     "days_held": 57.09,
      "quantity": "0.011185106",
      "avg_price": 183.28,
      "allocated": 2.0500062,
@@ -247704,7 +247732,7 @@
      "symbol": "TXN",
      "name": "Texas Instruments",
      "opened_at": "2026-11-10T15:41:42.106424+00:00",
-     "days_held": 45.07,
+     "days_held": 45.09,
      "quantity": "0.006744123",
      "avg_price": 295.08,
      "allocated": 1.9900558,
@@ -247713,7 +247741,7 @@
      "market_value": 1.9806815,
      "unrealized_pnl": -0.00937431,
      "unrealized_pct": -0.47106,
-     "weight_pct": 2.03,
+     "weight_pct": 2.031,
      "entry_fees": 0.0,
      "entry_reason": "Hedge: m\u00e1s peso",
      "stop_loss": null,
@@ -247723,7 +247751,7 @@
      "symbol": "MA",
      "name": "Mastercard",
      "opened_at": "2026-12-24T15:42:51.398500+00:00",
-     "days_held": 1.069,
+     "days_held": 1.09,
      "quantity": "0.00288522",
      "avg_price": 682.8,
      "allocated": 1.9700282,
@@ -247732,7 +247760,7 @@
      "market_value": 1.9777894,
      "unrealized_pnl": 0.00776121,
      "unrealized_pct": 0.39396,
-     "weight_pct": 2.027,
+     "weight_pct": 2.028,
      "entry_fees": 0.0,
      "entry_reason": "Hedge: m\u00e1s peso",
      "stop_loss": null,
@@ -247742,7 +247770,7 @@
      "symbol": "QQQ",
      "name": "Invesco QQQ Trust",
      "opened_at": "2026-10-26T16:03:20.980282+00:00",
-     "days_held": 60.05,
+     "days_held": 60.08,
      "quantity": "0.002903927",
      "avg_price": 712.83,
      "allocated": 2.0700063,
@@ -247761,7 +247789,7 @@
      "symbol": "XOM",
      "name": "ExxonMobil",
      "opened_at": "2026-10-26T16:03:33.009833+00:00",
-     "days_held": 60.05,
+     "days_held": 60.08,
      "quantity": "0.01149168",
      "avg_price": 183.62,
      "allocated": 2.1101023,
@@ -247780,16 +247808,16 @@
      "symbol": "BTC-USD",
      "name": "Bitcoin",
      "opened_at": "2026-11-27T00:00:34.987000+00:00",
-     "days_held": 28.72,
+     "days_held": 28.74,
      "quantity": "0.00003438",
      "avg_price": 60557.2,
      "allocated": 2.0871614,
      "allocated_pct_at_entry": 2.143,
-     "last_price": 49500.275,
-     "market_value": 1.7018195,
-     "unrealized_pnl": -0.385342,
-     "unrealized_pct": -18.462,
-     "weight_pct": 1.744,
+     "last_price": 49355.595,
+     "market_value": 1.6968454,
+     "unrealized_pnl": -0.390316,
+     "unrealized_pct": -18.701,
+     "weight_pct": 1.74,
      "entry_fees": 0.00520489,
      "entry_reason": "Hedge: m\u00e1s peso",
      "stop_loss": null,
@@ -247799,7 +247827,7 @@
      "symbol": "TMO",
      "name": "Thermo Fisher Scientific",
      "opened_at": "2026-10-29T15:42:14.231933+00:00",
-     "days_held": 57.07,
+     "days_held": 57.09,
      "quantity": "0.001175018",
      "avg_price": 703.84268,
      "allocated": 0.82702782,
@@ -247808,7 +247836,7 @@
      "market_value": 0.85573038,
      "unrealized_pnl": 0.0287026,
      "unrealized_pct": 3.4706,
-     "weight_pct": 0.8772,
+     "weight_pct": 0.8773,
      "entry_fees": 0.0,
      "entry_reason": "Hedge: m\u00e1s peso",
      "stop_loss": null,
@@ -247818,7 +247846,7 @@
      "symbol": "LMT",
      "name": "Lockheed Martin",
      "opened_at": "2026-12-04T15:41:47.538520+00:00",
-     "days_held": 21.07,
+     "days_held": 21.09,
      "quantity": "0.000984423",
      "avg_price": 624.71,
      "allocated": 0.61497889,
@@ -247837,7 +247865,7 @@
      "symbol": "HON",
      "name": "Honeywell Technologies",
      "opened_at": "2026-11-04T15:42:19.969774+00:00",
-     "days_held": 51.07,
+     "days_held": 51.09,
      "quantity": "0.002592371",
      "avg_price": 225.38,
      "allocated": 0.58426858,
@@ -247846,7 +247874,7 @@
      "market_value": 0.60785914,
      "unrealized_pnl": 0.0235906,
      "unrealized_pct": 4.0376,
-     "weight_pct": 0.6231,
+     "weight_pct": 0.6232,
      "entry_fees": 0.0,
      "entry_reason": "Hedge: m\u00e1s peso",
      "stop_loss": null,
@@ -247856,7 +247884,7 @@
      "symbol": "TSLA",
      "name": "Tesla, Inc.",
      "opened_at": "2026-11-17T15:41:49.240306+00:00",
-     "days_held": 38.07,
+     "days_held": 38.09,
      "quantity": "0.000690282",
      "avg_price": 377.56,
      "allocated": 0.26062287,
@@ -247865,7 +247893,7 @@
      "market_value": 0.27163977,
      "unrealized_pnl": 0.0110169,
      "unrealized_pct": 4.2271,
-     "weight_pct": 0.2784,
+     "weight_pct": 0.2785,
      "entry_fees": 0.0,
      "entry_reason": "Hedge: m\u00e1s peso",
      "stop_loss": null,
@@ -247875,7 +247903,7 @@
      "symbol": "BAC",
      "name": "Bank of America",
      "opened_at": "2026-10-26T16:03:31.636290+00:00",
-     "days_held": 60.05,
+     "days_held": 60.08,
      "quantity": "0.002871325",
      "avg_price": 50.96,
      "allocated": 0.14632272,
@@ -247894,7 +247922,7 @@
      "symbol": "GOOGL",
      "name": "Alphabet Inc. (Class A)",
      "opened_at": "2026-11-02T15:41:59.410441+00:00",
-     "days_held": 53.07,
+     "days_held": 53.09,
      "quantity": "0.000457569",
      "avg_price": 285.7,
      "allocated": 0.13072746,
@@ -247913,16 +247941,16 @@
      "symbol": "LINK-USD",
      "name": "Chainlink",
      "opened_at": "2026-11-12T15:42:01.894000+00:00",
-     "days_held": 43.07,
+     "days_held": 43.09,
      "quantity": "0.01271216",
      "avg_price": 9.879,
      "allocated": 0.12589739,
      "allocated_pct_at_entry": 0.1268,
-     "last_price": 7.826,
-     "market_value": 0.099485364,
-     "unrealized_pnl": -0.026412,
-     "unrealized_pct": -20.979,
-     "weight_pct": 0.102,
+     "last_price": 7.7965,
+     "market_value": 0.099110355,
+     "unrealized_pnl": -0.026787,
+     "unrealized_pct": -21.277,
+     "weight_pct": 0.1016,
      "entry_fees": 0.000313959,
      "entry_reason": "Hedge: m\u00e1s peso",
      "stop_loss": null,
@@ -247932,7 +247960,7 @@
      "symbol": "NVDA",
      "name": "Nvidia",
      "opened_at": "2026-11-12T15:41:45.831285+00:00",
-     "days_held": 43.07,
+     "days_held": 43.09,
      "quantity": "0.000678548",
      "avg_price": 165.09,
      "allocated": 0.11202149,
@@ -247941,7 +247969,7 @@
      "market_value": 0.096238464,
      "unrealized_pnl": -0.015783,
      "unrealized_pct": -14.089,
-     "weight_pct": 0.09865,
+     "weight_pct": 0.09866,
      "entry_fees": 0.0,
      "entry_reason": "Hedge: m\u00e1s peso",
      "stop_loss": null,
@@ -247951,16 +247979,16 @@
      "symbol": "SOL-USD",
      "name": "Solana",
      "opened_at": "2026-11-17T15:42:04.371000+00:00",
-     "days_held": 38.07,
+     "days_held": 38.09,
      "quantity": "0.0014395",
      "avg_price": 72.36,
      "allocated": 0.10442263,
      "allocated_pct_at_entry": 0.1062,
-     "last_price": 60.875,
-     "market_value": 0.087629562,
-     "unrealized_pnl": -0.0167931,
-     "unrealized_pct": -16.082,
-     "weight_pct": 0.08982,
+     "last_price": 60.765,
+     "market_value": 0.087471218,
+     "unrealized_pnl": -0.0169514,
+     "unrealized_pct": -16.233,
+     "weight_pct": 0.08967,
      "entry_fees": 0.000260405,
      "entry_reason": "Hedge: m\u00e1s peso",
      "stop_loss": null,
@@ -258292,35 +258320,35 @@
    },
    "significance": {
     "days": 61,
-    "sharpe": -1.159,
+    "sharpe": -1.165,
     "sharpe_ci95": [
-     -5.769,
-     2.531
+     -5.776,
+     2.528
     ],
-    "p_sharpe_positive": 0.286,
+    "p_sharpe_positive": 0.284,
     "days_to_significant_sharpe": null,
     "p_beats_buy_hold": 0.864,
-    "excess_return_ann_pct": 23.89,
-    "days_to_significant_vs_buy_hold": 183
+    "excess_return_ann_pct": 23.97,
+    "days_to_significant_vs_buy_hold": 181
    }
   }
  ],
  "research": {
   "status": {
-   "started_at": "2026-12-25T17:20:54.151964+00:00",
-   "duration_s": 36.1,
+   "started_at": "2026-12-25T17:51:38.953612+00:00",
+   "duration_s": 42.5,
    "llm": "local",
    "engines": [
     "local (gratis, sin IA)"
    ],
    "news_engines": {
-    "local": 77
+    "local": 33
    },
    "news": {
-    "fetched": 1810,
-    "new": 52,
-    "stored": 8399,
-    "triaged": 52,
+    "fetched": 1795,
+    "new": 8,
+    "stored": 8365,
+    "triaged": 8,
     "deep_analyses": 25,
     "untriaged_backlog": 0
    },
@@ -259349,7 +259377,7 @@
     "2026-12-18",
     "2027-01-24"
    ],
-   "generated_at": "2026-12-25T17:20:54.151964+00:00",
+   "generated_at": "2026-12-25T17:51:38.953612+00:00",
    "researched_at": null,
    "summary": null,
    "sources": {
@@ -259361,6 +259389,196 @@
   },
   "news": {
    "analyses": [
+    {
+     "id": "62d5c6afe1fb064d",
+     "title": "Crude Oil Faces a Bearish 2027 as Supply Outpaces Demand",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0JQSk80NDBaOXlkTnNiMUNhUVhrRHNzN3lFUU5ya2g3bHEwM2NPZHRQZ2UwMFZ2VFFqekxoRDcxbzVfSGhuZFEzVnpTTjhCdjgzT0Q3T1pVX29ZSWFoa0hiMHF0ajdoLWpzbmZqTFkxUHlvWjBrODdpTFlsOVJrMy03aEhPT2R0aWlpWlRLZFFiejhDa0tQbTRlMmpPOXVmTTlTOUpESVFTbm8?oc=5",
+     "publisher": "FXEmpire",
+     "published": "2026-12-25T17:49:46+00:00",
+     "triage": {
+      "relevance": 0.505,
+      "sentiment": -0.322,
+      "impact": "medium",
+      "category": "commodities",
+      "symbols": [
+       "XLE",
+       "XOM",
+       "CVX"
+      ],
+      "named": [],
+      "summary": "Crude Oil Faces a Bearish 2027 as Supply Outpaces Demand",
+      "model": "local",
+      "at": "2026-12-25T17:51:38.953612+00:00"
+     },
+     "analysis": {
+      "id": "62d5c6afe1fb064d",
+      "headline": "Crude Oil Faces a Bearish 2027 as Supply Outpaces Demand",
+      "what_happened": "Crude Oil Faces a Bearish 2027 as Supply Outpaces Demand",
+      "why_it_matters": "Los precios de las materias primas afectan a m\u00e1rgenes de productores y a la inflaci\u00f3n.",
+      "affected": [
+       {
+        "symbol": "XLE",
+        "direction": "unclear",
+        "magnitude": "low",
+        "horizon": "weeks",
+        "rationale": "Afectado por el tema (materias primas); el sentido no se deduce del titular."
+       },
+       {
+        "symbol": "XOM",
+        "direction": "unclear",
+        "magnitude": "low",
+        "horizon": "weeks",
+        "rationale": "Afectado por el tema (materias primas); el sentido no se deduce del titular."
+       },
+       {
+        "symbol": "CVX",
+        "direction": "unclear",
+        "magnitude": "low",
+        "horizon": "weeks",
+        "rationale": "Afectado por el tema (materias primas); el sentido no se deduce del titular."
+       }
+      ],
+      "macro_link": "",
+      "priced_in": "unknown",
+      "confidence": 0.36,
+      "what_to_watch": "Si otras fuentes confirman la noticia.",
+      "related_events": [],
+      "read_full_article": false,
+      "model": "local",
+      "at": "2026-12-25T17:51:38.953612+00:00"
+     }
+    },
+    {
+     "id": "7507cf09de4aa631",
+     "title": "Coinbase confirms exploit",
+     "url": "https://www.thestreet.com/crypto/markets/coinbase-gets-hacked-on-christmas?.tsrc=rss",
+     "publisher": "yahoo",
+     "published": "2026-12-25T17:38:39+00:00",
+     "triage": {
+      "relevance": 0.545,
+      "sentiment": -0.583,
+      "impact": "medium",
+      "category": "crypto",
+      "symbols": [
+       "ETH-USD",
+       "BTC-USD",
+       "SOL-USD",
+       "XRP-USD",
+       "ADA-USD"
+      ],
+      "named": [
+       "ETH-USD"
+      ],
+      "summary": "Coinbase confirms exploit. Coinbase, the largest crypto exchange in the U.S., confirms exploit.",
+      "model": "local",
+      "at": "2026-12-25T17:51:38.953612+00:00"
+     },
+     "analysis": {
+      "id": "7507cf09de4aa631",
+      "headline": "Coinbase confirms exploit",
+      "what_happened": "Coinbase, the largest crypto exchange in the U.S., confirms exploit.",
+      "why_it_matters": "Las noticias de flujos, regulaci\u00f3n o adopci\u00f3n mueven el sentimiento de todo el mercado cripto.",
+      "affected": [
+       {
+        "symbol": "ETH-USD",
+        "direction": "down",
+        "magnitude": "medium",
+        "horizon": "days",
+        "rationale": "Cripto: tono negativo en el titular (-0.58)."
+       },
+       {
+        "symbol": "BTC-USD",
+        "direction": "unclear",
+        "magnitude": "low",
+        "horizon": "days",
+        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
+       },
+       {
+        "symbol": "SOL-USD",
+        "direction": "unclear",
+        "magnitude": "low",
+        "horizon": "days",
+        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
+       },
+       {
+        "symbol": "XRP-USD",
+        "direction": "unclear",
+        "magnitude": "low",
+        "horizon": "days",
+        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
+       },
+       {
+        "symbol": "ADA-USD",
+        "direction": "unclear",
+        "magnitude": "low",
+        "horizon": "days",
+        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
+       }
+      ],
+      "macro_link": "",
+      "priced_in": "unknown",
+      "confidence": 0.49,
+      "what_to_watch": "Los flujos de los ETF y la reacci\u00f3n de BTC/ETH.",
+      "related_events": [],
+      "read_full_article": false,
+      "model": "local",
+      "at": "2026-12-25T17:51:38.953612+00:00"
+     }
+    },
+    {
+     "id": "0f1684aa3b1e51f8",
+     "title": "Buy Broadcom at $398: Why Michael Burry\u2019s Value Math Matters More Than Today\u2019s Multiple",
+     "url": "https://247wallst.com/investing/2026/12/25/buy-broadcom-at-398-why-michael-burrys-value-math-matters-more-than-todays-multiple/?.tsrc=rss",
+     "publisher": "yahoo",
+     "published": "2026-12-25T17:29:18+00:00",
+     "triage": {
+      "relevance": 0.645,
+      "sentiment": 0.322,
+      "impact": "medium",
+      "category": "earnings",
+      "symbols": [
+       "AVGO",
+       "NOW"
+      ],
+      "named": [
+       "AVGO",
+       "NOW"
+      ],
+      "summary": "Buy Broadcom at $398: Why Michael Burry\u2019s Value Math Matters More Than Today\u2019s Multiple. Broadcom just nearly doubled its revenue, and the stock still jumped a third in a month. Behind the AI boom sit a margin squeeze and a guarantee that could balloon, so what does a deep-value lens actually say about payin",
+      "model": "local",
+      "at": "2026-12-25T17:51:38.953612+00:00"
+     },
+     "analysis": {
+      "id": "0f1684aa3b1e51f8",
+      "headline": "Buy Broadcom at $398: Why Michael Burry\u2019s Value Math Matters More Than Today\u2019s Multiple",
+      "what_happened": "Broadcom just nearly doubled its revenue, and the stock still jumped a third in a month. Behind the AI boom sit a margin squeeze and a guarantee that could balloon, so what does a deep-value lens actually say about paying up now?",
+      "why_it_matters": "Los resultados y las previsiones mueven directamente la valoraci\u00f3n: el mercado compara cifras y gu\u00eda con lo esperado.",
+      "affected": [
+       {
+        "symbol": "AVGO",
+        "direction": "up",
+        "magnitude": "medium",
+        "horizon": "days",
+        "rationale": "Resultados: tono positivo en el titular (+0.32)."
+       },
+       {
+        "symbol": "NOW",
+        "direction": "up",
+        "magnitude": "medium",
+        "horizon": "days",
+        "rationale": "Resultados: tono positivo en el titular (+0.32)."
+       }
+      ],
+      "macro_link": "",
+      "priced_in": "unknown",
+      "confidence": 0.36,
+      "what_to_watch": "La reacci\u00f3n del precio en la sesi\u00f3n siguiente y si la previsi\u00f3n cambia.",
+      "related_events": [],
+      "read_full_article": false,
+      "model": "local",
+      "at": "2026-12-25T17:51:38.953612+00:00"
+     }
+    },
     {
      "id": "aaccf544e0a42d88",
      "title": "US Crypto Industry Faces Congressional Roadblocks as Democratic Regulatory Hawks Cloud CLARITY Act",
@@ -259634,6 +259852,51 @@
      }
     },
     {
+     "id": "569dfbd0d825fa09",
+     "title": "Robinhood CEO Says a $1 Trillion IPO Would Need to Hit $1 Quadrillion to Match The Home Depot's 1,000x Return",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-ceo-says-1-trillion-163005255.html?.tsrc=rss",
+     "publisher": "yahoo",
+     "published": "2026-12-25T16:30:05+00:00",
+     "triage": {
+      "relevance": 0.51,
+      "sentiment": 0.0,
+      "impact": "low",
+      "category": "corporate",
+      "symbols": [
+       "HD"
+      ],
+      "named": [
+       "HD"
+      ],
+      "summary": "Robinhood CEO Says a $1 Trillion IPO Would Need to Hit $1 Quadrillion to Match The Home Depot's 1,000x Return. Quick Read Robinhood CEO Vlad Tenev says a company going public at a $1 trillion valuation would need to reach $1 quadrillion to deliver a 1,000-fold return. Tenev believes an entire generation could miss out on AI inves",
+      "model": "local",
+      "at": "2026-12-25T17:51:38.953612+00:00"
+     },
+     "analysis": {
+      "id": "569dfbd0d825fa09",
+      "headline": "Robinhood CEO Says a $1 Trillion IPO Would Need to Hit $1 Quadrillion to Match The Home Depot's 1,000x Return",
+      "what_happened": "Quick Read Robinhood CEO Vlad Tenev says a company going public at a $1 trillion valuation would need to reach $1 quadrillion to deliver a 1,000-fold return. Tenev believes an entire generation could miss out on AI investment gains because...",
+      "why_it_matters": "Las operaciones corporativas (fusiones, recompras, despidos) cambian el valor por acci\u00f3n o la percepci\u00f3n del negocio.",
+      "affected": [
+       {
+        "symbol": "HD",
+        "direction": "unclear",
+        "magnitude": "low",
+        "horizon": "weeks",
+        "rationale": "Operaci\u00f3n corporativa: tono neutro en el titular (+0.00)."
+       }
+      ],
+      "macro_link": "",
+      "priced_in": "unknown",
+      "confidence": 0.2,
+      "what_to_watch": "Si otras fuentes confirman la noticia.",
+      "related_events": [],
+      "read_full_article": false,
+      "model": "local",
+      "at": "2026-12-25T17:51:38.953612+00:00"
+     }
+    },
+    {
      "id": "f2cb2a518675504a",
      "title": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
      "url": "https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/?.tsrc=rss",
@@ -259685,6 +259948,113 @@
       "read_full_article": false,
       "model": "local",
       "at": "2026-12-25T17:20:54.151964+00:00"
+     }
+    },
+    {
+     "id": "5987aef939d1eeb9",
+     "title": "Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?",
+     "url": "https://www.tikr.com/blog/broadcom-just-gained-32-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261225-9r4r34w9&.tsrc=rss",
+     "publisher": "yahoo",
+     "published": "2026-12-25T16:21:06+00:00",
+     "triage": {
+      "relevance": 0.405,
+      "sentiment": 0.583,
+      "impact": "low",
+      "category": "markets",
+      "symbols": [
+       "AVGO"
+      ],
+      "named": [
+       "AVGO"
+      ],
+      "summary": "Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?. Key TakeawaysBroadcom stock is up 32% in the past month. It bounced off its Nov.",
+      "model": "local",
+      "at": "2026-12-25T17:20:54.151964+00:00"
+     },
+     "analysis": {
+      "id": "5987aef939d1eeb9",
+      "headline": "Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?",
+      "what_happened": "Key TakeawaysBroadcom stock is up 32% in the past month. It bounced off its Nov.",
+      "why_it_matters": "Refleja el tono general del mercado m\u00e1s que un hecho concreto.",
+      "affected": [
+       {
+        "symbol": "AVGO",
+        "direction": "up",
+        "magnitude": "low",
+        "horizon": "days",
+        "rationale": "Mercado: tono positivo en el titular (+0.58)."
+       }
+      ],
+      "macro_link": "",
+      "priced_in": "unknown",
+      "confidence": 0.49,
+      "what_to_watch": "Si otras fuentes confirman la noticia.",
+      "related_events": [],
+      "read_full_article": false,
+      "model": "local",
+      "at": "2026-12-25T17:51:38.953612+00:00"
+     }
+    },
+    {
+     "id": "8328cd899289a991",
+     "title": "CBK: Treasury bill uptake drops to 52 per cent amid weaker demand",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSHh5V1Ffd1R1eVVZdWxPV0tILVdpUzVOSmVkNllVOFFNaU9ZeWtlZ1o2ZG1fOExRZXBjSmMzX2RzellqVDZRYlRMSWJuWGR3WjR5TGJxT1FEVDNjSDdIekc2OThmV1RhMEJVcFRjbFlzbHBvRnlsQWJCREVRRkVMREhSamFBTzlrOFhRa1c4MEN4Tml3SGRyVGhXWGNZdXV0Nmpr?oc=5",
+     "publisher": "People Daily",
+     "published": "2026-12-25T16:20:00+00:00",
+     "triage": {
+      "relevance": 0.405,
+      "sentiment": -0.583,
+      "impact": "low",
+      "category": "markets",
+      "symbols": [
+       "TLT",
+       "XLF",
+       "QQQ"
+      ],
+      "named": [],
+      "summary": "CBK: Treasury bill uptake drops to 52 per cent amid weaker demand",
+      "model": "local",
+      "at": "2026-12-25T16:20:51.626518+00:00"
+     },
+     "analysis": {
+      "id": "8328cd899289a991",
+      "headline": "CBK: Treasury bill uptake drops to 52 per cent amid weaker demand",
+      "what_happened": "CBK: Treasury bill uptake drops to 52 per cent amid weaker demand",
+      "why_it_matters": "Refleja el tono general del mercado m\u00e1s que un hecho concreto.",
+      "affected": [
+       {
+        "symbol": "TLT",
+        "direction": "unclear",
+        "magnitude": "low",
+        "horizon": "days",
+        "rationale": "Afectado por el tema (mercado); el sentido no se deduce del titular."
+       },
+       {
+        "symbol": "XLF",
+        "direction": "unclear",
+        "magnitude": "low",
+        "horizon": "days",
+        "rationale": "Afectado por el tema (mercado); el sentido no se deduce del titular."
+       },
+       {
+        "symbol": "QQQ",
+        "direction": "unclear",
+        "magnitude": "low",
+        "horizon": "days",
+        "rationale": "Afectado por el tema (mercado); el sentido no se deduce del titular."
+       }
+      ],
+      "macro_link": "",
+      "priced_in": "unknown",
+      "confidence": 0.49,
+      "what_to_watch": "Si otras fuentes confirman la noticia.",
+      "related_events": [
+       "4158f74815d0",
+       "862a0f76d238"
+      ],
+      "read_full_article": false,
+      "model": "local",
+      "at": "2026-12-25T17:51:38.953612+00:00"
      }
     },
     {
@@ -260396,6 +260766,143 @@
       "read_full_article": false,
       "model": "local",
       "at": "2026-12-25T15:40:39.678194+00:00"
+     }
+    },
+    {
+     "id": "8a972767e6dc22d1",
+     "title": "Dad Is 74 and Keeps $600,000 in CDs at the Bank Down the Street for Less Than 2%. A 10-Year Treasury Pays About 5%, or $19,000 More a Year. He Says He Sleeps Fine. Is He Wrong?",
+     "url": "https://247wallst.com/personal-finance/2026/12/25/dad-is-74-and-keeps-600000-in-cds-at-the-bank-down-the-street-for-less-than-2-a-10-year-treasury-pays-about-5-or-19000-more-a-year-he-says-he-sleeps-fine-is-he-wrong/?.tsrc=rss",
+     "publisher": "yahoo",
+     "published": "2026-12-25T15:10:24+00:00",
+     "triage": {
+      "relevance": 0.405,
+      "sentiment": -0.583,
+      "impact": "low",
+      "category": "markets",
+      "symbols": [
+       "BAC",
+       "COST",
+       "TLT",
+       "XLF",
+       "QQQ"
+      ],
+      "named": [
+       "BAC",
+       "COST"
+      ],
+      "summary": "Dad Is 74 and Keeps $600,000 in CDs at the Bank Down the Street for Less Than 2%. A 10-Year Treasury Pays About 5%, or $19,000 More a Year. He Says He Sleeps Fine. Is He Wrong?. Dad has a few good reasons for sticking with his bank, and one of them is a tax trap that could cost him on Social Security. But a bigger risk may be hiding in the account he calls safe, and a simple fix exists.",
+      "model": "local",
+      "at": "2026-12-25T15:40:39.678194+00:00"
+     },
+     "analysis": {
+      "id": "8a972767e6dc22d1",
+      "headline": "Dad Is 74 and Keeps $600,000 in CDs at the Bank Down the Street for Less Than 2%. A 10-Year Treasury Pays About 5%, or $19,000 More a Year. He Says He Sleeps Fine. Is He Wrong?",
+      "what_happened": "Dad has a few good reasons for sticking with his bank, and one of them is a tax trap that could cost him on Social Security. But a bigger risk may be hiding in the account he calls safe, and a simple fix exists.",
+      "why_it_matters": "Refleja el tono general del mercado m\u00e1s que un hecho concreto.",
+      "affected": [
+       {
+        "symbol": "BAC",
+        "direction": "down",
+        "magnitude": "low",
+        "horizon": "days",
+        "rationale": "Mercado: tono negativo en el titular (-0.58)."
+       },
+       {
+        "symbol": "COST",
+        "direction": "down",
+        "magnitude": "low",
+        "horizon": "days",
+        "rationale": "Mercado: tono negativo en el titular (-0.58)."
+       },
+       {
+        "symbol": "TLT",
+        "direction": "unclear",
+        "magnitude": "low",
+        "horizon": "days",
+        "rationale": "Afectado por el tema (mercado); el sentido no se deduce del titular."
+       },
+       {
+        "symbol": "XLF",
+        "direction": "unclear",
+        "magnitude": "low",
+        "horizon": "days",
+        "rationale": "Afectado por el tema (mercado); el sentido no se deduce del titular."
+       },
+       {
+        "symbol": "QQQ",
+        "direction": "unclear",
+        "magnitude": "low",
+        "horizon": "days",
+        "rationale": "Afectado por el tema (mercado); el sentido no se deduce del titular."
+       }
+      ],
+      "macro_link": "",
+      "priced_in": "unknown",
+      "confidence": 0.49,
+      "what_to_watch": "Si otras fuentes confirman la noticia.",
+      "related_events": [
+       "4158f74815d0",
+       "862a0f76d238"
+      ],
+      "read_full_article": false,
+      "model": "local",
+      "at": "2026-12-25T17:51:38.953612+00:00"
+     }
+    },
+    {
+     "id": "f159feaf05a1368f",
+     "title": "SanDisk Is Down 9% in a Week Even After a 195% Run This Year as Wall Street Splits on Memory. Can SNDK Stock Hit $100 in 2027?",
+     "url": "https://247wallst.com/investing/2026/12/25/sandisk-is-down-9-in-a-week-even-after-a-195-run-this-year-as-wall-street-splits-on-memory-can-sndk-stock-hit-100-in-2027/?.tsrc=rss",
+     "publisher": "yahoo",
+     "published": "2026-12-25T15:09:41+00:00",
+     "triage": {
+      "relevance": 0.405,
+      "sentiment": 0.0,
+      "impact": "low",
+      "category": "markets",
+      "symbols": [
+       "MU",
+       "WFC"
+      ],
+      "named": [
+       "MU",
+       "WFC"
+      ],
+      "summary": "SanDisk Is Down 9% in a Week Even After a 195% Run This Year as Wall Street Splits on Memory. Can SNDK Stock Hit $100 in 2027?. SanDisk has crushed the market this year, yet a Wells Fargo cut, a lukewarm Micron forecast, and Jim Cramer's pick of a rival have jolted shareholders. Whether the memory rally survives 2027 may hinge on one number in th",
+      "model": "local",
+      "at": "2026-12-25T15:40:39.678194+00:00"
+     },
+     "analysis": {
+      "id": "f159feaf05a1368f",
+      "headline": "SanDisk Is Down 9% in a Week Even After a 195% Run This Year as Wall Street Splits on Memory. Can SNDK Stock Hit $100 in 2027?",
+      "what_happened": "SanDisk has crushed the market this year, yet a Wells Fargo cut, a lukewarm Micron forecast, and Jim Cramer's pick of a rival have jolted shareholders. Whether the memory rally survives 2027 may hinge on one number in the next earnings report.",
+      "why_it_matters": "Refleja el tono general del mercado m\u00e1s que un hecho concreto.",
+      "affected": [
+       {
+        "symbol": "MU",
+        "direction": "unclear",
+        "magnitude": "low",
+        "horizon": "days",
+        "rationale": "Mercado: tono neutro en el titular (+0.00)."
+       },
+       {
+        "symbol": "WFC",
+        "direction": "unclear",
+        "magnitude": "low",
+        "horizon": "days",
+        "rationale": "Mercado: tono neutro en el titular (+0.00)."
+       }
+      ],
+      "macro_link": "",
+      "priced_in": "unknown",
+      "confidence": 0.2,
+      "what_to_watch": "Si otras fuentes confirman la noticia.",
+      "related_events": [
+       "72a1ee8f190c"
+      ],
+      "read_full_article": false,
+      "model": "local",
+      "at": "2026-12-25T17:51:38.953612+00:00"
      }
     },
     {
@@ -262119,6 +262626,51 @@
      }
     },
     {
+     "id": "188612428d641d6f",
+     "title": "Is SLB (SLB) a Buy as Wall Street Analysts Look Optimistic?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/slb-slb-buy-wall-street-133004039.html?.tsrc=rss",
+     "publisher": "yahoo",
+     "published": "2026-12-25T13:30:04+00:00",
+     "triage": {
+      "relevance": 0.405,
+      "sentiment": 0.583,
+      "impact": "low",
+      "category": "markets",
+      "symbols": [
+       "SLB"
+      ],
+      "named": [
+       "SLB"
+      ],
+      "summary": "Is SLB (SLB) a Buy as Wall Street Analysts Look Optimistic?. According to the average brokerage recommendation (ABR), one should invest in SLB (SLB). It is debatable whether this highly sought-after metric is effective because Wall Street analysts' recommendations tend to be overl",
+      "model": "local",
+      "at": "2026-12-25T15:20:45.589764+00:00"
+     },
+     "analysis": {
+      "id": "188612428d641d6f",
+      "headline": "Is SLB (SLB) a Buy as Wall Street Analysts Look Optimistic?",
+      "what_happened": "According to the average brokerage recommendation (ABR), one should invest in SLB (SLB). It is debatable whether this highly sought-after metric is effective because Wall Street analysts' recommendations tend to be overly optimistic. Would it be worth investing in the stock?",
+      "why_it_matters": "Refleja el tono general del mercado m\u00e1s que un hecho concreto.",
+      "affected": [
+       {
+        "symbol": "SLB",
+        "direction": "up",
+        "magnitude": "low",
+        "horizon": "days",
+        "rationale": "Mercado: tono positivo en el titular (+0.58)."
+       }
+      ],
+      "macro_link": "",
+      "priced_in": "unknown",
+      "confidence": 0.49,
+      "what_to_watch": "Si otras fuentes confirman la noticia.",
+      "related_events": [],
+      "read_full_article": false,
+      "model": "local",
+      "at": "2026-12-25T17:51:38.953612+00:00"
+     }
+    },
+    {
      "id": "cfaa80dff254ad31",
      "title": "Bitcoin Is Down for 2026. Is It a Buy for 2027?",
      "url": "https://www.fool.com/investing/2026/12/25/bitcoin-is-down-for-2026-is-it-a-buy-for-2027/?.tsrc=rss",
@@ -262202,6 +262754,69 @@
       "read_full_article": false,
       "model": "local",
       "at": "2026-12-25T14:20:53.164465+00:00"
+     }
+    },
+    {
+     "id": "a1c2f253c046cf3e",
+     "title": "Nike (NKE) Stock Still Looks Undervalued As Cash Flow Recovers",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nike-nke-stock-still-looks-131019794.html?.tsrc=rss",
+     "publisher": "yahoo",
+     "published": "2026-12-25T13:10:19+00:00",
+     "triage": {
+      "relevance": 0.405,
+      "sentiment": 0.0,
+      "impact": "low",
+      "category": "markets",
+      "symbols": [
+       "COST",
+       "NOW",
+       "NKE"
+      ],
+      "named": [
+       "COST",
+       "NOW",
+       "NKE"
+      ],
+      "summary": "Nike (NKE) Stock Still Looks Undervalued As Cash Flow Recovers. NIKE has shed a large chunk of its market value in recent years, and the stock is now trading near levels that prompt a fresh look at what investors are really paying for in terms of cash generation. With sentiment pulle",
+      "model": "local",
+      "at": "2026-12-25T14:20:53.164465+00:00"
+     },
+     "analysis": {
+      "id": "a1c2f253c046cf3e",
+      "headline": "Nike (NKE) Stock Still Looks Undervalued As Cash Flow Recovers",
+      "what_happened": "NIKE has shed a large chunk of its market value in recent years, and the stock is now trading near levels that prompt a fresh look at what investors are really paying for in terms of cash generation. With sentiment pulled around by high profile endorsement changes and cost cuts, the open question is how closely the current share price lines up with the cash flows that NIKE\u2019s business can support over time. Over the past 5 years the share price has fallen 78%, which puts the focus squarely on...",
+      "why_it_matters": "Refleja el tono general del mercado m\u00e1s que un hecho concreto.",
+      "affected": [
+       {
+        "symbol": "COST",
+        "direction": "unclear",
+        "magnitude": "low",
+        "horizon": "days",
+        "rationale": "Mercado: tono neutro en el titular (+0.00)."
+       },
+       {
+        "symbol": "NOW",
+        "direction": "unclear",
+        "magnitude": "low",
+        "horizon": "days",
+        "rationale": "Mercado: tono neutro en el titular (+0.00)."
+       },
+       {
+        "symbol": "NKE",
+        "direction": "unclear",
+        "magnitude": "low",
+        "horizon": "days",
+        "rationale": "Mercado: tono neutro en el titular (+0.00)."
+       }
+      ],
+      "macro_link": "",
+      "priced_in": "unknown",
+      "confidence": 0.2,
+      "what_to_watch": "Si otras fuentes confirman la noticia.",
+      "related_events": [],
+      "read_full_article": false,
+      "model": "local",
+      "at": "2026-12-25T17:51:38.953612+00:00"
      }
     },
     {
@@ -263039,6 +263654,69 @@
      }
     },
     {
+     "id": "a5ecfffbdcc9f254",
+     "title": "Tech Tops 40% of the Market, Craig Johnson Says. That\u2019s \u201cOnly Happened One Other Time.\u201d Nvidia and Apple Should Worry",
+     "url": "https://www.tikr.com/blog/tech-tops-40-of-the-market-craig-johnson-says-thats-only-happened-one-other-time-nvidia-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261225-4g248pfc&.tsrc=rss",
+     "publisher": "yahoo",
+     "published": "2026-12-25T12:07:05+00:00",
+     "triage": {
+      "relevance": 0.405,
+      "sentiment": -0.583,
+      "impact": "low",
+      "category": "markets",
+      "symbols": [
+       "AAPL",
+       "NVDA",
+       "JNJ"
+      ],
+      "named": [
+       "AAPL",
+       "NVDA",
+       "JNJ"
+      ],
+      "summary": "Tech Tops 40% of the Market, Craig Johnson Says. That\u2019s \u201cOnly Happened One Other Time.\u201d Nvidia and Apple Should Worry. Key TakeawaysPiper Sandler\u2019s Craig Johnson said tech has grown to more than 40% of the investable US market, a level he says it has reached only once before, in 2000. That concentration is a real risk for index holders, ",
+      "model": "local",
+      "at": "2026-12-25T14:20:53.164465+00:00"
+     },
+     "analysis": {
+      "id": "a5ecfffbdcc9f254",
+      "headline": "Tech Tops 40% of the Market, Craig Johnson Says. That\u2019s \u201cOnly Happened One Other Time.\u201d Nvidia and Apple Should Worry",
+      "what_happened": "Key TakeawaysPiper Sandler\u2019s Craig Johnson said tech has grown to more than 40% of the investable US market, a level he says it has reached only once before, in 2000. That concentration is a real risk for index holders, and the risk is biggest for Apple.",
+      "why_it_matters": "Refleja el tono general del mercado m\u00e1s que un hecho concreto.",
+      "affected": [
+       {
+        "symbol": "AAPL",
+        "direction": "down",
+        "magnitude": "low",
+        "horizon": "days",
+        "rationale": "Mercado: tono negativo en el titular (-0.58)."
+       },
+       {
+        "symbol": "NVDA",
+        "direction": "down",
+        "magnitude": "low",
+        "horizon": "days",
+        "rationale": "Mercado: tono negativo en el titular (-0.58)."
+       },
+       {
+        "symbol": "JNJ",
+        "direction": "down",
+        "magnitude": "low",
+        "horizon": "days",
+        "rationale": "Mercado: tono negativo en el titular (-0.58)."
+       }
+      ],
+      "macro_link": "",
+      "priced_in": "unknown",
+      "confidence": 0.49,
+      "what_to_watch": "Si otras fuentes confirman la noticia.",
+      "related_events": [],
+      "read_full_article": false,
+      "model": "local",
+      "at": "2026-12-25T17:51:38.953612+00:00"
+     }
+    },
+    {
      "id": "06bf1ad23ec2e985",
      "title": "Apple Could \u201cBecome the Kings of Local AI,\u201d Says Hugging Face\u2019s CEO. That\u2019s Why It Can Skip the Capex Race",
      "url": "https://www.tikr.com/blog/apple-could-become-the-kings-of-local-ai-says-hugging-faces-ceo-thats-why-it-can-skip-the-capex-race?ref=yahoofinance&tlnk=yf-261225-mjhcp799&.tsrc=rss",
@@ -263640,824 +264318,26 @@
       "model": "local",
       "at": "2026-12-25T15:20:45.589764+00:00"
      }
-    },
-    {
-     "id": "571b0ac98bc46521",
-     "title": "Robinhood Is Up 17% in a Month. Are AI Trading Agents Really That Good?",
-     "url": "https://www.tikr.com/blog/robinhood-is-up-17-in-a-month-are-ai-trading-agents-really-that-good?ref=yahoofinance&tlnk=yf-261225-hqc24w4c&.tsrc=rss",
-     "publisher": "yahoo",
-     "published": "2026-12-25T11:11:28+00:00",
-     "triage": {
-      "relevance": 0.505,
-      "sentiment": 0.322,
-      "impact": "medium",
-      "category": "crypto",
-      "symbols": [
-       "BAC",
-       "BTC-USD",
-       "ETH-USD",
-       "SOL-USD",
-       "XRP-USD"
-      ],
-      "named": [
-       "BAC"
-      ],
-      "summary": "Robinhood Is Up 17% in a Month. Are AI Trading Agents Really That Good?. Key TakeawaysRobinhood stock is up 17% in the past month after it opened trading to AI agents and applied for a crypto trust bank. Fewer than 1% of customers use the AI agents so far, and the trust bank, which would riva",
-      "model": "local",
-      "at": "2026-12-25T15:20:45.589764+00:00"
-     },
-     "analysis": {
-      "id": "571b0ac98bc46521",
-      "headline": "Robinhood Is Up 17% in a Month. Are AI Trading Agents Really That Good?",
-      "what_happened": "Key TakeawaysRobinhood stock is up 17% in the past month after it opened trading to AI agents and applied for a crypto trust bank. Fewer than 1% of customers use the AI agents so far, and the trust bank, which would rival Coinbase in crypto custody, still needs approval.",
-      "why_it_matters": "Las noticias de flujos, regulaci\u00f3n o adopci\u00f3n mueven el sentimiento de todo el mercado cripto.",
-      "affected": [
-       {
-        "symbol": "BAC",
-        "direction": "up",
-        "magnitude": "medium",
-        "horizon": "days",
-        "rationale": "Cripto: tono positivo en el titular (+0.32)."
-       },
-       {
-        "symbol": "BTC-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "ETH-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "SOL-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "XRP-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       }
-      ],
-      "macro_link": "",
-      "priced_in": "unknown",
-      "confidence": 0.36,
-      "what_to_watch": "Los flujos de los ETF y la reacci\u00f3n de BTC/ETH.",
-      "related_events": [],
-      "read_full_article": false,
-      "model": "local",
-      "at": "2026-12-25T15:20:45.589764+00:00"
-     }
-    },
-    {
-     "id": "56b9e3b118a43c9c",
-     "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
-     "url": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217?.tsrc=rss",
-     "publisher": "yahoo",
-     "published": "2026-12-25T11:11:01+00:00",
-     "triage": {
-      "relevance": 0.545,
-      "sentiment": 0.0,
-      "impact": "low",
-      "category": "crypto",
-      "symbols": [
-       "AAPL",
-       "BTC-USD",
-       "ETH-USD",
-       "BCH-USD",
-       "GLD",
-       "SLV",
-       "SOL-USD",
-       "XRP-USD"
-      ],
-      "named": [
-       "AAPL",
-       "BTC-USD",
-       "ETH-USD",
-       "BCH-USD"
-      ],
-      "summary": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.. Apple was the best-performing asset examined, while Ethereum produced the largest loss.",
-      "model": "local",
-      "at": "2026-12-25T11:20:45.421174+00:00"
-     },
-     "analysis": {
-      "id": "56b9e3b118a43c9c",
-      "headline": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
-      "what_happened": "Apple was the best-performing asset examined, while Ethereum produced the largest loss.",
-      "why_it_matters": "Las noticias de flujos, regulaci\u00f3n o adopci\u00f3n mueven el sentimiento de todo el mercado cripto.",
-      "affected": [
-       {
-        "symbol": "AAPL",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Cripto: tono neutro en el titular (+0.00)."
-       },
-       {
-        "symbol": "BTC-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Cripto: tono neutro en el titular (+0.00)."
-       },
-       {
-        "symbol": "ETH-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Cripto: tono neutro en el titular (+0.00)."
-       },
-       {
-        "symbol": "BCH-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Cripto: tono neutro en el titular (+0.00)."
-       },
-       {
-        "symbol": "GLD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "SLV",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       }
-      ],
-      "macro_link": "",
-      "priced_in": "unknown",
-      "confidence": 0.2,
-      "what_to_watch": "Los flujos de los ETF y la reacci\u00f3n de BTC/ETH.",
-      "related_events": [],
-      "read_full_article": false,
-      "model": "local",
-      "at": "2026-12-25T11:20:45.421174+00:00"
-     }
-    },
-    {
-     "id": "ab8e2ebe9e1429b3",
-     "title": "AT&T or Cummins: Only One Gets My Dividend Dollars for the Next 10 Years",
-     "url": "https://www.tikr.com/blog/att-or-cummins-only-one-gets-my-dividend-dollars-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261225-vqgv3h5p&.tsrc=rss",
-     "publisher": "yahoo",
-     "published": "2026-12-25T11:07:40+00:00",
-     "triage": {
-      "relevance": 0.51,
-      "sentiment": 0.583,
-      "impact": "medium",
-      "category": "corporate",
-      "symbols": [
-       "T",
-       "TLT",
-       "XLF",
-       "QQQ",
-       "GLD"
-      ],
-      "named": [
-       "T"
-      ],
-      "summary": "AT&T or Cummins: Only One Gets My Dividend Dollars for the Next 10 Years. Key TakeawaysAT&T yields 4. 5% and plans to hold its dividend at $1.",
-      "model": "local",
-      "at": "2026-12-25T12:20:45.896896+00:00"
-     },
-     "analysis": {
-      "id": "ab8e2ebe9e1429b3",
-      "headline": "AT&T or Cummins: Only One Gets My Dividend Dollars for the Next 10 Years",
-      "what_happened": "Key TakeawaysAT&T yields 4. 5% and plans to hold its dividend at $1.",
-      "why_it_matters": "Las operaciones corporativas (fusiones, recompras, despidos) cambian el valor por acci\u00f3n o la percepci\u00f3n del negocio.",
-      "affected": [
-       {
-        "symbol": "T",
-        "direction": "up",
-        "magnitude": "medium",
-        "horizon": "weeks",
-        "rationale": "Operaci\u00f3n corporativa: tono positivo en el titular (+0.58)."
-       },
-       {
-        "symbol": "TLT",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "weeks",
-        "rationale": "Afectado por el tema (operaci\u00f3n corporativa); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "XLF",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "weeks",
-        "rationale": "Afectado por el tema (operaci\u00f3n corporativa); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "QQQ",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "weeks",
-        "rationale": "Afectado por el tema (operaci\u00f3n corporativa); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "GLD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "weeks",
-        "rationale": "Afectado por el tema (operaci\u00f3n corporativa); el sentido no se deduce del titular."
-       }
-      ],
-      "macro_link": "",
-      "priced_in": "unknown",
-      "confidence": 0.49,
-      "what_to_watch": "Si otras fuentes confirman la noticia.",
-      "related_events": [
-       "4158f74815d0",
-       "862a0f76d238"
-      ],
-      "read_full_article": false,
-      "model": "local",
-      "at": "2026-12-25T12:20:45.896896+00:00"
-     }
-    },
-    {
-     "id": "9cbf6263085dc688",
-     "title": "JPMorgan Chase (JPM) Opens Kinexys Blockchain Payments To Banks In Japan",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/jpmorgan-chase-jpm-opens-kinexys-110632372.html?.tsrc=rss",
-     "publisher": "yahoo",
-     "published": "2026-12-25T11:06:32+00:00",
-     "triage": {
-      "relevance": 0.545,
-      "sentiment": 0.0,
-      "impact": "low",
-      "category": "crypto",
-      "symbols": [
-       "JPM",
-       "BTC-USD",
-       "ETH-USD",
-       "SOL-USD",
-       "XRP-USD"
-      ],
-      "named": [
-       "JPM"
-      ],
-      "summary": "JPMorgan Chase (JPM) Opens Kinexys Blockchain Payments To Banks In Japan. JPMorgan Chase (NYSE:JPM) is extending its Kinexys blockchain platform to banks in Japan for cross-border transfers. The rollout lets participating Japanese banks offer 24/7 blockchain-based payment services to their cor",
-      "model": "local",
-      "at": "2026-12-25T12:20:45.896896+00:00"
-     },
-     "analysis": {
-      "id": "9cbf6263085dc688",
-      "headline": "JPMorgan Chase (JPM) Opens Kinexys Blockchain Payments To Banks In Japan",
-      "what_happened": "JPMorgan Chase (NYSE:JPM) is extending its Kinexys blockchain platform to banks in Japan for cross-border transfers. The rollout lets participating Japanese banks offer 24/7 blockchain-based payment services to their corporate clients. Kinexys expansion into Japan broadens JPMorgan's blockchain infrastructure reach beyond its direct customer base. The Kinexys move into Japanese banks matters, but investors also need to weigh JPMorgan's wider business strengths and risks. Ask Charlie whether...",
-      "why_it_matters": "Las noticias de flujos, regulaci\u00f3n o adopci\u00f3n mueven el sentimiento de todo el mercado cripto.",
-      "affected": [
-       {
-        "symbol": "JPM",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Cripto: tono neutro en el titular (+0.00)."
-       },
-       {
-        "symbol": "BTC-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "ETH-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "SOL-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "XRP-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       }
-      ],
-      "macro_link": "",
-      "priced_in": "unknown",
-      "confidence": 0.2,
-      "what_to_watch": "Los flujos de los ETF y la reacci\u00f3n de BTC/ETH.",
-      "related_events": [],
-      "read_full_article": false,
-      "model": "local",
-      "at": "2026-12-25T12:20:45.896896+00:00"
-     }
-    },
-    {
-     "id": "f416be83a1f795ea",
-     "title": "WuBlockchain Weekly: U.S. Finalizes State Stablecoin Rules, UAE Entity Donates WLFI Stake, Anthropic Opens Crypto Research Repo, etc",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aYW9DUUpYZHgzNUlsTHd1RDdFNDRkMEl5Z3gxQkVSYXBDdUFfaHNuMWw5RFR5SUxVaVBYT0ZEODJMVzRQclM4UjhBeW1KeWRWcmRLYThMWW1Vajd0NmkzNzVQNmpibFJYTnBQYmhBd2w?oc=5",
-     "publisher": "Substack",
-     "published": "2026-12-25T11:03:38+00:00",
-     "triage": {
-      "relevance": 0.465,
-      "sentiment": 0.0,
-      "impact": "low",
-      "category": "crypto",
-      "symbols": [
-       "BTC-USD",
-       "ETH-USD",
-       "SOL-USD",
-       "XRP-USD"
-      ],
-      "named": [],
-      "summary": "WuBlockchain Weekly: U.S. Finalizes State Stablecoin Rules, UAE Entity Donates WLFI Stake, Anthropic Opens Crypto Research Repo, etc",
-      "model": "local",
-      "at": "2026-12-25T11:20:45.421174+00:00"
-     },
-     "analysis": {
-      "id": "f416be83a1f795ea",
-      "headline": "WuBlockchain Weekly: U.S. Finalizes State Stablecoin Rules, UAE Entity Donates WLFI Stake, Anthropic Opens Crypto Research Repo, etc",
-      "what_happened": "WuBlockchain Weekly: U.S. Finalizes State Stablecoin Rules, UAE Entity Donates WLFI Stake, Anthropic Opens Crypto Research Repo, etc",
-      "why_it_matters": "Las noticias de flujos, regulaci\u00f3n o adopci\u00f3n mueven el sentimiento de todo el mercado cripto.",
-      "affected": [
-       {
-        "symbol": "BTC-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "ETH-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "SOL-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "XRP-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       }
-      ],
-      "macro_link": "",
-      "priced_in": "unknown",
-      "confidence": 0.2,
-      "what_to_watch": "Los flujos de los ETF y la reacci\u00f3n de BTC/ETH.",
-      "related_events": [],
-      "read_full_article": false,
-      "model": "local",
-      "at": "2026-12-25T11:20:45.421174+00:00"
-     }
-    },
-    {
-     "id": "03271bcbdca8de7e",
-     "title": "Bitcoin crashed, but these 3 crypto projects made billions",
-     "url": "https://www.thestreet.com/crypto/markets/bitcoin-crashed-but-these-3-crypto-projects-made-billions?.tsrc=rss",
-     "publisher": "yahoo",
-     "published": "2026-12-25T11:00:00+00:00",
-     "triage": {
-      "relevance": 0.545,
-      "sentiment": -0.583,
-      "impact": "medium",
-      "category": "crypto",
-      "symbols": [
-       "BTC-USD",
-       "BCH-USD",
-       "ETH-USD",
-       "SOL-USD",
-       "XRP-USD",
-       "ADA-USD"
-      ],
-      "named": [
-       "BTC-USD",
-       "BCH-USD"
-      ],
-      "summary": "Bitcoin crashed, but these 3 crypto projects made billions. Cryptocurrencies crashed in 2026, but the companies behind digital dollars kept making money.",
-      "model": "local",
-      "at": "2026-12-25T11:20:45.421174+00:00"
-     },
-     "analysis": {
-      "id": "03271bcbdca8de7e",
-      "headline": "Bitcoin crashed, but these 3 crypto projects made billions",
-      "what_happened": "Cryptocurrencies crashed in 2026, but the companies behind digital dollars kept making money.",
-      "why_it_matters": "Las noticias de flujos, regulaci\u00f3n o adopci\u00f3n mueven el sentimiento de todo el mercado cripto.",
-      "affected": [
-       {
-        "symbol": "BTC-USD",
-        "direction": "down",
-        "magnitude": "medium",
-        "horizon": "days",
-        "rationale": "Cripto: tono negativo en el titular (-0.58)."
-       },
-       {
-        "symbol": "BCH-USD",
-        "direction": "down",
-        "magnitude": "medium",
-        "horizon": "days",
-        "rationale": "Cripto: tono negativo en el titular (-0.58)."
-       },
-       {
-        "symbol": "ETH-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "SOL-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "XRP-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "ADA-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       }
-      ],
-      "macro_link": "",
-      "priced_in": "unknown",
-      "confidence": 0.49,
-      "what_to_watch": "Los flujos de los ETF y la reacci\u00f3n de BTC/ETH.",
-      "related_events": [],
-      "read_full_article": false,
-      "model": "local",
-      "at": "2026-12-25T11:20:45.421174+00:00"
-     }
-    },
-    {
-     "id": "703009cdc46b49be",
-     "title": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jcDNzdzBTRS1HV2U1YThFUkxZVU9oTG1nVUdKRV8yc3dfZnBJYzN1b0hTaG5pbjdMZU5QalFMMGowNE9hTGdVd0hQOGRiSFNUMXI2Q21SQ3k?oc=5",
-     "publisher": "Cryptonews.net",
-     "published": "2026-12-25T10:40:42+00:00",
-     "triage": {
-      "relevance": 0.545,
-      "sentiment": 0.0,
-      "impact": "low",
-      "category": "crypto",
-      "symbols": [
-       "BTC-USD",
-       "BCH-USD",
-       "ETH-USD",
-       "SOL-USD",
-       "XRP-USD",
-       "ADA-USD"
-      ],
-      "named": [
-       "BTC-USD",
-       "BCH-USD"
-      ],
-      "summary": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce",
-      "model": "local",
-      "at": "2026-12-25T12:20:45.896896+00:00"
-     },
-     "analysis": {
-      "id": "703009cdc46b49be",
-      "headline": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce",
-      "what_happened": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce",
-      "why_it_matters": "Las noticias de flujos, regulaci\u00f3n o adopci\u00f3n mueven el sentimiento de todo el mercado cripto.",
-      "affected": [
-       {
-        "symbol": "BTC-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Cripto: tono neutro en el titular (+0.00)."
-       },
-       {
-        "symbol": "BCH-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Cripto: tono neutro en el titular (+0.00)."
-       },
-       {
-        "symbol": "ETH-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "SOL-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "XRP-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "ADA-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       }
-      ],
-      "macro_link": "",
-      "priced_in": "unknown",
-      "confidence": 0.2,
-      "what_to_watch": "Los flujos de los ETF y la reacci\u00f3n de BTC/ETH.",
-      "related_events": [],
-      "read_full_article": false,
-      "model": "local",
-      "at": "2026-12-25T12:20:45.896896+00:00"
-     }
-    },
-    {
-     "id": "3b95fcb19e5b0406",
-     "title": "BlackRock's Crypto Portfolio: Key Investments In 2026",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VTWZ3YUZKc1NKcnQwbU5ib3pKX20ycEw0TmIyZHNrR0JsZ0plUjZ0dXJKTC1ZZ1RabWliTWFDSTVSRUxkRG90ZHRacnFWOExtbk8wekZZaFN5MkRRX0NSVFVCaVhQckFTQ0FjMWVJbHFibXhwRi1DSUNtb05NUQ?oc=5",
-     "publisher": "Traders Union",
-     "published": "2026-12-25T10:40:25+00:00",
-     "triage": {
-      "relevance": 0.465,
-      "sentiment": 0.0,
-      "impact": "low",
-      "category": "crypto",
-      "symbols": [
-       "BLK",
-       "BTC-USD",
-       "ETH-USD",
-       "SOL-USD",
-       "XRP-USD"
-      ],
-      "named": [
-       "BLK"
-      ],
-      "summary": "BlackRock's Crypto Portfolio: Key Investments In 2026",
-      "model": "local",
-      "at": "2026-12-25T14:20:53.164465+00:00"
-     },
-     "analysis": {
-      "id": "3b95fcb19e5b0406",
-      "headline": "BlackRock's Crypto Portfolio: Key Investments In 2026",
-      "what_happened": "BlackRock's Crypto Portfolio: Key Investments In 2026",
-      "why_it_matters": "Las noticias de flujos, regulaci\u00f3n o adopci\u00f3n mueven el sentimiento de todo el mercado cripto.",
-      "affected": [
-       {
-        "symbol": "BLK",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Cripto: tono neutro en el titular (+0.00)."
-       },
-       {
-        "symbol": "BTC-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "ETH-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "SOL-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "XRP-USD",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "days",
-        "rationale": "Afectado por el tema (cripto); el sentido no se deduce del titular."
-       }
-      ],
-      "macro_link": "",
-      "priced_in": "unknown",
-      "confidence": 0.2,
-      "what_to_watch": "Los flujos de los ETF y la reacci\u00f3n de BTC/ETH.",
-      "related_events": [],
-      "read_full_article": false,
-      "model": "local",
-      "at": "2026-12-25T16:20:51.626518+00:00"
-     }
-    },
-    {
-     "id": "a7c03d27d8192465",
-     "title": "Brent crude oil price on Dec 28, 2026 at 5:00 PM EST",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYWFhRWRWQ2dZQjRGTUdpaUljWHNyQnFoNVZSbTliQURwVl9xZXRRTDVpM1VHWnVzMnQ0ZjBuaXZuRUlKVWhxQnIwWUtKZ2FvQ24zQU5TdFFJWTZNRGtUZnk4R015dlk2d3R5c1hRa2pmWGh3cDFxZC1BNnBlbFVxLVo1TVZ1eXFLUy1EVVN1ZjlTUS1XN3FickhyOU9RV3dQOVhvTV82dkdfQUlpenUxOXNMNkMxanhYckp5VGdNMEx3cFo5QlFkWkhn?oc=5",
-     "publisher": "Robinhood",
-     "published": "2026-12-25T10:18:19+00:00",
-     "triage": {
-      "relevance": 0.465,
-      "sentiment": 0.0,
-      "impact": "low",
-      "category": "commodities",
-      "symbols": [
-       "PM",
-       "XLE",
-       "XOM",
-       "CVX"
-      ],
-      "named": [
-       "PM"
-      ],
-      "summary": "Brent crude oil price on Dec 28, 2026 at 5:00 PM EST",
-      "model": "local",
-      "at": "2026-12-25T10:20:41.577528+00:00"
-     },
-     "analysis": {
-      "id": "a7c03d27d8192465",
-      "headline": "Brent crude oil price on Dec 28, 2026 at 5:00 PM EST",
-      "what_happened": "Brent crude oil price on Dec 28, 2026 at 5:00 PM EST",
-      "why_it_matters": "Los precios de las materias primas afectan a m\u00e1rgenes de productores y a la inflaci\u00f3n.",
-      "affected": [
-       {
-        "symbol": "PM",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "weeks",
-        "rationale": "Materias primas: tono neutro en el titular (+0.00)."
-       },
-       {
-        "symbol": "XLE",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "weeks",
-        "rationale": "Afectado por el tema (materias primas); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "XOM",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "weeks",
-        "rationale": "Afectado por el tema (materias primas); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "CVX",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "weeks",
-        "rationale": "Afectado por el tema (materias primas); el sentido no se deduce del titular."
-       }
-      ],
-      "macro_link": "",
-      "priced_in": "unknown",
-      "confidence": 0.2,
-      "what_to_watch": "Si otras fuentes confirman la noticia.",
-      "related_events": [
-       "41bf129fb07a"
-      ],
-      "read_full_article": false,
-      "model": "local",
-      "at": "2026-12-25T10:20:41.577528+00:00"
-     }
-    },
-    {
-     "id": "fd34875f2bf4c74f",
-     "title": "Indian rupee seen opening steady near 92.85 as oil pullback eases pressure",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMHhuRFlKbHQtQjAzdnhUVEdJVENxa3AySWNCXzlhRTVSbVpUdTJCOU9QaHhFRV82OXRhZVNJZVZTSXVnc0RJY3JwaEk1LW93Y2N6UVpaZi13NlhrN0pLQWpkeW1KV0tnWDhQRkR2ZmRKa2hZaDMzc0RCcVVlNHFwMlVSUlBfNjNiMlFDVTdGWFdOSVJpVDF1dkN5TWNsWmdrUFhnVWpPN0hhZ0lLSy1DTEliN01NMHEtUVp0TmdrQzZTcWduQzJYRWpB0gHPAUFVX3lxTE9EZzV2R0RFQWxpNHc2T3VtLXJUakJiYktvMXlkXy04VnUyc0M2akl3RVJkMUhUS2xjZmNhb0VfZlpjdmMzQTRfY25kZ2xLd21kTjViVjA1YjFhN1VuVTIxNU5rdEVfU2NFN2ZKWXJldThJMXBTTmNLNy1MXy1mQjl5OGNwLUlEemhyNWZReFVDNHFIVDMzbTZpQkNRUmw1Z0szV3RRYUJwMVVqZlpqMkVBTU8xaVpIUy1TY3RSUnZTRzZ5QU1vRGVpdEZqMXJ4NA?oc=5",
-     "publisher": "cfo.economictimes.indiatimes.com",
-     "published": "2026-12-25T10:16:59+00:00",
-     "triage": {
-      "relevance": 0.465,
-      "sentiment": 0.0,
-      "impact": "low",
-      "category": "commodities",
-      "symbols": [
-       "XLE",
-       "XOM",
-       "CVX"
-      ],
-      "named": [],
-      "summary": "Indian rupee seen opening steady near 92.85 as oil pullback eases pressure",
-      "model": "local",
-      "at": "2026-12-25T12:20:45.896896+00:00"
-     },
-     "analysis": {
-      "id": "fd34875f2bf4c74f",
-      "headline": "Indian rupee seen opening steady near 92.85 as oil pullback eases pressure",
-      "what_happened": "Indian rupee seen opening steady near 92.85 as oil pullback eases pressure",
-      "why_it_matters": "Los precios de las materias primas afectan a m\u00e1rgenes de productores y a la inflaci\u00f3n.",
-      "affected": [
-       {
-        "symbol": "XLE",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "weeks",
-        "rationale": "Afectado por el tema (materias primas); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "XOM",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "weeks",
-        "rationale": "Afectado por el tema (materias primas); el sentido no se deduce del titular."
-       },
-       {
-        "symbol": "CVX",
-        "direction": "unclear",
-        "magnitude": "low",
-        "horizon": "weeks",
-        "rationale": "Afectado por el tema (materias primas); el sentido no se deduce del titular."
-       }
-      ],
-      "macro_link": "",
-      "priced_in": "unknown",
-      "confidence": 0.2,
-      "what_to_watch": "Si otras fuentes confirman la noticia.",
-      "related_events": [],
-      "read_full_article": false,
-      "model": "local",
-      "at": "2026-12-25T12:20:45.896896+00:00"
-     }
-    },
-    {
-     "id": "37fb0844ca74e4d0",
-     "title": "Nvidia Stock Cut Puts AI Data Center Financing In Focus",
-     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-stock-cut-puts-ai-100701480.html?.tsrc=rss",
-     "publisher": "yahoo",
-     "published": "2026-12-25T10:07:01+00:00",
-     "triage": {
-      "relevance": 0.725,
-      "sentiment": -0.87,
-      "impact": "medium",
-      "category": "earnings",
-      "symbols": [
-       "NVDA"
-      ],
-      "named": [
-       "NVDA"
-      ],
-      "summary": "Nvidia Stock Cut Puts AI Data Center Financing In Focus. Nvidia\u2019s credit rating cut has thrown a spotlight on something investors rarely read about in earnings slides, the quiet web of guarantees and vendor financing that helps power AI data centers and neocloud infrastructure",
-      "model": "local",
-      "at": "2026-12-25T10:49:52.451161+00:00"
-     },
-     "analysis": {
-      "id": "37fb0844ca74e4d0",
-      "headline": "Nvidia Stock Cut Puts AI Data Center Financing In Focus",
-      "what_happened": "Nvidia\u2019s credit rating cut has thrown a spotlight on something investors rarely read about in earnings slides, the quiet web of guarantees and vendor financing that helps power AI data centers and neocloud infrastructure. Those contingent promises can become very real risks or support levers. This piece unpacks that story and uses it to profile 3 stocks exposed to this news, all drawn from our AI infrastructure screener. The three stocks covered below are just a starting sample, and the full...",
-      "why_it_matters": "Los resultados y las previsiones mueven directamente la valoraci\u00f3n: el mercado compara cifras y gu\u00eda con lo esperado.",
-      "affected": [
-       {
-        "symbol": "NVDA",
-        "direction": "down",
-        "magnitude": "medium",
-        "horizon": "days",
-        "rationale": "Resultados: tono negativo en el titular (-0.87)."
-       }
-      ],
-      "macro_link": "",
-      "priced_in": "unknown",
-      "confidence": 0.6,
-      "what_to_watch": "La reacci\u00f3n del precio en la sesi\u00f3n siguiente y si la previsi\u00f3n cambia.",
-      "related_events": [],
-      "read_full_article": false,
-      "model": "local",
-      "at": "2026-12-25T10:49:52.451161+00:00"
-     }
     }
    ],
    "feed": [
+    {
+     "id": "0f1684aa3b1e51f8",
+     "title": "Buy Broadcom at $398: Why Michael Burry\u2019s Value Math Matters More Than Today\u2019s Multiple",
+     "url": "https://247wallst.com/investing/2026/12/25/buy-broadcom-at-398-why-michael-burrys-value-math-matters-more-than-todays-multiple/?.tsrc=rss",
+     "publisher": "yahoo",
+     "published": "2026-12-25T17:29:18+00:00",
+     "symbols": [
+      "AVGO",
+      "NOW"
+     ],
+     "relevance": 0.645,
+     "sentiment": 0.322,
+     "impact": "medium",
+     "category": "earnings",
+     "summary": "Buy Broadcom at $398: Why Michael Burry\u2019s Value Math Matters More Than Today\u2019s Multiple. Broadcom just nearly doubled its revenue, and the stock still jumped a third in a month. Behind the AI boom sit a margin squeeze and a guarantee that could balloon, so what does a deep-value lens actually say about payin",
+     "analysed": true
+    },
     {
      "id": "f2cb2a518675504a",
      "title": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
@@ -266961,6 +266841,22 @@
      "analysed": true
     },
     {
+     "id": "72aab7b9536fc5a0",
+     "title": "Earnings Calendar and Analysis for This Week",
+     "url": "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks?.tsrc=rss",
+     "publisher": "yahoo",
+     "published": "2026-12-24T11:48:43+00:00",
+     "symbols": [
+      "ORCL"
+     ],
+     "relevance": 0.605,
+     "sentiment": 0.0,
+     "impact": "medium",
+     "category": "earnings",
+     "summary": "Earnings Calendar and Analysis for This Week. Check out our earnings calendar for this week, as well as our previews and recaps of the more noteworthy reports.",
+     "analysed": true
+    },
+    {
      "id": "a67f67ff1ce7bb92",
      "title": "Steve Eisman: AI Capex Is Half of US GDP Growth \u2014 and the 2027 Reckoning Is a Financing Problem",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jS3EwM21kSjZQdmw3QW5ObGlhNnZGQzN5NGtoYU1HTHg2SEt3ZmtFblczZEF0cW1oYkQ1OFZucExUb3dKX1BEWmJod2o3Q3dMZWNoemJ3QzlvZjQ?oc=5",
@@ -267545,7 +267441,7 @@
      "impact": "low",
      "category": "geopolitics",
      "summary": "Telecom tariffs may rise 10% in 6 months; Axis Capital positive on Jio Platforms, Bharti Airtel",
-     "analysed": false
+     "analysed": true
     },
     {
      "id": "2bdaf4b3cfca32cd",
@@ -267669,44 +267565,13 @@
      "category": "geopolitics",
      "summary": "Shares advance on US-China trade truce extension and a rally by US stocks. HONG KONG (AP) \u2014 Shares climbed Thursday as some markets were set to close early for Christmas Eve after U. stocks rose and as China and the U.",
      "analysed": true
-    },
-    {
-     "id": "8176e81542471d83",
-     "title": "Asian currencies gain as dollar retreats after U.S. inflation data; won, yuan lead",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORm8yQldTWE0xWndsa2V3bkVrWGFmNG1jS1hDdG42a3ZoY2s3T3pXTDl4cGdCb3pQaHMtaUxsY2M2R3lHMjI4SzgwY05QTGxvNlFTWEQxaHhYR2ExVk9hQlJoQkg1bnRGU3dfbnpEc1RhVzM5UjE5QlJ6Z0s3c29MdE9QRlR1RWpYLXBqWWprMUp5c2p4eFNySVhaYlJWR29vMDJCYXljWmdYSTV3UlZOSm10cFdUMFlLbUY1dUo0bUw0cHpSMFI4?oc=5",
-     "publisher": "Investing.com",
-     "published": "2026-12-24T05:01:49+00:00",
-     "symbols": [
-      "GLD",
-      "EEM"
-     ],
-     "relevance": 0.76,
-     "sentiment": 0.322,
-     "impact": "medium",
-     "category": "macro",
-     "summary": "Asian currencies gain as dollar retreats after U.S. inflation data; won, yuan lead",
-     "analysed": true
-    },
-    {
-     "id": "4be7f0dde076fa1c",
-     "title": "Indian shares subdued as US inflation data reinforces rate hike bets",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJoUmd5U2FEQkl0dm9UeFY3VmkybDdaWXYyc0xOcWd0bnJDcXB6OUJlWEdJMU1aQzg1Q1luOVVGZTk0ZEFqYkxmVUxDN0Z3bWdOVDVReDBXSHJpXzFnNzJnU1RWdEVLaFJFYTFDd2tBOTdJWG1JSF9IeEVXZU5UVnFqajgtcFhVNUtwbnM5N2xJbm5UOTM1UnZjclJucE5EaVp3Y2ZqX3RoNkR2THctOFM2SnZrV25vcjY1TWktU1dyUQ?oc=5",
-     "publisher": "Reuters",
-     "published": "2026-12-24T04:53:34+00:00",
-     "symbols": [],
-     "relevance": 0.795,
-     "sentiment": -0.762,
-     "impact": "high",
-     "category": "central_bank",
-     "summary": "Indian shares subdued as US inflation data reinforces rate hike bets",
-     "analysed": true
     }
    ],
-   "stored": 8399,
+   "stored": 8365,
    "untriaged": 0
   },
   "macro": {
-   "generated_at": "2026-12-25T17:20:54.151964+00:00",
+   "generated_at": "2026-12-25T17:51:38.953612+00:00",
    "indicators": {
     "fed_funds": {
      "id": "fed_funds",
@@ -267928,7 +267793,7 @@
      "series": "^VIX",
      "change_1m_pct": -47.61,
      "trend": "down",
-     "fetched_at": "2026-12-25T17:20:54.151964+00:00"
+     "fetched_at": "2026-12-25T17:51:38.953612+00:00"
     },
     "ust_10y_live": {
      "id": "ust_10y_live",
@@ -267942,7 +267807,7 @@
      "series": "^TNX",
      "change_1m_pct": 2.53,
      "trend": "up",
-     "fetched_at": "2026-12-25T17:20:54.151964+00:00"
+     "fetched_at": "2026-12-25T17:51:38.953612+00:00"
     },
     "ust_3m_live": {
      "id": "ust_3m_live",
@@ -267956,7 +267821,7 @@
      "series": "^IRX",
      "change_1m_pct": 3.89,
      "trend": "up",
-     "fetched_at": "2026-12-25T17:20:54.151964+00:00"
+     "fetched_at": "2026-12-25T17:51:38.953612+00:00"
     },
     "dxy": {
      "id": "dxy",
@@ -267970,7 +267835,7 @@
      "series": "DX-Y.NYB",
      "change_1m_pct": 2.17,
      "trend": "down",
-     "fetched_at": "2026-12-25T17:20:54.151964+00:00"
+     "fetched_at": "2026-12-25T17:51:38.953612+00:00"
     },
     "wti": {
      "id": "wti",
@@ -267984,7 +267849,7 @@
      "series": "CL=F",
      "change_1m_pct": -1.37,
      "trend": "down",
-     "fetched_at": "2026-12-25T17:20:54.151964+00:00"
+     "fetched_at": "2026-12-25T17:51:38.953612+00:00"
     },
     "gold": {
      "id": "gold",
@@ -267998,7 +267863,7 @@
      "series": "GC=F",
      "change_1m_pct": 2.38,
      "trend": "up",
-     "fetched_at": "2026-12-25T17:20:54.151964+00:00"
+     "fetched_at": "2026-12-25T17:51:38.953612+00:00"
     },
     "copper": {
      "id": "copper",
@@ -268012,7 +267877,7 @@
      "series": "HG=F",
      "change_1m_pct": 1.72,
      "trend": "up",
-     "fetched_at": "2026-12-25T17:20:54.151964+00:00"
+     "fetched_at": "2026-12-25T17:51:38.953612+00:00"
     }
    },
    "relevance": {
@@ -268275,7 +268140,7 @@
    }
   },
   "technicals": {
-   "generated_at": "2026-12-25T17:20:54.151964+00:00",
+   "generated_at": "2026-12-25T17:51:38.953612+00:00",
    "symbols": {
     "SPY": {
      "score": 0.374,
@@ -268640,8 +268505,8 @@
       "ma_alignment": "bearish stack (price < SMA20 < SMA50 < SMA200)"
      },
      "support": {
-      "price": 54.972,
-      "touches": 2,
+      "price": 54.778,
+      "touches": 3,
       "bars_since_touch": 7
      },
      "resistance": {
@@ -268855,7 +268720,7 @@
      "resistance": {
       "price": 77.311,
       "touches": 12,
-      "bars_since_touch": 66
+      "bars_since_touch": 67
      },
      "rsi": 63.6,
      "atr_pct": 0.29,
