@@ -1,12 +1,12 @@
 # Diario de la simulación
 
-_Actualizado: 2026-12-24 00:23 UTC. Una entrada por día, la más reciente primero. Cada agente escribe su propia parte al decidir; la situación del mercado se compila de los datos._
+_Actualizado: 2026-12-25 00:22 UTC. Una entrada por día, la más reciente primero. Cada agente escribe su propia parte al decidir; la situación del mercado se compila de los datos._
 
 ## Patrones acumulados: qué hace cada agente según la situación
 
 | Agente | Situación | Días | Días con operaciones | Compras | Ventas | Resultado medio del día |
 |---|---|---:|---:|---:|---:|---:|
-| Aprendiz lineal | calma · alcista | 1 | 0 | 0 | 0 | +0,00 % |
+| Aprendiz lineal | calma · alcista | 2 | 0 | 0 | 0 | +0,00 % |
 | Aprendiz lineal | normal · alcista | 12 | 0 | 0 | 0 | +0,00 % |
 | Aprendiz lineal | normal · bajista | 3 | 0 | 0 | 0 | -0,27 % |
 | Aprendiz lineal | normal · lateral | 13 | 3 | 3 | 1 | -0,01 % |
@@ -19,7 +19,7 @@ _Actualizado: 2026-12-24 00:23 UTC. Una entrada por día, la más reciente prime
 | Aprendiz lineal | tensión · alcista | 1 | 0 | 0 | 0 | +0,00 % |
 | Aprendiz lineal | tensión · bajista | 8 | 2 | 1 | 2 | -0,10 % |
 | Aprendiz lineal | tensión · lateral | 4 | 1 | 0 | 1 | -0,11 % |
-| RSI adaptativo | calma · alcista | 1 | 0 | 0 | 0 | +0,30 % |
+| RSI adaptativo | calma · alcista | 2 | 0 | 0 | 0 | +0,57 % |
 | RSI adaptativo | normal · alcista | 12 | 3 | 14 | 8 | +0,83 % |
 | RSI adaptativo | normal · bajista | 3 | 2 | 3 | 0 | -3,95 % |
 | RSI adaptativo | normal · lateral | 13 | 5 | 10 | 0 | -0,50 % |
@@ -32,7 +32,7 @@ _Actualizado: 2026-12-24 00:23 UTC. Una entrada por día, la más reciente prime
 | RSI adaptativo | tensión · alcista | 1 | 0 | 0 | 0 | -0,12 % |
 | RSI adaptativo | tensión · bajista | 8 | 3 | 9 | 9 | -1,02 % |
 | RSI adaptativo | tensión · lateral | 4 | 1 | 2 | 0 | -0,26 % |
-| Cruce de medias | calma · alcista | 1 | 0 | 0 | 0 | +0,45 % |
+| Cruce de medias | calma · alcista | 2 | 1 | 7 | 2 | +0,53 % |
 | Cruce de medias | normal · alcista | 12 | 7 | 41 | 18 | +0,41 % |
 | Cruce de medias | normal · bajista | 3 | 2 | 4 | 4 | -0,29 % |
 | Cruce de medias | normal · lateral | 13 | 8 | 20 | 24 | +0,06 % |
@@ -45,7 +45,7 @@ _Actualizado: 2026-12-24 00:23 UTC. Una entrada por día, la más reciente prime
 | Cruce de medias | tensión · alcista | 1 | 0 | 0 | 0 | +0,87 % |
 | Cruce de medias | tensión · bajista | 8 | 2 | 7 | 8 | -1,09 % |
 | Cruce de medias | tensión · lateral | 4 | 0 | 0 | 0 | +0,19 % |
-| Buy & hold | calma · alcista | 1 | 0 | 0 | 0 | +0,36 % |
+| Buy & hold | calma · alcista | 2 | 0 | 0 | 0 | +0,66 % |
 | Buy & hold | normal · alcista | 12 | 1 | 20 | 0 | +0,91 % |
 | Buy & hold | normal · bajista | 3 | 0 | 0 | 0 | -1,62 % |
 | Buy & hold | normal · lateral | 13 | 0 | 0 | 0 | -0,19 % |
@@ -58,7 +58,7 @@ _Actualizado: 2026-12-24 00:23 UTC. Una entrada por día, la más reciente prime
 | Buy & hold | tensión · alcista | 1 | 0 | 0 | 0 | +3,19 % |
 | Buy & hold | tensión · bajista | 8 | 0 | 0 | 0 | -1,76 % |
 | Buy & hold | tensión · lateral | 4 | 0 | 0 | 0 | -0,35 % |
-| Analista discrecional | calma · alcista | 1 | 0 | 0 | 0 | +0,54 % |
+| Analista discrecional | calma · alcista | 2 | 1 | 5 | 2 | +0,62 % |
 | Analista discrecional | normal · alcista | 12 | 8 | 36 | 16 | +0,29 % |
 | Analista discrecional | normal · bajista | 3 | 2 | 4 | 7 | -0,30 % |
 | Analista discrecional | normal · lateral | 13 | 8 | 46 | 16 | -0,18 % |
@@ -71,7 +71,7 @@ _Actualizado: 2026-12-24 00:23 UTC. Una entrada por día, la más reciente prime
 | Analista discrecional | tensión · alcista | 1 | 0 | 0 | 0 | +0,12 % |
 | Analista discrecional | tensión · bajista | 8 | 3 | 12 | 6 | -0,67 % |
 | Analista discrecional | tensión · lateral | 4 | 0 | 0 | 0 | -0,37 % |
-| Inversor tradicional | calma · alcista | 1 | 0 | 0 | 0 | +0,46 % |
+| Inversor tradicional | calma · alcista | 2 | 0 | 0 | 0 | +0,53 % |
 | Inversor tradicional | normal · alcista | 12 | 1 | 15 | 0 | +0,80 % |
 | Inversor tradicional | normal · bajista | 3 | 0 | 0 | 0 | -1,30 % |
 | Inversor tradicional | normal · lateral | 13 | 1 | 2 | 0 | -0,09 % |
@@ -84,7 +84,7 @@ _Actualizado: 2026-12-24 00:23 UTC. Una entrada por día, la más reciente prime
 | Inversor tradicional | tensión · alcista | 1 | 0 | 0 | 0 | +3,40 % |
 | Inversor tradicional | tensión · bajista | 8 | 0 | 0 | 0 | -1,67 % |
 | Inversor tradicional | tensión · lateral | 4 | 0 | 0 | 0 | -0,18 % |
-| Aprendiz ×2 | calma · alcista | 1 | 0 | 0 | 0 | +0,00 % |
+| Aprendiz ×2 | calma · alcista | 2 | 0 | 0 | 0 | +0,00 % |
 | Aprendiz ×2 | normal · alcista | 12 | 0 | 0 | 0 | +0,00 % |
 | Aprendiz ×2 | normal · bajista | 3 | 0 | 0 | 0 | -0,40 % |
 | Aprendiz ×2 | normal · lateral | 13 | 3 | 4 | 1 | +0,02 % |
@@ -97,7 +97,7 @@ _Actualizado: 2026-12-24 00:23 UTC. Una entrada por día, la más reciente prime
 | Aprendiz ×2 | tensión · alcista | 1 | 0 | 0 | 0 | +0,00 % |
 | Aprendiz ×2 | tensión · bajista | 8 | 2 | 2 | 3 | -0,19 % |
 | Aprendiz ×2 | tensión · lateral | 4 | 1 | 0 | 2 | -0,38 % |
-| RSI adaptativo ×2 | calma · alcista | 1 | 0 | 0 | 0 | -0,52 % |
+| RSI adaptativo ×2 | calma · alcista | 2 | 0 | 0 | 0 | +0,57 % |
 | RSI adaptativo ×2 | normal · alcista | 12 | 2 | 3 | 4 | +0,66 % |
 | RSI adaptativo ×2 | normal · bajista | 3 | 1 | 1 | 0 | -3,63 % |
 | RSI adaptativo ×2 | normal · lateral | 13 | 4 | 3 | 4 | -0,55 % |
@@ -110,7 +110,7 @@ _Actualizado: 2026-12-24 00:23 UTC. Una entrada por día, la más reciente prime
 | RSI adaptativo ×2 | tensión · alcista | 1 | 0 | 0 | 0 | +3,09 % |
 | RSI adaptativo ×2 | tensión · bajista | 8 | 1 | 1 | 0 | -0,99 % |
 | RSI adaptativo ×2 | tensión · lateral | 4 | 0 | 0 | 0 | -0,90 % |
-| Cruce de medias ×2 | calma · alcista | 1 | 0 | 0 | 0 | +0,46 % |
+| Cruce de medias ×2 | calma · alcista | 2 | 1 | 4 | 1 | +0,57 % |
 | Cruce de medias ×2 | normal · alcista | 12 | 2 | 16 | 5 | +0,35 % |
 | Cruce de medias ×2 | normal · bajista | 3 | 1 | 2 | 3 | -0,31 % |
 | Cruce de medias ×2 | normal · lateral | 13 | 4 | 11 | 19 | -0,14 % |
@@ -123,7 +123,7 @@ _Actualizado: 2026-12-24 00:23 UTC. Una entrada por día, la más reciente prime
 | Cruce de medias ×2 | tensión · alcista | 1 | 0 | 0 | 0 | +1,47 % |
 | Cruce de medias ×2 | tensión · bajista | 8 | 1 | 8 | 3 | -1,30 % |
 | Cruce de medias ×2 | tensión · lateral | 4 | 0 | 0 | 0 | -0,01 % |
-| Analista ×2 | calma · alcista | 1 | 0 | 0 | 0 | +0,36 % |
+| Analista ×2 | calma · alcista | 2 | 1 | 3 | 0 | +0,48 % |
 | Analista ×2 | normal · alcista | 12 | 8 | 20 | 11 | +0,22 % |
 | Analista ×2 | normal · bajista | 3 | 2 | 3 | 5 | -0,33 % |
 | Analista ×2 | normal · lateral | 13 | 8 | 26 | 14 | -0,30 % |
@@ -136,7 +136,7 @@ _Actualizado: 2026-12-24 00:23 UTC. Una entrada por día, la más reciente prime
 | Analista ×2 | tensión · alcista | 1 | 0 | 0 | 0 | +0,00 % |
 | Analista ×2 | tensión · bajista | 8 | 3 | 7 | 3 | -0,84 % |
 | Analista ×2 | tensión · lateral | 4 | 0 | 0 | 0 | -0,23 % |
-| Inversor tradicional ×2 | calma · alcista | 1 | 0 | 0 | 0 | +0,41 % |
+| Inversor tradicional ×2 | calma · alcista | 2 | 0 | 0 | 0 | +0,43 % |
 | Inversor tradicional ×2 | normal · alcista | 12 | 1 | 11 | 0 | +0,80 % |
 | Inversor tradicional ×2 | normal · bajista | 3 | 1 | 1 | 0 | -1,49 % |
 | Inversor tradicional ×2 | normal · lateral | 13 | 1 | 2 | 0 | -0,09 % |
@@ -149,7 +149,7 @@ _Actualizado: 2026-12-24 00:23 UTC. Una entrada por día, la más reciente prime
 | Inversor tradicional ×2 | tensión · alcista | 1 | 0 | 0 | 0 | +3,54 % |
 | Inversor tradicional ×2 | tensión · bajista | 8 | 0 | 0 | 0 | -1,71 % |
 | Inversor tradicional ×2 | tensión · lateral | 4 | 0 | 0 | 0 | -0,40 % |
-| Combinador de señales | calma · alcista | 1 | 0 | 0 | 0 | +0,00 % |
+| Combinador de señales | calma · alcista | 2 | 0 | 0 | 0 | +0,00 % |
 | Combinador de señales | normal · alcista | 12 | 0 | 0 | 0 | +0,00 % |
 | Combinador de señales | normal · bajista | 3 | 0 | 0 | 0 | +0,00 % |
 | Combinador de señales | normal · lateral | 13 | 0 | 0 | 0 | +0,00 % |
@@ -162,7 +162,7 @@ _Actualizado: 2026-12-24 00:23 UTC. Una entrada por día, la más reciente prime
 | Combinador de señales | tensión · alcista | 1 | 0 | 0 | 0 | +0,00 % |
 | Combinador de señales | tensión · bajista | 8 | 0 | 0 | 0 | +0,00 % |
 | Combinador de señales | tensión · lateral | 4 | 0 | 0 | 0 | +0,00 % |
-| Combinador ×2 | calma · alcista | 1 | 0 | 0 | 0 | +0,00 % |
+| Combinador ×2 | calma · alcista | 2 | 0 | 0 | 0 | +0,00 % |
 | Combinador ×2 | normal · alcista | 12 | 0 | 0 | 0 | +0,00 % |
 | Combinador ×2 | normal · bajista | 3 | 0 | 0 | 0 | +0,00 % |
 | Combinador ×2 | normal · lateral | 13 | 0 | 0 | 0 | +0,00 % |
@@ -175,7 +175,7 @@ _Actualizado: 2026-12-24 00:23 UTC. Una entrada por día, la más reciente prime
 | Combinador ×2 | tensión · alcista | 1 | 0 | 0 | 0 | +0,00 % |
 | Combinador ×2 | tensión · bajista | 8 | 0 | 0 | 0 | +0,00 % |
 | Combinador ×2 | tensión · lateral | 4 | 0 | 0 | 0 | +0,00 % |
-| Meta-agente (Hedge) | calma · alcista | 1 | 1 | 0 | 1 | +0,21 % |
+| Meta-agente (Hedge) | calma · alcista | 2 | 2 | 1 | 2 | +0,30 % |
 | Meta-agente (Hedge) | normal · alcista | 12 | 6 | 14 | 1 | +0,29 % |
 | Meta-agente (Hedge) | normal · bajista | 3 | 1 | 1 | 0 | -0,67 % |
 | Meta-agente (Hedge) | normal · lateral | 13 | 7 | 10 | 11 | -0,08 % |
@@ -188,6 +188,139 @@ _Actualizado: 2026-12-24 00:23 UTC. Una entrada por día, la más reciente prime
 | Meta-agente (Hedge) | tensión · alcista | 1 | 0 | 0 | 0 | +2,59 % |
 | Meta-agente (Hedge) | tensión · bajista | 8 | 2 | 5 | 2 | -0,65 % |
 | Meta-agente (Hedge) | tensión · lateral | 4 | 0 | 0 | 0 | -0,28 % |
+
+## 2026-12-24 · Jueves: calma · alcista
+
+**Situación (calma · alcista).** Sesión normal. SPY +0,79 %, QQQ +0,53 %, TLT -0,28 %, GLD +0,34 %, BTC-USD +4,64 %, ETH-USD +1,88 %. Bono EE. UU. 10 años 5.02, Diferencial high yield 3.58, VIX (volatilidad S&P 500) 14.82, Rendimiento 10 años (mercado) 5.03, Índice dólar (DXY) 106.06, Petróleo WTI 80.93, Oro (futuro) 3646.7.
+
+**Patrones del mercado**
+
+- **doji (neutral)** (SPY, SLV, XLE, XLF, IEF, USO, AAPL, NVDA): aparece en 34 activos
+- **cruce alcista MACD (alcista)** (DIA, XLE, XLF, EFA, XLV, XLU, AAPL, CRM): aparece en 29 activos
+- **barra interior (neutral)** (TLT, IEF, HYG, INDA, XLV, META, CRM, BAC): aparece en 29 activos
+- **envolvente alcista (alcista)** (SPY, QQQ, XLE, XLK, AMD, XOM, INTC, CSCO): aparece en 18 activos
+- **hombre colgado (bajista)** (QQQ, XLK, MSFT, TSLA, AMD, WMT, BA, INTC): aparece en 12 activos
+- **harami bajista (bajista)** (AVGO, AMD, INTC, BTC-USD, SOL-USD, XRP-USD, DOGE-USD, BCH-USD): aparece en 8 activos
+
+**Qué hizo cada agente**
+
+### Aprendiz lineal (escrito por el agente)
+
+- **Qué hizo:** No hice ninguna operación.
+- **Por qué:** Mis predicciones recientes no muestran ventaja estadística, así que me quedo en efectivo.
+- **Según la situación:** Con el mercado «calma · bajista», 55 de 98 activos tienen predicción positiva (media +0.00σ): veo más oportunidades que riesgos. Historial en días «calma · alcista»: operó 0 de 2 (resultado medio +0,00 %).
+- **Resultado:** +0,00 % (valor 97.87 USD)
+
+### RSI adaptativo (escrito por el agente)
+
+- **Qué hizo:** No hice ninguna operación.
+- **Por qué:** Compro cuando el RSI(14) baja de 30 (sobreventa) y vendo cuando supera 75 (sobrecompra), con un 10 % del capital por posición.
+- **Según la situación:** Con el mercado «calma · bajista» había 2 activos en sobreventa y 1 en sobrecompra (RSI medio 50). En las caídas aparecen más sobreventas, así que compro más. Historial en días «calma · alcista»: operó 0 de 2 (resultado medio +0,57 %).
+- **Resultado:** +0,84 % (valor 83.26 USD)
+
+### Cruce de medias (escrito por el agente)
+
+- **Qué hizo:** Compré AMZN, HD, INDA, LLY, PLTR, TSLA, WMT; vendí ABBV, KO.
+- **Por qué:** Mantengo a partes iguales los activos cuya media de 20 sesiones está por encima de la de 50: hoy 31 de 100. Entran en tendencia: AMZN, PLTR, TSLA. Pierden la tendencia: ABBV, KO, NKE, TXN.
+- **Según la situación:** Con el mercado «calma · bajista», el 31% del universo está en tendencia alcista: tengo una exposición intermedia. Historial en días «calma · alcista»: operó 1 de 2 (resultado medio +0,53 %).
+- **Resultado:** +0,60 % (valor 98.09 USD)
+
+### Buy & hold (escrito por el agente)
+
+- **Qué hizo:** Mantuve la cartera sin tocarla.
+- **Por qué:** Compré todos los activos a partes iguales el primer día y los mantengo; nunca vendo.
+- **Según la situación:** La situación «calma · bajista» no cambia nada: soy la referencia pasiva con la que se compara a los demás. Historial en días «calma · alcista»: operó 0 de 2 (resultado medio +0,66 %).
+- **Resultado:** +0,95 % (valor 91.83 USD)
+
+### Analista discrecional (escrito por el agente)
+
+- **Qué hizo:** Compré CSCO, DIS, IBM, MA, PG; vendí GE, HD; dejé 14 órdenes esperando a que abra su mercado.
+- **Por qué:** Decisión del motor local (sin IA; pesos técnico/noticias/tendencia 0.55/0.30/0.15, fijos). Régimen de apetito por el riesgo (VIX 15.1, diferencial high yield 3.58 pp); exposición máxima 95%. Más fuertes: VNQ +0.55, TMO +0.45, PG +0.38, MCD +0.37. Más débiles: AAVE-USD -0.32, DOT-USD -0.28, MSFT -0.28. Cambios: reducir GE 8.4% -> 6.3%; reducir HD 6.6% -> 1.7%; ampliar PG 7.2% -> 13.0%; stop 173.4 (soporte/ATR), objetivo 180; salidas de MCD: stop 281.6 (soporte/ATR), objetivo 295.7; ampliar MA 6.2% -> 12.3%; stop 665.2 (soporte/ATR), objetivo 718.6; ampliar IBM 6.3% -> 9.4%; stop 269.2 (soporte/ATR), objetivo 317.2; salidas de LOW: stop 209.7 (soporte/ATR), objetivo 237.8; ampliar DIS 6.4% -> 
+- **Según la situación:** Leo un régimen favorable al riesgo con el mercado «calma · bajista»: exposición objetivo 91% del capital. Historial en días «calma · alcista»: operó 1 de 2 (resultado medio +0,62 %).
+- **Resultado:** +0,71 % (valor 93.87 USD)
+
+### Inversor tradicional (escrito por el agente)
+
+- **Qué hizo:** Mantuve la cartera sin cambios.
+- **Por qué:** Ninguna clase de activo salió de su banda ni empezó trimestre: no toqué la cartera. Mis acciones de calidad: XOM, MU, MRK, KO, DE, V, LIN, SBUX.
+- **Según la situación:** No reacciono a la situación «calma · bajista»: solo rebalanceo cada trimestre o si una clase se desvía de su peso. La mayor desviación hoy es core (-2.2%). Historial en días «calma · alcista»: operó 0 de 2 (resultado medio +0,53 %).
+- **Resultado:** +0,59 % (valor 94.52 USD)
+
+### Aprendiz ×2 (escrito por el agente)
+
+- **Qué hizo:** No hice ninguna operación.
+- **Por qué:** Mis predicciones recientes no muestran ventaja estadística, así que me quedo en efectivo.
+- **Según la situación:** Con el mercado «calma · bajista», 55 de 98 activos tienen predicción positiva (media +0.00σ): veo más oportunidades que riesgos. Historial en días «calma · alcista»: operó 0 de 2 (resultado medio +0,00 %).
+- **Resultado:** +0,00 % (valor 96.09 USD)
+
+### RSI adaptativo ×2 (escrito por el agente)
+
+- **Qué hizo:** No hice ninguna operación.
+- **Por qué:** Compro cuando el RSI(14) baja de 30 (sobreventa) y vendo cuando supera 75 (sobrecompra), con un 20 % del capital por posición.
+- **Según la situación:** Con el mercado «calma · bajista» había 2 activos en sobreventa y 1 en sobrecompra (RSI medio 50). En las caídas aparecen más sobreventas, así que compro más. Historial en días «calma · alcista»: operó 0 de 2 (resultado medio +0,57 %).
+- **Resultado:** +1,66 % (valor 85.44 USD)
+
+### Cruce de medias ×2 (escrito por el agente)
+
+- **Qué hizo:** Compré CSCO, DIS, INDA, LLY; vendí ABBV.
+- **Por qué:** Mantengo a partes iguales los activos cuya media de 20 sesiones está por encima de la de 50: hoy 12 de 100. Entran en tendencia: CSCO. Pierden la tendencia: ABBV.
+- **Según la situación:** Con el mercado «calma · bajista», el 12% del universo está en tendencia alcista: me quedo con poca exposición hasta que vuelvan las tendencias. Historial en días «calma · alcista»: operó 1 de 2 (resultado medio +0,57 %).
+- **Resultado:** +0,69 % (valor 92.80 USD)
+
+### Analista ×2 (escrito por el agente)
+
+- **Qué hizo:** Compré DIS, IBM, PG; dejé 6 órdenes esperando a que abra su mercado.
+- **Por qué:** Decisión del motor local (sin IA; pesos técnico/noticias/tendencia 0.55/0.30/0.15, fijos). Régimen de apetito por el riesgo (VIX 15.1, diferencial high yield 3.58 pp); exposición máxima 95%. Más fuertes: VNQ +0.55, TMO +0.45, PG +0.38, MCD +0.37. Más débiles: AAVE-USD -0.32, DOT-USD -0.28, MSFT -0.28. Cambios: ampliar PG 13.2% -> 20.4%; stop 173.4 (soporte/ATR), objetivo 180; salidas de MCD: stop 281.6 (soporte/ATR), objetivo 295.7; ampliar IBM 11.6% -> 14.8%; stop 269.2 (soporte/ATR), objetivo 317.2; ampliar DIS 8.1% -> 13.8%; stop 132.6 (soporte/ATR), objetivo 144.2; salidas de LOW: stop 209.7 (soporte/ATR), objetivo 237.8; salidas de COST: stop 986.6 (soporte/ATR), objetivo 1178.
+- **Según la situación:** Leo un régimen favorable al riesgo con el mercado «calma · bajista»: exposición objetivo 80% del capital. Historial en días «calma · alcista»: operó 1 de 2 (resultado medio +0,48 %).
+- **Resultado:** +0,60 % (valor 90.77 USD)
+
+### Inversor tradicional ×2 (escrito por el agente)
+
+- **Qué hizo:** Mantuve la cartera sin cambios.
+- **Por qué:** Ninguna clase de activo salió de su banda ni empezó trimestre: no toqué la cartera. Mis acciones de calidad: XOM, MU, MRK, KO.
+- **Según la situación:** No reacciono a la situación «calma · bajista»: solo rebalanceo cada trimestre o si una clase se desvía de su peso. La mayor desviación hoy es core (-3.1%). Historial en días «calma · alcista»: operó 0 de 2 (resultado medio +0,43 %).
+- **Resultado:** +0,46 % (valor 92.93 USD)
+
+### Combinador de señales (escrito por el agente)
+
+- **Qué hizo:** No hice ninguna operación.
+- **Por qué:** Combino las señales de los demás agentes (predicción del aprendiz, técnico/noticias/tendencia del analista, RSI y medias) con pesos que aprendo de los resultados. Las que más pesan ahora: learner_pred_x_stress +1.90, analyst_trend_x_stress +1.39, analyst_trend -1.09. sin ventaja demostrada todavía (IC +0.057, 3300 ejemplos): efectivo
+- **Según la situación:** Con el mercado «calma · bajista»: cada señal tiene además un peso propio para los regímenes de tensión, así aprendo cuándo conviene cada una. Historial en días «calma · alcista»: operó 0 de 2 (resultado medio +0,00 %).
+- **Resultado:** +0,00 % (valor 100.00 USD)
+
+### Combinador ×2 (escrito por el agente)
+
+- **Qué hizo:** No hice ninguna operación.
+- **Por qué:** Combino las señales de los demás agentes (predicción del aprendiz, técnico/noticias/tendencia del analista, RSI y medias) con pesos que aprendo de los resultados. Las que más pesan ahora: learner_pred_x_stress +1.90, analyst_trend_x_stress +1.39, analyst_trend -1.09. sin ventaja demostrada todavía (IC +0.057, 3300 ejemplos): efectivo
+- **Según la situación:** Con el mercado «calma · bajista»: cada señal tiene además un peso propio para los regímenes de tensión, así aprendo cuándo conviene cada una. Historial en días «calma · alcista»: operó 0 de 2 (resultado medio +0,00 %).
+- **Resultado:** +0,00 % (valor 100.00 USD)
+
+### Meta-agente (Hedge) (escrito por el agente)
+
+- **Qué hizo:** Compré MA; vendí ABBV.
+- **Por qué:** Reparto mi capital entre los agentes con pesos multiplicativos (Hedge): cada día gana peso quien más rinde. Pesos hoy: Combinador de señales 9%, Combinador ×2 9%, Cruce de medias 9%, Aprendiz lineal 9%. Ayer rindió más RSI adaptativo ×2.
+- **Según la situación:** Con el mercado «calma · bajista» no elijo activos: copio la cartera combinada de los agentes, así que me adapto a la situación a través de los que mejor la están leyendo. Historial en días «calma · alcista»: operó 2 de 2 (resultado medio +0,30 %).
+- **Resultado:** +0,39 % (valor 97.54 USD)
+
+**Comparativa.** Mejor: RSI adaptativo ×2 (+1,66 %); peor: Combinador ×2 (+0,00 %).
+
+**Patrones recurrentes**
+
+- Aprendiz lineal: opera en 6 de 61 días; donde más opera es en «tensión · bajista»; le va mejor en «calma · alcista» (+0,00 % de media).
+- RSI adaptativo: opera en 14 de 61 días; donde más opera es en «normal · bajista»; le va mejor en «normal · alcista» (+0,83 % de media).
+- Cruce de medias: opera en 21 de 61 días; donde más opera es en «normal · bajista»; le va mejor en «tensión · alcista» (+0,87 % de media).
+- Buy & hold: opera en 1 de 61 días; donde más opera es en «normal · alcista»; le va mejor en «tensión · alcista» (+3,19 % de media).
+- Analista discrecional: opera en 24 de 61 días; donde más opera es en «solo cripto · tensión · lateral»; le va mejor en «calma · alcista» (+0,62 % de media).
+- Inversor tradicional: opera en 2 de 61 días; donde más opera es en «normal · alcista»; le va mejor en «tensión · alcista» (+3,40 % de media).
+- Aprendiz ×2: opera en 6 de 61 días; donde más opera es en «tensión · bajista»; le va mejor en «normal · lateral» (+0,02 % de media).
+- RSI adaptativo ×2: opera en 12 de 61 días; donde más opera es en «solo cripto · normal · bajista»; le va mejor en «tensión · alcista» (+3,09 % de media).
+- Cruce de medias ×2: opera en 9 de 61 días; donde más opera es en «calma · alcista»; le va mejor en «tensión · alcista» (+1,47 % de media).
+- Analista ×2: opera en 24 de 61 días; donde más opera es en «solo cripto · tensión · lateral»; le va mejor en «calma · alcista» (+0,48 % de media).
+- Inversor tradicional ×2: opera en 3 de 61 días; donde más opera es en «normal · bajista»; le va mejor en «tensión · alcista» (+3,54 % de media).
+- Combinador de señales: opera en 0 de 61 días; donde más opera es en «calma · alcista»; le va mejor en «calma · alcista» (+0,00 % de media).
+- Combinador ×2: opera en 0 de 61 días; donde más opera es en «calma · alcista»; le va mejor en «calma · alcista» (+0,00 % de media).
+- Meta-agente (Hedge): opera en 21 de 61 días; donde más opera es en «calma · alcista»; le va mejor en «tensión · alcista» (+2,59 % de media).
+
 
 ## 2026-12-23 · Miércoles: calma · alcista
 
