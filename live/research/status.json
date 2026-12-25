@@ -1,7 +1,9 @@
 {
- "started_at": "2026-12-25T15:40:39.678194+00:00",
+ "started_at": "2026-12-25T16:20:51.626518+00:00",
  "errors": {
-  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/"
+  "calendar:forexfactory": "https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429 for https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/",
+  "news:google:jobs": "https://news.google.com/rss/search?q=%22jobs+report%22+OR+payrolls+OR+unemployment+rate+OR+%22jobless+claims%22+when%3A2d&hl=en-US&gl=US&ceid=US:en: HTTP 429 for https://news.google.com/rss/search?q=%"
  },
  "llm": "local",
  "engines": [
@@ -15,13 +17,13 @@
   "researched_at": null
  },
  "news_engines": {
-  "local": 40
+  "local": 42
  },
  "news": {
-  "fetched": 1846,
-  "new": 15,
-  "stored": 8560,
-  "triaged": 15,
+  "fetched": 1744,
+  "new": 17,
+  "stored": 8474,
+  "triaged": 17,
   "deep_analyses": 25,
   "untriaged_backlog": 0
  },
@@ -32,7 +34,7 @@
   "by_model": {},
   "cost_usd_estimate": 0.0
  },
- "duration_s": 60.4,
+ "duration_s": 52.6,
  "llm_usage_total": {
   "by_model": {},
   "cost_usd_estimate": 0.0

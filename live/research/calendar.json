@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T15:40:39.678194+00:00",
+ "generated_at": "2026-12-25T16:20:51.626518+00:00",
  "window": [
   "2026-12-18",
   "2027-01-24"
@@ -1004,9 +1004,10 @@
  ],
  "sources": {
   "fomc": "federalreserve.gov",
-  "forexfactory": "6 events this week",
   "companies": "27 earnings/dividend events"
  },
- "errors": {},
+ "errors": {
+  "forexfactory": "https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429 for https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+ },
  "researched_at": null
 }
