@@ -1,9 +1,7 @@
 {
- "started_at": "2026-12-26T09:20:51.429968+00:00",
+ "started_at": "2026-12-26T10:20:49.592927+00:00",
  "errors": {
-  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/",
-  "news:google:inflation": "https://news.google.com/rss/search?q=CPI+OR+PCE+OR+inflation+report+United+States+when%3A2d&hl=en-US&gl=US&ceid=US:en: HTTP 429 for https://news.google.com/rss/search?q=CPI+OR+PCE+OR+inflation+report+",
-  "news:google:trade": "https://news.google.com/rss/search?q=tariffs+OR+%22trade+war%22+OR+sanctions+markets+when%3A2d&hl=en-US&gl=US&ceid=US:en: HTTP 429 for https://news.google.com/rss/search?q=tariffs+OR+%22trade+war%22+O"
+  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/"
  },
  "llm": "local",
  "engines": [
@@ -17,14 +15,14 @@
   "researched_at": null
  },
  "news_engines": {
-  "local": 26
+  "local": 60
  },
  "news": {
-  "fetched": 1512,
-  "new": 17,
-  "stored": 7983,
-  "triaged": 17,
-  "deep_analyses": 9,
+  "fetched": 1591,
+  "new": 40,
+  "stored": 7996,
+  "triaged": 40,
+  "deep_analyses": 20,
   "untriaged_backlog": 0
  },
  "technicals": {
@@ -34,7 +32,7 @@
   "by_model": {},
   "cost_usd_estimate": 0.0
  },
- "duration_s": 54.4,
+ "duration_s": 43.0,
  "llm_usage_total": {
   "by_model": {},
   "cost_usd_estimate": 0.0
