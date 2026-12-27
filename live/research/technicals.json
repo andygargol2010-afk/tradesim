@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T23:20:38.929297+00:00",
+ "generated_at": "2026-12-27T00:21:26.260484+00:00",
  "symbols": {
   "SPY": {
    "symbol": "SPY",
@@ -915,9 +915,9 @@
    ],
    "resistance": [
     {
-     "price": 77.301,
-     "touches": 11,
-     "bars_since_touch": 67
+     "price": 77.314,
+     "touches": 10,
+     "bars_since_touch": 80
     },
     {
      "price": 77.933,
@@ -994,8 +994,8 @@
      "bars_since_touch": 9
     },
     {
-     "price": 107.03,
-     "touches": 13,
+     "price": 107.06,
+     "touches": 12,
      "bars_since_touch": 85
     }
    ],
@@ -2131,8 +2131,8 @@
      "bars_since_touch": 17
     },
     {
-     "price": 309.49,
-     "touches": 6,
+     "price": 309.23,
+     "touches": 5,
      "bars_since_touch": 28
     },
     {
@@ -6862,50 +6862,50 @@
   },
   "BTC-USD": {
    "symbol": "BTC-USD",
-   "as_of": "2026-12-25T00:00:00+00:00",
-   "close": 49873.0,
-   "score": 0.074,
+   "as_of": "2026-12-26T00:00:00+00:00",
+   "close": 49304.0,
+   "score": 0.102,
    "trend": {
     "direction": "bearish",
-    "change_pct": -48.55,
-    "r2": 0.905,
-    "quality": 0.905,
+    "change_pct": -47.81,
+    "r2": 0.892,
+    "quality": 0.892,
     "ma_alignment": "below SMA200"
    },
    "support": [
     {
      "price": 41619.0,
      "touches": 2,
-     "bars_since_touch": 9
+     "bars_since_touch": 10
     }
    ],
    "resistance": [
     {
      "price": 51134.0,
      "touches": 1,
-     "bars_since_touch": 16
+     "bars_since_touch": 17
     },
     {
      "price": 55106.0,
      "touches": 1,
-     "bars_since_touch": 34
+     "bars_since_touch": 35
     },
     {
      "price": 58264.0,
      "touches": 3,
-     "bars_since_touch": 177
+     "bars_since_touch": 178
     }
    ],
    "indicators": {
-    "rsi_14": 49.2,
-    "atr_pct": 5.73,
-    "sma_20": 46869.0,
-    "sma_50": 56607.0,
-    "sma_200": 68444.0,
-    "dist_sma200_pct": -27.13,
+    "rsi_14": 47.7,
+    "atr_pct": 5.59,
+    "sma_20": 47014.0,
+    "sma_50": 56078.0,
+    "sma_200": 68382.0,
+    "dist_sma200_pct": -27.9,
     "high_52w": 87397.0,
     "low_52w": 40788.0,
-    "volume_ratio_20": 0.53
+    "volume_ratio_20": 0.35
    },
    "patterns": [
     {
@@ -6913,7 +6913,7 @@
      "kind": "chart",
      "direction": "bullish",
      "strength": 0.4,
-     "bars_ago": 9,
+     "bars_ago": 10,
      "status": "forming",
      "levels": {
       "neckline": 51134.0,
@@ -6926,75 +6926,65 @@
      "name": "bullish_engulfing",
      "kind": "candlestick",
      "direction": "bullish",
-     "strength": 0.375,
-     "bars_ago": 1,
-     "status": "confirmed",
-     "levels": {},
-     "note": "bullish body engulfs the previous bearish body"
-    },
-    {
-     "name": "bearish_harami",
-     "kind": "candlestick",
-     "direction": "bearish",
-     "strength": 0.175,
+     "strength": 0.25,
      "bars_ago": 2,
      "status": "confirmed",
      "levels": {},
-     "note": "small bearish body inside a large bullish one"
+     "note": "bullish body engulfs the previous bearish body"
     }
    ]
   },
   "ETH-USD": {
    "symbol": "ETH-USD",
-   "as_of": "2026-12-25T00:00:00+00:00",
-   "close": 1588.1,
-   "score": 0.068,
+   "as_of": "2026-12-26T00:00:00+00:00",
+   "close": 1578.1,
+   "score": 0.172,
    "trend": {
     "direction": "bearish",
-    "change_pct": -41.52,
-    "r2": 0.829,
-    "quality": 0.829,
+    "change_pct": -40.32,
+    "r2": 0.804,
+    "quality": 0.804,
     "ma_alignment": "below SMA200"
    },
    "support": [
     {
      "price": 1536.0,
      "touches": 5,
-     "bars_since_touch": 6
+     "bars_since_touch": 7
     },
     {
      "price": 1271.7,
      "touches": 2,
-     "bars_since_touch": 9
+     "bars_since_touch": 10
     }
    ],
    "resistance": [
     {
      "price": 1732.8,
      "touches": 3,
-     "bars_since_touch": 40
+     "bars_since_touch": 41
     },
     {
      "price": 1839.1,
      "touches": 5,
-     "bars_since_touch": 32
+     "bars_since_touch": 33
     },
     {
      "price": 1968.1,
      "touches": 4,
-     "bars_since_touch": 140
+     "bars_since_touch": 141
     }
    ],
    "indicators": {
-    "rsi_14": 53.3,
-    "atr_pct": 6.12,
-    "sma_20": 1475.6,
-    "sma_50": 1662.8,
-    "sma_200": 2035.2,
-    "dist_sma200_pct": -21.97,
+    "rsi_14": 52.3,
+    "atr_pct": 5.91,
+    "sma_20": 1483.0,
+    "sma_50": 1649.6,
+    "sma_200": 2034.9,
+    "dist_sma200_pct": -22.45,
     "high_52w": 2807.1,
     "low_52w": 1240.8,
-    "volume_ratio_20": 0.52
+    "volume_ratio_20": 0.31
    },
    "patterns": [
     {
@@ -7002,7 +6992,7 @@
      "kind": "chart",
      "direction": "bullish",
      "strength": 0.75,
-     "bars_ago": 9,
+     "bars_ago": 10,
      "status": "confirmed",
      "levels": {
       "neckline": 1541.2,
@@ -7010,88 +7000,73 @@
       "invalidation": 1240.8
      },
      "note": "two troughs 11 bars apart; neckline broken"
-    },
-    {
-     "name": "hanging_man",
-     "kind": "candlestick",
-     "direction": "bearish",
-     "strength": 0.2,
-     "bars_ago": 2,
-     "status": "confirmed",
-     "levels": {},
-     "note": "hammer shape after a rally: selling appeared intraday"
-    },
-    {
-     "name": "inside_bar",
-     "kind": "candlestick",
-     "direction": "neutral",
-     "strength": 0.1,
-     "bars_ago": 2,
-     "status": "confirmed",
-     "levels": {},
-     "note": "range inside the previous bar: compression before a move"
     }
    ]
   },
   "SOL-USD": {
    "symbol": "SOL-USD",
-   "as_of": "2026-12-25T00:00:00+00:00",
-   "close": 61.33,
-   "score": 0.079,
+   "as_of": "2026-12-26T00:00:00+00:00",
+   "close": 59.92,
+   "score": -0.191,
    "trend": {
     "direction": "bearish",
-    "change_pct": -44.63,
-    "r2": 0.885,
-    "quality": 0.885,
+    "change_pct": -43.59,
+    "r2": 0.873,
+    "quality": 0.873,
     "ma_alignment": "below SMA200"
    },
    "support": [
     {
-     "price": 60.11,
-     "touches": 1,
-     "bars_since_touch": 202
-    },
-    {
      "price": 52.485,
      "touches": 2,
-     "bars_since_touch": 9
+     "bars_since_touch": 10
     }
    ],
    "resistance": [
     {
      "price": 64.0,
      "touches": 3,
-     "bars_since_touch": 16
+     "bars_since_touch": 17
     },
     {
      "price": 68.58,
      "touches": 3,
-     "bars_since_touch": 40
+     "bars_since_touch": 41
     },
     {
      "price": 74.508,
      "touches": 5,
-     "bars_since_touch": 24
+     "bars_since_touch": 25
     }
    ],
    "indicators": {
-    "rsi_14": 48.3,
-    "atr_pct": 6.24,
-    "sma_20": 58.512,
-    "sma_50": 67.783,
-    "sma_200": 84.956,
-    "dist_sma200_pct": -27.81,
+    "rsi_14": 45.3,
+    "atr_pct": 6.16,
+    "sma_20": 58.451,
+    "sma_50": 67.181,
+    "sma_200": 84.931,
+    "dist_sma200_pct": -29.45,
     "high_52w": 124.93,
     "low_52w": 52.1,
-    "volume_ratio_20": 0.42
+    "volume_ratio_20": 0.27
    },
    "patterns": [
+    {
+     "name": "evening_star",
+     "kind": "candlestick",
+     "direction": "bearish",
+     "strength": 0.6,
+     "bars_ago": 0,
+     "status": "confirmed",
+     "levels": {},
+     "note": "large bullish bar, small pause, strong bearish bar"
+    },
     {
      "name": "double_bottom",
      "kind": "chart",
      "direction": "bullish",
      "strength": 0.4,
-     "bars_ago": 9,
+     "bars_ago": 10,
      "status": "forming",
      "levels": {
       "neckline": 69.76,
@@ -7104,8 +7079,8 @@
      "name": "bullish_engulfing",
      "kind": "candlestick",
      "direction": "bullish",
-     "strength": 0.375,
-     "bars_ago": 1,
+     "strength": 0.25,
+     "bars_ago": 2,
      "status": "confirmed",
      "levels": {},
      "note": "bullish body engulfs the previous bearish body"
@@ -7114,157 +7089,156 @@
      "name": "doji",
      "kind": "candlestick",
      "direction": "neutral",
-     "strength": 0.3,
-     "bars_ago": 0,
+     "strength": 0.225,
+     "bars_ago": 1,
      "status": "confirmed",
      "levels": {},
      "note": "open ~ close: indecision"
-    },
-    {
-     "name": "bearish_harami",
-     "kind": "candlestick",
-     "direction": "bearish",
-     "strength": 0.175,
-     "bars_ago": 2,
-     "status": "confirmed",
-     "levels": {},
-     "note": "small bearish body inside a large bullish one"
     }
    ]
   },
   "XRP-USD": {
    "symbol": "XRP-USD",
-   "as_of": "2026-12-25T00:00:00+00:00",
-   "close": 0.8185,
-   "score": -0.216,
+   "as_of": "2026-12-26T00:00:00+00:00",
+   "close": 0.804,
+   "score": -0.09,
    "trend": {
     "direction": "bearish",
-    "change_pct": -43.94,
-    "r2": 0.877,
-    "quality": 0.877,
+    "change_pct": -42.79,
+    "r2": 0.862,
+    "quality": 0.862,
     "ma_alignment": "below SMA200"
    },
    "support": [
     {
-     "price": 0.7143,
-     "touches": 1,
-     "bars_since_touch": 9
+     "price": 0.7244,
+     "touches": 2,
+     "bars_since_touch": 4
     },
     {
      "price": 0.65,
      "touches": 1,
-     "bars_since_touch": 21
+     "bars_since_touch": 22
     }
    ],
    "resistance": [
     {
+     "price": 0.81815,
+     "touches": 2,
+     "bars_since_touch": 7
+    },
+    {
      "price": 0.8756,
      "touches": 2,
-     "bars_since_touch": 34
+     "bars_since_touch": 35
     },
     {
      "price": 1.0266,
      "touches": 7,
-     "bars_since_touch": 32
-    },
-    {
-     "price": 1.0684,
-     "touches": 1,
-     "bars_since_touch": 170
+     "bars_since_touch": 33
     }
    ],
    "indicators": {
-    "rsi_14": 49.8,
-    "atr_pct": 5.49,
-    "sma_20": 0.77671,
-    "sma_50": 0.88922,
-    "sma_200": 1.1551,
-    "dist_sma200_pct": -29.14,
+    "rsi_14": 47.2,
+    "atr_pct": 5.4,
+    "sma_20": 0.77844,
+    "sma_50": 0.88175,
+    "sma_200": 1.1534,
+    "dist_sma200_pct": -30.3,
     "high_52w": 1.6996,
     "low_52w": 0.65,
-    "volume_ratio_20": 0.61
+    "volume_ratio_20": 0.4
    },
    "patterns": [
     {
      "name": "bullish_engulfing",
      "kind": "candlestick",
      "direction": "bullish",
-     "strength": 0.375,
-     "bars_ago": 1,
+     "strength": 0.25,
+     "bars_ago": 2,
      "status": "confirmed",
      "levels": {},
      "note": "bullish body engulfs the previous bearish body"
-    },
-    {
-     "name": "hanging_man",
-     "kind": "candlestick",
-     "direction": "bearish",
-     "strength": 0.2,
-     "bars_ago": 2,
-     "status": "confirmed",
-     "levels": {},
-     "note": "hammer shape after a rally: selling appeared intraday"
-    },
-    {
-     "name": "bearish_harami",
-     "kind": "candlestick",
-     "direction": "bearish",
-     "strength": 0.175,
-     "bars_ago": 2,
-     "status": "confirmed",
-     "levels": {},
-     "note": "small bearish body inside a large bullish one"
     }
    ]
   },
   "ADA-USD": {
    "symbol": "ADA-USD",
-   "as_of": "2026-12-25T00:00:00+00:00",
-   "close": 0.13066,
-   "score": -0.318,
+   "as_of": "2026-12-26T00:00:00+00:00",
+   "close": 0.12692,
+   "score": -0.305,
    "trend": {
     "direction": "bearish",
-    "change_pct": -40.11,
-    "r2": 0.868,
-    "quality": 0.868,
+    "change_pct": -39.13,
+    "r2": 0.858,
+    "quality": 0.858,
     "ma_alignment": "below SMA200"
    },
    "support": [
     {
+     "price": 0.12168,
+     "touches": 1,
+     "bars_since_touch": 4
+    },
+    {
      "price": 0.11326,
      "touches": 2,
-     "bars_since_touch": 11
+     "bars_since_touch": 12
     }
    ],
    "resistance": [
     {
      "price": 0.13521,
      "touches": 4,
-     "bars_since_touch": 6
+     "bars_since_touch": 7
     },
     {
      "price": 0.14548,
      "touches": 2,
-     "bars_since_touch": 40
+     "bars_since_touch": 41
     },
     {
      "price": 0.15498,
      "touches": 3,
-     "bars_since_touch": 32
+     "bars_since_touch": 33
     }
    ],
    "indicators": {
-    "rsi_14": 47.0,
-    "atr_pct": 6.25,
-    "sma_20": 0.12698,
-    "sma_50": 0.14284,
-    "sma_200": 0.18329,
-    "dist_sma200_pct": -28.71,
+    "rsi_14": 43.3,
+    "atr_pct": 6.28,
+    "sma_20": 0.12688,
+    "sma_50": 0.1417,
+    "sma_200": 0.1831,
+    "dist_sma200_pct": -30.68,
     "high_52w": 0.2886,
     "low_52w": 0.11014,
-    "volume_ratio_20": 0.93
+    "volume_ratio_20": 0.68
    },
    "patterns": [
+    {
+     "name": "evening_star",
+     "kind": "candlestick",
+     "direction": "bearish",
+     "strength": 0.6,
+     "bars_ago": 0,
+     "status": "confirmed",
+     "levels": {},
+     "note": "large bullish bar, small pause, strong bearish bar"
+    },
+    {
+     "name": "double_bottom",
+     "kind": "chart",
+     "direction": "bullish",
+     "strength": 0.4,
+     "bars_ago": 4,
+     "status": "forming",
+     "levels": {
+      "neckline": 0.13608,
+      "target": 0.15578,
+      "invalidation": 0.11638
+     },
+     "note": "two troughs 8 bars apart; waiting for a close beyond the neckline"
+    },
     {
      "name": "bollinger_squeeze",
      "kind": "indicator",
@@ -7279,38 +7253,18 @@
      "name": "doji",
      "kind": "candlestick",
      "direction": "neutral",
-     "strength": 0.3,
-     "bars_ago": 0,
+     "strength": 0.225,
+     "bars_ago": 1,
      "status": "confirmed",
      "levels": {},
      "note": "open ~ close: indecision"
     },
     {
-     "name": "dark_cloud_cover",
-     "kind": "candlestick",
-     "direction": "bearish",
-     "strength": 0.225,
-     "bars_ago": 2,
-     "status": "confirmed",
-     "levels": {},
-     "note": "closes below the midpoint of the prior bullish body"
-    },
-    {
      "name": "inside_bar",
      "kind": "candlestick",
      "direction": "neutral",
-     "strength": 0.2,
-     "bars_ago": 0,
-     "status": "confirmed",
-     "levels": {},
-     "note": "range inside the previous bar: compression before a move"
-    },
-    {
-     "name": "inside_bar",
-     "kind": "candlestick",
-     "direction": "neutral",
-     "strength": 0.1,
-     "bars_ago": 2,
+     "strength": 0.15,
+     "bars_ago": 1,
      "status": "confirmed",
      "levels": {},
      "note": "range inside the previous bar: compression before a move"
@@ -7319,72 +7273,68 @@
   },
   "DOGE-USD": {
    "symbol": "DOGE-USD",
-   "as_of": "2026-12-25T00:00:00+00:00",
-   "close": 0.05024,
-   "score": -0.101,
+   "as_of": "2026-12-26T00:00:00+00:00",
+   "close": 0.04886,
+   "score": -0.509,
    "trend": {
     "direction": "bearish",
-    "change_pct": -42.4,
-    "r2": 0.856,
-    "quality": 0.856,
+    "change_pct": -41.47,
+    "r2": 0.843,
+    "quality": 0.843,
     "ma_alignment": "below SMA200"
    },
    "support": [
     {
      "price": 0.04204,
      "touches": 2,
-     "bars_since_touch": 9
+     "bars_since_touch": 10
     }
    ],
    "resistance": [
     {
-     "price": 0.050885,
-     "touches": 2,
-     "bars_since_touch": 16
+     "price": 0.051433,
+     "touches": 3,
+     "bars_since_touch": 4
     },
     {
      "price": 0.05539,
      "touches": 1,
-     "bars_since_touch": 41
+     "bars_since_touch": 42
     },
     {
      "price": 0.06047,
      "touches": 2,
-     "bars_since_touch": 24
+     "bars_since_touch": 25
     }
    ],
    "indicators": {
-    "rsi_14": 48.6,
-    "atr_pct": 6.37,
-    "sma_20": 0.048023,
-    "sma_50": 0.054929,
-    "sma_200": 0.073991,
-    "dist_sma200_pct": -32.1,
+    "rsi_14": 45.4,
+    "atr_pct": 6.34,
+    "sma_20": 0.048014,
+    "sma_50": 0.05446,
+    "sma_200": 0.073811,
+    "dist_sma200_pct": -33.8,
     "high_52w": 0.1186,
     "low_52w": 0.04153,
-    "volume_ratio_20": 0.39
+    "volume_ratio_20": 0.46
    },
    "patterns": [
     {
-     "name": "double_bottom",
-     "kind": "chart",
-     "direction": "bullish",
-     "strength": 0.4,
-     "bars_ago": 9,
-     "status": "forming",
-     "levels": {
-      "neckline": 0.05104,
-      "target": 0.06055,
-      "invalidation": 0.04153
-     },
-     "note": "two troughs 11 bars apart; waiting for a close beyond the neckline"
+     "name": "bearish_engulfing",
+     "kind": "candlestick",
+     "direction": "bearish",
+     "strength": 0.7,
+     "bars_ago": 0,
+     "status": "confirmed",
+     "levels": {},
+     "note": "bearish body engulfs the previous bullish body"
     },
     {
      "name": "doji",
      "kind": "candlestick",
      "direction": "neutral",
-     "strength": 0.3,
-     "bars_ago": 0,
+     "strength": 0.225,
+     "bars_ago": 1,
      "status": "confirmed",
      "levels": {},
      "note": "open ~ close: indecision"
@@ -7393,142 +7343,103 @@
      "name": "inside_bar",
      "kind": "candlestick",
      "direction": "neutral",
-     "strength": 0.2,
-     "bars_ago": 0,
+     "strength": 0.15,
+     "bars_ago": 1,
      "status": "confirmed",
      "levels": {},
      "note": "range inside the previous bar: compression before a move"
-    },
-    {
-     "name": "bearish_harami",
-     "kind": "candlestick",
-     "direction": "bearish",
-     "strength": 0.175,
-     "bars_ago": 2,
-     "status": "confirmed",
-     "levels": {},
-     "note": "small bearish body inside a large bullish one"
     }
    ]
   },
   "LINK-USD": {
    "symbol": "LINK-USD",
-   "as_of": "2026-12-25T00:00:00+00:00",
-   "close": 7.949,
-   "score": 0.512,
+   "as_of": "2026-12-26T00:00:00+00:00",
+   "close": 7.815,
+   "score": 0.217,
    "trend": {
     "direction": "bearish",
-    "change_pct": -38.99,
-    "r2": 0.836,
-    "quality": 0.836,
+    "change_pct": -38.13,
+    "r2": 0.82,
+    "quality": 0.82,
     "ma_alignment": "below SMA200"
    },
    "support": [
     {
+     "price": 7.517,
+     "touches": 1,
+     "bars_since_touch": 171
+    },
+    {
      "price": 6.9268,
      "touches": 5,
-     "bars_since_touch": 9
+     "bars_since_touch": 10
     }
    ],
    "resistance": [
     {
+     "price": 8.0542,
+     "touches": 5,
+     "bars_since_touch": 4
+    },
+    {
      "price": 8.7749,
      "touches": 7,
-     "bars_since_touch": 41
+     "bars_since_touch": 42
     },
     {
      "price": 9.5357,
      "touches": 3,
-     "bars_since_touch": 28
-    },
-    {
-     "price": 10.136,
-     "touches": 2,
-     "bars_since_touch": 56
+     "bars_since_touch": 29
     }
    ],
    "indicators": {
-    "rsi_14": 50.2,
-    "atr_pct": 5.88,
-    "sma_20": 7.4724,
-    "sma_50": 8.5452,
-    "sma_200": 9.8641,
-    "dist_sma200_pct": -19.41,
+    "rsi_14": 47.7,
+    "atr_pct": 5.79,
+    "sma_20": 7.4858,
+    "sma_50": 8.4846,
+    "sma_200": 9.864,
+    "dist_sma200_pct": -20.77,
     "high_52w": 15.769,
     "low_52w": 6.704,
-    "volume_ratio_20": 0.42
+    "volume_ratio_20": 0.26
    },
    "patterns": [
-    {
-     "name": "double_bottom",
-     "kind": "chart",
-     "direction": "bullish",
-     "strength": 0.75,
-     "bars_ago": 9,
-     "status": "confirmed",
-     "levels": {
-      "neckline": 7.9,
-      "target": 9.096,
-      "invalidation": 6.704
-     },
-     "note": "two troughs 11 bars apart; neckline broken"
-    },
-    {
-     "name": "bullish_engulfing",
-     "kind": "candlestick",
-     "direction": "bullish",
-     "strength": 0.525,
-     "bars_ago": 1,
-     "status": "confirmed",
-     "levels": {},
-     "note": "bullish body engulfs the previous bearish body"
-    },
     {
      "name": "bullish_rsi_divergence",
      "kind": "indicator",
      "direction": "bullish",
      "strength": 0.5,
-     "bars_ago": 9,
+     "bars_ago": 10,
      "status": "confirmed",
      "levels": {},
      "note": "lower low in price, higher low in RSI: selling momentum fading"
     },
     {
+     "name": "bullish_engulfing",
+     "kind": "candlestick",
+     "direction": "bullish",
+     "strength": 0.35,
+     "bars_ago": 2,
+     "status": "confirmed",
+     "levels": {},
+     "note": "bullish body engulfs the previous bearish body"
+    },
+    {
      "name": "doji",
      "kind": "candlestick",
      "direction": "neutral",
-     "strength": 0.3,
-     "bars_ago": 0,
+     "strength": 0.225,
+     "bars_ago": 1,
      "status": "confirmed",
      "levels": {},
      "note": "open ~ close: indecision"
     },
     {
-     "name": "dark_cloud_cover",
-     "kind": "candlestick",
-     "direction": "bearish",
-     "strength": 0.225,
-     "bars_ago": 2,
-     "status": "confirmed",
-     "levels": {},
-     "note": "closes below the midpoint of the prior bullish body"
-    },
-    {
      "name": "inside_bar",
      "kind": "candlestick",
      "direction": "neutral",
-     "strength": 0.2,
-     "bars_ago": 0,
-     "status": "confirmed",
-     "levels": {},
-     "note": "range inside the previous bar: compression before a move"
-    },
-    {
-     "name": "inside_bar",
-     "kind": "candlestick",
-     "direction": "neutral",
-     "strength": 0.1,
-     "bars_ago": 2,
+     "strength": 0.15,
+     "bars_ago": 1,
      "status": "confirmed",
      "levels": {},
      "note": "range inside the previous bar: compression before a move"
@@ -7537,68 +7448,78 @@
   },
   "LTC-USD": {
    "symbol": "LTC-USD",
-   "as_of": "2026-12-25T00:00:00+00:00",
-   "close": 42.241,
-   "score": 0.039,
+   "as_of": "2026-12-26T00:00:00+00:00",
+   "close": 42.18,
+   "score": -0.014,
    "trend": {
     "direction": "bearish",
-    "change_pct": -31.49,
-    "r2": 0.592,
-    "quality": 0.592,
+    "change_pct": -30.03,
+    "r2": 0.557,
+    "quality": 0.557,
     "ma_alignment": "below SMA200"
    },
    "support": [
     {
-     "price": 40.795,
-     "touches": 2,
-     "bars_since_touch": 177
+     "price": 40.267,
+     "touches": 3,
+     "bars_since_touch": 178
     },
     {
-     "price": 38.305,
-     "touches": 2,
-     "bars_since_touch": 34
+     "price": 37.4,
+     "touches": 1,
+     "bars_since_touch": 35
     },
     {
      "price": 31.11,
      "touches": 1,
-     "bars_since_touch": 20
+     "bars_since_touch": 21
     }
    ],
    "resistance": [
     {
      "price": 43.376,
      "touches": 6,
-     "bars_since_touch": 5
+     "bars_since_touch": 6
     },
     {
      "price": 46.8,
      "touches": 8,
-     "bars_since_touch": 27
+     "bars_since_touch": 28
     },
     {
      "price": 51.481,
      "touches": 4,
-     "bars_since_touch": 56
+     "bars_since_touch": 57
     }
    ],
    "indicators": {
-    "rsi_14": 53.0,
-    "atr_pct": 5.56,
-    "sma_20": 39.843,
-    "sma_50": 42.505,
-    "sma_200": 49.36,
-    "dist_sma200_pct": -14.42,
+    "rsi_14": 52.7,
+    "atr_pct": 5.33,
+    "sma_20": 40.216,
+    "sma_50": 42.297,
+    "sma_200": 49.356,
+    "dist_sma200_pct": -14.54,
     "high_52w": 80.25,
     "low_52w": 31.11,
-    "volume_ratio_20": 0.56
+    "volume_ratio_20": 0.45
    },
    "patterns": [
+    {
+     "name": "doji",
+     "kind": "candlestick",
+     "direction": "neutral",
+     "strength": 0.3,
+     "bars_ago": 0,
+     "status": "confirmed",
+     "levels": {},
+     "note": "open ~ close: indecision"
+    },
     {
      "name": "bullish_engulfing",
      "kind": "candlestick",
      "direction": "bullish",
-     "strength": 0.375,
-     "bars_ago": 1,
+     "strength": 0.25,
+     "bars_ago": 2,
      "status": "confirmed",
      "levels": {},
      "note": "bullish body engulfs the previous bearish body"
@@ -7607,8 +7528,8 @@
      "name": "inside_bar",
      "kind": "candlestick",
      "direction": "neutral",
-     "strength": 0.15,
-     "bars_ago": 1,
+     "strength": 0.2,
+     "bars_ago": 0,
      "status": "confirmed",
      "levels": {},
      "note": "range inside the previous bar: compression before a move"
@@ -7627,55 +7548,55 @@
   },
   "AVAX-USD": {
    "symbol": "AVAX-USD",
-   "as_of": "2026-12-25T00:00:00+00:00",
-   "close": 5.932,
-   "score": -0.21,
+   "as_of": "2026-12-26T00:00:00+00:00",
+   "close": 5.756,
+   "score": -0.207,
    "trend": {
     "direction": "bearish",
-    "change_pct": -39.97,
-    "r2": 0.851,
-    "quality": 0.851,
-    "ma_alignment": "below SMA200"
+    "change_pct": -39.27,
+    "r2": 0.841,
+    "quality": 0.841,
+    "ma_alignment": "bearish stack (price < SMA20 < SMA50 < SMA200)"
    },
    "support": [
     {
-     "price": 5.546,
-     "touches": 2,
-     "bars_since_touch": 10
+     "price": 5.542,
+     "touches": 3,
+     "bars_since_touch": 4
     },
     {
      "price": 4.961,
      "touches": 1,
-     "bars_since_touch": 21
+     "bars_since_touch": 22
     }
    ],
    "resistance": [
     {
      "price": 6.1054,
      "touches": 9,
-     "bars_since_touch": 6
+     "bars_since_touch": 7
     },
     {
      "price": 7.0164,
      "touches": 8,
-     "bars_since_touch": 32
+     "bars_since_touch": 33
     },
     {
      "price": 7.8765,
      "touches": 2,
-     "bars_since_touch": 47
+     "bars_since_touch": 48
     }
    ],
    "indicators": {
-    "rsi_14": 46.6,
-    "atr_pct": 5.7,
-    "sma_20": 5.7758,
-    "sma_50": 6.5426,
-    "sma_200": 7.5074,
-    "dist_sma200_pct": -20.98,
+    "rsi_14": 42.5,
+    "atr_pct": 5.78,
+    "sma_20": 5.7802,
+    "sma_50": 6.4911,
+    "sma_200": 7.503,
+    "dist_sma200_pct": -23.28,
     "high_52w": 12.002,
     "low_52w": 4.961,
-    "volume_ratio_20": 0.55
+    "volume_ratio_20": 0.67
    },
    "patterns": [
     {
@@ -7692,28 +7613,8 @@
      "name": "inside_bar",
      "kind": "candlestick",
      "direction": "neutral",
-     "strength": 0.2,
-     "bars_ago": 0,
-     "status": "confirmed",
-     "levels": {},
-     "note": "range inside the previous bar: compression before a move"
-    },
-    {
-     "name": "doji",
-     "kind": "candlestick",
-     "direction": "neutral",
      "strength": 0.15,
-     "bars_ago": 2,
-     "status": "confirmed",
-     "levels": {},
-     "note": "open ~ close: indecision"
-    },
-    {
-     "name": "inside_bar",
-     "kind": "candlestick",
-     "direction": "neutral",
-     "strength": 0.1,
-     "bars_ago": 2,
+     "bars_ago": 1,
      "status": "confirmed",
      "levels": {},
      "note": "range inside the previous bar: compression before a move"
@@ -7722,63 +7623,63 @@
   },
   "DOT-USD": {
    "symbol": "DOT-USD",
-   "as_of": "2026-12-25T00:00:00+00:00",
-   "close": 0.561,
-   "score": 0.132,
+   "as_of": "2026-12-26T00:00:00+00:00",
+   "close": 0.5409,
+   "score": 0.047,
    "trend": {
     "direction": "bearish",
-    "change_pct": -49.1,
-    "r2": 0.869,
-    "quality": 0.869,
-    "ma_alignment": "below SMA200"
+    "change_pct": -48.31,
+    "r2": 0.86,
+    "quality": 0.86,
+    "ma_alignment": "bearish stack (price < SMA20 < SMA50 < SMA200)"
    },
    "support": [
     {
-     "price": 0.5185,
-     "touches": 1,
-     "bars_since_touch": 9
+     "price": 0.5187,
+     "touches": 2,
+     "bars_since_touch": 4
     },
     {
      "price": 0.4601,
      "touches": 1,
-     "bars_since_touch": 20
+     "bars_since_touch": 21
     }
    ],
    "resistance": [
     {
      "price": 0.61115,
      "touches": 2,
-     "bars_since_touch": 5
+     "bars_since_touch": 6
     },
     {
      "price": 0.6815,
      "touches": 1,
-     "bars_since_touch": 40
+     "bars_since_touch": 41
     },
     {
      "price": 0.7334,
      "touches": 2,
-     "bars_since_touch": 129
+     "bars_since_touch": 130
     }
    ],
    "indicators": {
-    "rsi_14": 42.1,
-    "atr_pct": 7.02,
-    "sma_20": 0.55072,
-    "sma_50": 0.64884,
-    "sma_200": 0.87945,
-    "dist_sma200_pct": -36.21,
+    "rsi_14": 37.8,
+    "atr_pct": 7.17,
+    "sma_20": 0.55165,
+    "sma_50": 0.64141,
+    "sma_200": 0.87738,
+    "dist_sma200_pct": -38.35,
     "high_52w": 1.437,
     "low_52w": 0.4601,
-    "volume_ratio_20": 0.45
+    "volume_ratio_20": 0.5
    },
    "patterns": [
     {
      "name": "bullish_engulfing",
      "kind": "candlestick",
      "direction": "bullish",
-     "strength": 0.7,
-     "bars_ago": 0,
+     "strength": 0.525,
+     "bars_ago": 1,
      "status": "confirmed",
      "levels": {},
      "note": "bullish body engulfs the previous bearish body"
@@ -7792,16 +7693,6 @@
      "status": "confirmed",
      "levels": {},
      "note": "Bollinger bands at their narrowest in 6 months: a large move often follows"
-    },
-    {
-     "name": "doji",
-     "kind": "candlestick",
-     "direction": "neutral",
-     "strength": 0.3,
-     "bars_ago": 0,
-     "status": "confirmed",
-     "levels": {},
-     "note": "open ~ close: indecision"
     },
     {
      "name": "doji",
@@ -7822,70 +7713,60 @@
      "status": "confirmed",
      "levels": {},
      "note": "open ~ close: indecision"
-    },
-    {
-     "name": "inside_bar",
-     "kind": "candlestick",
-     "direction": "neutral",
-     "strength": 0.1,
-     "bars_ago": 2,
-     "status": "confirmed",
-     "levels": {},
-     "note": "range inside the previous bar: compression before a move"
     }
    ]
   },
   "BCH-USD": {
    "symbol": "BCH-USD",
-   "as_of": "2026-12-25T00:00:00+00:00",
-   "close": 187.58,
-   "score": 0.199,
+   "as_of": "2026-12-26T00:00:00+00:00",
+   "close": 185.6,
+   "score": 0.319,
    "trend": {
     "direction": "bearish",
-    "change_pct": -38.6,
-    "r2": 0.795,
-    "quality": 0.795,
+    "change_pct": -37.28,
+    "r2": 0.777,
+    "quality": 0.777,
     "ma_alignment": "below SMA200"
    },
    "support": [
     {
      "price": 177.03,
      "touches": 3,
-     "bars_since_touch": 7
+     "bars_since_touch": 8
     },
     {
      "price": 149.22,
      "touches": 1,
-     "bars_since_touch": 20
+     "bars_since_touch": 21
     }
    ],
    "resistance": [
     {
      "price": 194.9,
      "touches": 4,
-     "bars_since_touch": 40
+     "bars_since_touch": 41
     },
     {
      "price": 208.09,
      "touches": 3,
-     "bars_since_touch": 101
+     "bars_since_touch": 102
     },
     {
      "price": 221.76,
      "touches": 4,
-     "bars_since_touch": 28
+     "bars_since_touch": 29
     }
    ],
    "indicators": {
-    "rsi_14": 48.4,
-    "atr_pct": 6.04,
-    "sma_20": 183.05,
-    "sma_50": 200.3,
-    "sma_200": 234.41,
-    "dist_sma200_pct": -19.98,
+    "rsi_14": 46.9,
+    "atr_pct": 5.89,
+    "sma_20": 183.32,
+    "sma_50": 198.74,
+    "sma_200": 234.32,
+    "dist_sma200_pct": -20.79,
     "high_52w": 489.17,
     "low_52w": 149.22,
-    "volume_ratio_20": 0.51
+    "volume_ratio_20": 0.67
    },
    "patterns": [
     {
@@ -7893,11 +7774,11 @@
      "kind": "chart",
      "direction": "bullish",
      "strength": 0.8,
-     "bars_ago": 7,
+     "bars_ago": 8,
      "status": "confirmed",
      "levels": {
-      "neckline": 154.15,
-      "target": 205.95,
+      "neckline": 151.8,
+      "target": 203.61,
       "invalidation": 149.22
      },
      "note": "three troughs with the middle one most extreme; neckline broken"
@@ -7916,108 +7797,78 @@
      "name": "bullish_engulfing",
      "kind": "candlestick",
      "direction": "bullish",
-     "strength": 0.375,
-     "bars_ago": 1,
+     "strength": 0.25,
+     "bars_ago": 2,
      "status": "confirmed",
      "levels": {},
      "note": "bullish body engulfs the previous bearish body"
-    },
-    {
-     "name": "hanging_man",
-     "kind": "candlestick",
-     "direction": "bearish",
-     "strength": 0.2,
-     "bars_ago": 2,
-     "status": "confirmed",
-     "levels": {},
-     "note": "hammer shape after a rally: selling appeared intraday"
-    },
-    {
-     "name": "bearish_harami",
-     "kind": "candlestick",
-     "direction": "bearish",
-     "strength": 0.175,
-     "bars_ago": 2,
-     "status": "confirmed",
-     "levels": {},
-     "note": "small bearish body inside a large bullish one"
     }
    ]
   },
   "UNI-USD": {
    "symbol": "UNI-USD",
-   "as_of": "2026-12-25T00:00:00+00:00",
-   "close": 4.4688,
-   "score": -0.331,
+   "as_of": "2026-12-26T00:00:00+00:00",
+   "close": 4.5426,
+   "score": -0.31,
    "trend": {
     "direction": "bearish",
-    "change_pct": -49.06,
-    "r2": 0.776,
-    "quality": 0.776,
+    "change_pct": -47.79,
+    "r2": 0.747,
+    "quality": 0.747,
     "ma_alignment": "below SMA200"
    },
    "support": [
     {
      "price": 4.1745,
      "touches": 2,
-     "bars_since_touch": 34
+     "bars_since_touch": 35
     },
     {
      "price": 3.7155,
      "touches": 8,
-     "bars_since_touch": 9
+     "bars_since_touch": 10
     },
     {
      "price": 3.2572,
      "touches": 8,
-     "bars_since_touch": 21
+     "bars_since_touch": 22
     }
    ],
    "resistance": [
     {
      "price": 4.6005,
      "touches": 3,
-     "bars_since_touch": 5
+     "bars_since_touch": 6
     },
     {
      "price": 5.018,
      "touches": 1,
-     "bars_since_touch": 24
+     "bars_since_touch": 25
     },
     {
      "price": 5.3101,
      "touches": 1,
-     "bars_since_touch": 32
+     "bars_since_touch": 33
     }
    ],
    "indicators": {
-    "rsi_14": 52.7,
-    "atr_pct": 7.12,
-    "sma_20": 4.0801,
-    "sma_50": 4.7625,
-    "sma_200": 5.1808,
-    "dist_sma200_pct": -13.74,
+    "rsi_14": 54.6,
+    "atr_pct": 6.85,
+    "sma_20": 4.107,
+    "sma_50": 4.7158,
+    "sma_200": 5.1911,
+    "dist_sma200_pct": -12.49,
     "high_52w": 10.932,
     "low_52w": 2.316,
-    "volume_ratio_20": 0.57
+    "volume_ratio_20": 0.36
    },
    "patterns": [
-    {
-     "name": "doji",
-     "kind": "candlestick",
-     "direction": "neutral",
-     "strength": 0.3,
-     "bars_ago": 0,
-     "status": "confirmed",
-     "levels": {},
-     "note": "open ~ close: indecision"
-    },
     {
      "name": "death_cross",
      "kind": "indicator",
      "direction": "bearish",
-     "strength": 0.3,
-     "bars_ago": 6,
+     "strength": 0.267,
+     "bars_ago": 7,
      "status": "confirmed",
      "levels": {},
      "note": "SMA50 crossed below SMA200"
@@ -8026,105 +7877,81 @@
      "name": "doji",
      "kind": "candlestick",
      "direction": "neutral",
-     "strength": 0.15,
-     "bars_ago": 2,
+     "strength": 0.225,
+     "bars_ago": 1,
      "status": "confirmed",
      "levels": {},
      "note": "open ~ close: indecision"
-    },
-    {
-     "name": "inside_bar",
-     "kind": "candlestick",
-     "direction": "neutral",
-     "strength": 0.1,
-     "bars_ago": 2,
-     "status": "confirmed",
-     "levels": {},
-     "note": "range inside the previous bar: compression before a move"
     }
    ]
   },
   "AAVE-USD": {
    "symbol": "AAVE-USD",
-   "as_of": "2026-12-25T00:00:00+00:00",
-   "close": 95.66,
-   "score": -0.119,
+   "as_of": "2026-12-26T00:00:00+00:00",
+   "close": 94.96,
+   "score": -0.197,
    "trend": {
     "direction": "bearish",
-    "change_pct": -36.66,
-    "r2": 0.728,
-    "quality": 0.728,
+    "change_pct": -35.44,
+    "r2": 0.699,
+    "quality": 0.699,
     "ma_alignment": "below SMA200"
    },
    "support": [
     {
-     "price": 92.944,
-     "touches": 5,
-     "bars_since_touch": 15
+     "price": 89.308,
+     "touches": 6,
+     "bars_since_touch": 4
     },
     {
-     "price": 83.612,
-     "touches": 10,
-     "bars_since_touch": 9
+     "price": 82.116,
+     "touches": 7,
+     "bars_since_touch": 10
     },
     {
      "price": 70.64,
      "touches": 2,
-     "bars_since_touch": 20
+     "bars_since_touch": 21
     }
    ],
    "resistance": [
     {
-     "price": 101.0,
-     "touches": 7,
-     "bars_since_touch": 6
+     "price": 99.894,
+     "touches": 9,
+     "bars_since_touch": 7
     },
     {
      "price": 114.02,
      "touches": 2,
-     "bars_since_touch": 56
+     "bars_since_touch": 57
     },
     {
      "price": 120.63,
      "touches": 3,
-     "bars_since_touch": 50
+     "bars_since_touch": 51
     }
    ],
    "indicators": {
-    "rsi_14": 52.9,
-    "atr_pct": 6.72,
-    "sma_20": 90.649,
-    "sma_50": 98.663,
-    "sma_200": 111.34,
-    "dist_sma200_pct": -14.08,
+    "rsi_14": 51.7,
+    "atr_pct": 6.5,
+    "sma_20": 91.136,
+    "sma_50": 97.948,
+    "sma_200": 111.5,
+    "dist_sma200_pct": -14.84,
     "high_52w": 187.65,
     "low_52w": 57.82,
-    "volume_ratio_20": 0.63
+    "volume_ratio_20": 0.27
    },
    "patterns": [
     {
-     "name": "bullish_engulfing",
+     "name": "hanging_man",
      "kind": "candlestick",
-     "direction": "bullish",
-     "strength": 0.525,
-     "bars_ago": 1,
-     "status": "confirmed",
-     "levels": {},
-     "note": "bullish body engulfs the previous bearish body"
-    },
-    {
-     "name": "double_top",
-     "kind": "chart",
      "direction": "bearish",
      "strength": 0.4,
-     "bars_ago": 6,
-     "status": "forming",
-     "levels": {
-      "neckline": 83.04,
-      "target": 66.17,
-      "invalidation": 99.91
-     },
-     "note": "two peaks 9 bars apart; waiting for a close beyond the neckline"
+     "bars_ago": 0,
+     "status": "confirmed",
+     "levels": {},
+     "note": "hammer shape after a rally: selling appeared intraday"
     },
     {
      "name": "bollinger_squeeze",
@@ -8137,80 +7964,90 @@
      "note": "Bollinger bands at their narrowest in 6 months: a large move often follows"
     },
     {
-     "name": "doji",
+     "name": "bullish_engulfing",
      "kind": "candlestick",
-     "direction": "neutral",
-     "strength": 0.15,
+     "direction": "bullish",
+     "strength": 0.35,
      "bars_ago": 2,
      "status": "confirmed",
      "levels": {},
-     "note": "open ~ close: indecision"
-    },
-    {
-     "name": "inside_bar",
-     "kind": "candlestick",
-     "direction": "neutral",
-     "strength": 0.1,
-     "bars_ago": 2,
-     "status": "confirmed",
-     "levels": {},
-     "note": "range inside the previous bar: compression before a move"
+     "note": "bullish body engulfs the previous bearish body"
     }
    ]
   },
   "XLM-USD": {
    "symbol": "XLM-USD",
-   "as_of": "2026-12-25T00:00:00+00:00",
-   "close": 0.11872,
-   "score": -0.208,
+   "as_of": "2026-12-26T00:00:00+00:00",
+   "close": 0.11551,
+   "score": -0.253,
    "trend": {
     "direction": "bearish",
-    "change_pct": -33.39,
-    "r2": 0.843,
-    "quality": 0.843,
+    "change_pct": -32.6,
+    "r2": 0.833,
+    "quality": 0.833,
     "ma_alignment": "bearish stack (price < SMA20 < SMA50 < SMA200)"
    },
    "support": [
     {
-     "price": 0.11151,
-     "touches": 1,
-     "bars_since_touch": 9
+     "price": 0.11069,
+     "touches": 2,
+     "bars_since_touch": 4
     },
     {
      "price": 0.095832,
      "touches": 1,
-     "bars_since_touch": 21
+     "bars_since_touch": 22
     }
    ],
    "resistance": [
     {
      "price": 0.12,
      "touches": 1,
-     "bars_since_touch": 34
+     "bars_since_touch": 35
     },
     {
      "price": 0.12913,
      "touches": 2,
-     "bars_since_touch": 12
+     "bars_since_touch": 13
     },
     {
      "price": 0.1395,
      "touches": 1,
-     "bars_since_touch": 216
+     "bars_since_touch": 217
     }
    ],
    "indicators": {
-    "rsi_14": 47.2,
-    "atr_pct": 5.85,
-    "sma_20": 0.11888,
-    "sma_50": 0.12718,
-    "sma_200": 0.17139,
-    "dist_sma200_pct": -30.73,
+    "rsi_14": 44.0,
+    "atr_pct": 5.89,
+    "sma_20": 0.11866,
+    "sma_50": 0.12642,
+    "sma_200": 0.17101,
+    "dist_sma200_pct": -32.46,
     "high_52w": 0.29794,
     "low_52w": 0.095832,
-    "volume_ratio_20": 0.5
+    "volume_ratio_20": 0.46
    },
    "patterns": [
+    {
+     "name": "evening_star",
+     "kind": "candlestick",
+     "direction": "bearish",
+     "strength": 0.6,
+     "bars_ago": 0,
+     "status": "confirmed",
+     "levels": {},
+     "note": "large bullish bar, small pause, strong bearish bar"
+    },
+    {
+     "name": "bullish_rsi_divergence",
+     "kind": "indicator",
+     "direction": "bullish",
+     "strength": 0.5,
+     "bars_ago": 4,
+     "status": "confirmed",
+     "levels": {},
+     "note": "lower low in price, higher low in RSI: selling momentum fading"
+    },
     {
      "name": "bollinger_squeeze",
      "kind": "indicator",
@@ -8220,26 +8057,6 @@
      "status": "confirmed",
      "levels": {},
      "note": "Bollinger bands at their narrowest in 6 months: a large move often follows"
-    },
-    {
-     "name": "doji",
-     "kind": "candlestick",
-     "direction": "neutral",
-     "strength": 0.15,
-     "bars_ago": 2,
-     "status": "confirmed",
-     "levels": {},
-     "note": "open ~ close: indecision"
-    },
-    {
-     "name": "inside_bar",
-     "kind": "candlestick",
-     "direction": "neutral",
-     "strength": 0.1,
-     "bars_ago": 2,
-     "status": "confirmed",
-     "levels": {},
-     "note": "range inside the previous bar: compression before a move"
     }
    ]
   }
