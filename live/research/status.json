@@ -1,7 +1,9 @@
 {
- "started_at": "2026-12-27T07:25:05.588848+00:00",
+ "started_at": "2026-12-27T08:20:51.024882+00:00",
  "errors": {
-  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/"
+  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/",
+  "news:google:crypto_policy": "https://news.google.com/rss/search?q=SEC+crypto+OR+bitcoin+ETF+OR+stablecoin+regulation+when%3A2d&hl=en-US&gl=US&ceid=US:en: HTTP 429 for https://news.google.com/rss/search?q=SEC+crypto+OR+bitcoin+ETF",
+  "news:google:geopolitics": "https://news.google.com/rss/search?q=geopolitical+risk+markets+OR+election+markets+when%3A2d&hl=en-US&gl=US&ceid=US:en: HTTP 429 for https://news.google.com/rss/search?q=geopolitical+risk+markets+OR+e"
  },
  "llm": "local",
  "engines": [
@@ -15,14 +17,14 @@
   "researched_at": null
  },
  "news_engines": {
-  "local": 6
+  "local": 15
  },
  "news": {
-  "fetched": 1355,
-  "new": 3,
-  "stored": 8078,
-  "triaged": 3,
-  "deep_analyses": 3,
+  "fetched": 1260,
+  "new": 10,
+  "stored": 8058,
+  "triaged": 10,
+  "deep_analyses": 5,
   "untriaged_backlog": 0
  },
  "technicals": {
@@ -32,7 +34,7 @@
   "by_model": {},
   "cost_usd_estimate": 0.0
  },
- "duration_s": 59.0,
+ "duration_s": 57.4,
  "llm_usage_total": {
   "by_model": {},
   "cost_usd_estimate": 0.0
