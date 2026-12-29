@@ -13589,6 +13589,27 @@
     "24.78569120477284600000000000000000",
     "58.245798469011108286993122",
     "58.245798469011108286993122"
+   ],
+   [
+    "2026-12-29T00:18:34.390701+00:00",
+    "83.03148967378395428699312200000000",
+    "24.78569120477284600000000000000000",
+    "58.245798469011108286993122",
+    "58.245798469011108286993122"
+   ],
+   [
+    "2026-12-29T00:18:58.570661+00:00",
+    "83.03148967378395428699312200000000",
+    "24.78569120477284600000000000000000",
+    "58.245798469011108286993122",
+    "58.245798469011108286993122"
+   ],
+   [
+    "2026-12-29T00:18:58.578652+00:00",
+    "83.03148967378395428699312200000000",
+    "24.78569120477284600000000000000000",
+    "58.245798469011108286993122",
+    "58.245798469011108286993122"
    ]
   ],
   "total_fees": "0.48533978",
@@ -17849,14 +17870,14 @@
    "limit_price": null,
    "stop_price": "59.04",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-24T15:21:50.789190+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-29T00:18:34.899338+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-XLE-203"
@@ -18049,19 +18070,40 @@
    "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-XOM-212"
+  },
+  {
+   "id": "O00000213",
+   "symbol": "XLE",
+   "side": "sell",
+   "quantity": "0.117413071",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "59.34",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-29T00:18:34.899408+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 2.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-XLE-213"
   }
  ],
  "open_order_ids": [
   "O00000178",
-  "O00000203",
   "O00000204",
   "O00000208",
   "O00000209",
   "O00000210",
   "O00000211",
-  "O00000212"
+  "O00000212",
+  "O00000213"
  ],
- "order_id_counter": 213,
+ "order_id_counter": 214,
  "fill_id_counter": 85,
  "rng_exec": {
   "bit_generator": "PCG64",
@@ -18072,7 +18114,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-28T21:22:16.993363+00:00",
+ "last_sync": "2026-12-29T00:18:58.578652+00:00",
  "bankrupt": false,
  "path_checked": {
   "FXI": "2026-12-15T15:20:00+00:00",
