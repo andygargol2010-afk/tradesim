@@ -1,8 +1,7 @@
 {
- "started_at": "2026-12-30T15:20:50.536582+00:00",
+ "started_at": "2026-12-30T15:40:49.706671+00:00",
  "errors": {
-  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/",
-  "news:google:dollar": "https://news.google.com/rss/search?q=%22US+dollar%22+OR+%22dollar+index%22+currency+markets+when%3A2d&hl=en-US&gl=US&ceid=US:en: HTTP 429 for https://news.google.com/rss/search?q=%22US+dollar%22+OR+%2"
+  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/"
  },
  "llm": "local",
  "engines": [
@@ -16,13 +15,13 @@
   "researched_at": null
  },
  "news_engines": {
-  "local": 156
+  "local": 69
  },
  "news": {
-  "fetched": 1852,
-  "new": 131,
-  "stored": 7284,
-  "triaged": 131,
+  "fetched": 1895,
+  "new": 44,
+  "stored": 7276,
+  "triaged": 44,
   "deep_analyses": 25,
   "untriaged_backlog": 0
  },
@@ -33,7 +32,7 @@
   "by_model": {},
   "cost_usd_estimate": 0.0
  },
- "duration_s": 51.2,
+ "duration_s": 54.8,
  "llm_usage_total": {
   "by_model": {},
   "cost_usd_estimate": 0.0
