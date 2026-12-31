@@ -40,7 +40,7 @@
  },
  "portfolio": {
   "initial_cash": "100",
-  "cash": "26.91566307000770000000000000000000",
+  "cash": "38.29559913993770000000000000000000",
   "margin": {
    "max_leverage": "1",
    "maintenance_margin": "0.25",
@@ -124,7 +124,7 @@
     "opened_at": "2026-12-31T15:41:49.720431+00:00",
     "realized_pnl": "-0.04217890047999999999999999999999951",
     "fees_paid": "0.00110251",
-    "mark_price": "172.56500244140625",
+    "mark_price": "172.3800048828125",
     "entry_order_id": "O00001106"
    },
    {
@@ -190,7 +190,7 @@
     "opened_at": "2026-12-30T15:42:08.691125+00:00",
     "realized_pnl": "-1.004577916730000000000000000000001",
     "fees_paid": "0.00090786",
-    "mark_price": "719.9550170898438",
+    "mark_price": "718.489990234375",
     "entry_order_id": "O00001075"
    },
    {
@@ -355,7 +355,7 @@
     "opened_at": "2026-12-31T15:41:47.384538+00:00",
     "realized_pnl": "-0.14924857305",
     "fees_paid": "0.00031883",
-    "mark_price": "436.95001220703125",
+    "mark_price": "435.2300109863281",
     "entry_order_id": "O00001107"
    },
    {
@@ -366,7 +366,7 @@
     "opened_at": "2026-12-31T15:41:57.563252+00:00",
     "realized_pnl": "-0.18292651755",
     "fees_paid": "0.00019231",
-    "mark_price": "110.44000244140625",
+    "mark_price": "110.4000015258789",
     "entry_order_id": "O00001105"
    },
    {
@@ -399,19 +399,19 @@
     "opened_at": "2026-12-31T15:41:59.551114+00:00",
     "realized_pnl": "-0.0047155903600000000000000000000000",
     "fees_paid": "0.00040412",
-    "mark_price": "627.7349853515625",
+    "mark_price": "626.6500244140625",
     "entry_order_id": "O00001104"
    },
    {
     "symbol": "DIS",
-    "quantity": "0.029777183",
-    "avg_price": "131.9486045133157340883519898142914",
+    "quantity": "0",
+    "avg_price": "0",
     "open_fees": "0",
-    "opened_at": "2026-12-03T17:29:32.536683+00:00",
-    "realized_pnl": "0.2021694282776285507281953691142934",
-    "fees_paid": "0.00024261",
+    "opened_at": null,
+    "realized_pnl": "0.2248416410200000000000000000000024",
+    "fees_paid": "0.00035741",
     "mark_price": "132.8800048828125",
-    "entry_order_id": "O00000558"
+    "entry_order_id": null
    },
    {
     "symbol": "HD",
@@ -437,14 +437,14 @@
    },
    {
     "symbol": "MA",
-    "quantity": "0.011162328",
-    "avg_price": "668.1183203176525120682400710404828",
+    "quantity": "0",
+    "avg_price": "0",
     "open_fees": "0",
-    "opened_at": "2026-12-17T15:41:54.463236+00:00",
-    "realized_pnl": "0.1208559911047015297296540556971704",
-    "fees_paid": "0.00028477",
+    "opened_at": null,
+    "realized_pnl": "0.09162944091000000000000000000000011",
+    "fees_paid": "0.00049314",
     "mark_price": "667.4149780273438",
-    "entry_order_id": "O00000775"
+    "entry_order_id": null
    },
    {
     "symbol": "LOW",
@@ -454,7 +454,7 @@
     "opened_at": "2026-12-18T15:42:28.723459+00:00",
     "realized_pnl": "-0.3426096501916790780708181195687098",
     "fees_paid": "0.00032096",
-    "mark_price": "211.93499755859375",
+    "mark_price": "212.4949951171875",
     "entry_order_id": "O00000808"
    },
    {
@@ -465,7 +465,7 @@
     "opened_at": "2026-12-17T15:41:58.343962+00:00",
     "realized_pnl": "0.07529748275892416401385340964430318",
     "fees_paid": "0.00011485",
-    "mark_price": "286.6300964355469",
+    "mark_price": "287.1199951171875",
     "entry_order_id": "O00000768"
    },
    {
@@ -476,7 +476,7 @@
     "opened_at": "2026-12-17T15:41:57.756110+00:00",
     "realized_pnl": "0.1029841483604754612894139361920692",
     "fees_paid": "0.00019549",
-    "mark_price": "1048.3800048828125",
+    "mark_price": "1047.510009765625",
     "entry_order_id": "O00000771"
    },
    {
@@ -498,7 +498,7 @@
     "opened_at": "2026-12-31T15:41:59.007909+00:00",
     "realized_pnl": "0.3146936468600000000000000000000006",
     "fees_paid": "0.00031175",
-    "mark_price": "341.57000732421875",
+    "mark_price": "341.32000732421875",
     "entry_order_id": "O00001111"
    },
    {
@@ -520,7 +520,7 @@
     "opened_at": "2026-12-30T15:41:51.542736+00:00",
     "realized_pnl": "0",
     "fees_paid": "0",
-    "mark_price": "95.38499999999999",
+    "mark_price": "95.10499999999999",
     "entry_order_id": "O00001077"
    }
   ],
@@ -3744,6 +3744,34 @@
     "slippage_cost": "0.00088036",
     "realized_pnl": "0",
     "timestamp": "2026-12-31T15:41:59.007909+00:00"
+   },
+   {
+    "id": "F00000231",
+    "order_id": "O00001101",
+    "symbol": "MA",
+    "side": "sell",
+    "quantity": "0.011162328",
+    "price": "665.5",
+    "notional": "7.42852928",
+    "fee": "0.00020837",
+    "liquidity": "taker",
+    "slippage_cost": "0.00055812",
+    "realized_pnl": "-0.029226550195",
+    "timestamp": "2026-12-31T16:00:00+00:00"
+   },
+   {
+    "id": "F00000232",
+    "order_id": "O00001114",
+    "symbol": "DIS",
+    "side": "sell",
+    "quantity": "0.029777183",
+    "price": "132.71",
+    "notional": "3.95172996",
+    "fee": "0.0001148",
+    "liquidity": "taker",
+    "slippage_cost": "0.00029777",
+    "realized_pnl": "0.022672212742",
+    "timestamp": "2026-12-31T15:50:00+00:00"
    }
   ],
   "closed_trades": [
@@ -5225,7 +5253,7 @@
     "exit_price": "279.64",
     "pnl": "0.20591842168",
     "fees": "0.00024522",
-    "return_pct": 0.024426298721472426,
+    "return_pct": 0.02442629872147244,
     "opened_at": "2026-12-17T15:42:00.393631+00:00",
     "closed_at": "2026-12-31T15:40:00+00:00",
     "entry_order_id": "O00000773",
@@ -5239,7 +5267,7 @@
     "exit_price": "211.89",
     "pnl": "-0.06172215143",
     "fees": "0.00006255",
-    "return_pct": -0.027432741818082147,
+    "return_pct": -0.027432741817862448,
     "opened_at": "2026-12-18T15:42:28.723459+00:00",
     "closed_at": "2026-12-31T15:41:55.375484+00:00",
     "entry_order_id": "O00000808",
@@ -5253,7 +5281,7 @@
     "exit_price": "286.61",
     "pnl": "0.075182632759",
     "fees": "0.00011485",
-    "return_pct": 0.01893016870213071,
+    "return_pct": 0.018930168702149815,
     "opened_at": "2026-12-17T15:41:58.343962+00:00",
     "closed_at": "2026-12-31T15:41:51.272855+00:00",
     "entry_order_id": "O00000768",
@@ -5267,11 +5295,39 @@
     "exit_price": "1048.31",
     "pnl": "0.02161257024",
     "fees": "0.00008548",
-    "return_pct": 0.0071195860398312215,
+    "return_pct": 0.007119586039674599,
     "opened_at": "2026-12-17T15:41:57.756110+00:00",
     "closed_at": "2026-12-31T15:41:50.751485+00:00",
     "entry_order_id": "O00000771",
     "exit_order_id": "O00001095"
+   },
+   {
+    "symbol": "MA",
+    "direction": "long",
+    "quantity": "0.011162328",
+    "entry_price": "668.118320317653",
+    "exit_price": "665.5",
+    "pnl": "-0.029434920195",
+    "fees": "0.00020837",
+    "return_pct": -0.0039468870862919515,
+    "opened_at": "2026-12-17T15:41:54.463236+00:00",
+    "closed_at": "2026-12-31T16:00:00+00:00",
+    "entry_order_id": "O00000775",
+    "exit_order_id": "O00001101"
+   },
+   {
+    "symbol": "DIS",
+    "direction": "long",
+    "quantity": "0.029777183",
+    "entry_price": "131.948604513316",
+    "exit_price": "132.71",
+    "pnl": "0.022557412742",
+    "fees": "0.0001148",
+    "return_pct": 0.0057411761844127825,
+    "opened_at": "2026-12-03T17:29:32.536683+00:00",
+    "closed_at": "2026-12-31T15:50:00+00:00",
+    "entry_order_id": "O00000558",
+    "exit_order_id": "O00001114"
    }
   ],
   "equity_curve": [
@@ -17258,10 +17314,17 @@
     "26.91566307000770000000000000000000",
     "65.70934142781569328167595",
     "65.70934142781569328167595"
+   ],
+   [
+    "2026-12-31T16:21:49.896390+00:00",
+    "92.54421462763295167848990000000000",
+    "38.29559913993770000000000000000000",
+    "54.24861548769525167848990",
+    "54.24861548769525167848990"
    ]
   ],
-  "total_fees": "0.12128563",
-  "total_slippage": "0.29024340",
+  "total_fees": "0.12160880",
+  "total_slippage": "0.29109929",
   "total_financing": "0E-47",
   "peak_equity": "101.6251715784182113458884300000000",
   "max_drawdown": "0.1061898148480182148245114288272215"
@@ -40376,13 +40439,13 @@
    "limit_price": null,
    "stop_price": "665.55",
    "time_in_force": "gtc",
-   "status": "new",
-   "filled_quantity": "0",
-   "avg_fill_price": "0",
-   "fees_paid": "0",
-   "triggered": false,
+   "status": "filled",
+   "filled_quantity": "0.011162328",
+   "avg_fill_price": "665.5",
+   "fees_paid": "0.00020837",
+   "triggered": true,
    "created_at": "2026-12-31T15:42:29.542408+00:00",
-   "updated_at": null,
+   "updated_at": "2026-12-31T16:00:00+00:00",
    "reject_reason": null,
    "tag": "stop-loss: Puntuaci\u00f3n +0.36: t\u00e9cnico +0.16, noticias +0.58 (7 relevantes), tendencia alcista. Titular: \u00abWhat Is Putting Mastercard ",
    "reduce_only": true,
@@ -40397,14 +40460,14 @@
    "limit_price": "710.66",
    "stop_price": null,
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-31T15:42:29.542452+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-31T16:21:49.899554+00:00",
+   "reject_reason": "OCO: stop-loss: Puntuaci\u00f3n +0.36: t\u00e9cnico +0.16, noticias +0.58 (7 relevantes), tendencia alcista. Titular: \u00abWhat Is Putting Mastercard  filled",
    "tag": "take-profit: Puntuaci\u00f3n +0.36: t\u00e9cnico +0.16, noticias +0.58 (7 relevantes), tendencia alcista. Titular: \u00abWhat Is Putting Mastercard ",
    "reduce_only": true,
    "oco_group": "exits-MA-1101"
@@ -40649,13 +40712,13 @@
    "limit_price": null,
    "stop_price": "132.72",
    "time_in_force": "gtc",
-   "status": "new",
-   "filled_quantity": "0",
-   "avg_fill_price": "0",
-   "fees_paid": "0",
-   "triggered": false,
+   "status": "filled",
+   "filled_quantity": "0.029777183",
+   "avg_fill_price": "132.71",
+   "fees_paid": "0.0001148",
+   "triggered": true,
    "created_at": "2026-12-31T15:42:29.544315+00:00",
-   "updated_at": null,
+   "updated_at": "2026-12-31T15:50:00+00:00",
    "reject_reason": null,
    "tag": "stop-loss: ampliar: Puntuaci\u00f3n +0.19: t\u00e9cnico -0.02, noticias +0.18 (19 relevantes), tendencia alcista. Titular: \u00abKevin McCallister\u2019s Grocery Trip in \u2018Home Alone\u2019 Adjusted for Inflation: $19.83 Becomes\u2026\u00bb",
    "reduce_only": true,
@@ -40670,14 +40733,14 @@
    "limit_price": "142.5",
    "stop_price": null,
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-31T15:42:29.544365+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-31T16:21:49.903591+00:00",
+   "reject_reason": "OCO: stop-loss: ampliar: Puntuaci\u00f3n +0.19: t\u00e9cnico -0.02, noticias +0.18 (19 relevantes), tendencia alcista. Titular: \u00abKevin McCallister\u2019s Grocery Trip in \u2018Home Alone\u2019 Adjusted for Inflation: $19.83 Becomes\u2026\u00bb filled",
    "tag": "take-profit: ampliar: Puntuaci\u00f3n +0.19: t\u00e9cnico -0.02, noticias +0.18 (19 relevantes), tendencia alcista. Titular: \u00abKevin McCallister\u2019s Grocery Trip in \u2018Home Alone\u2019 Adjusted for Inflation: $19.83 Becomes\u2026\u00bb",
    "reduce_only": true,
    "oco_group": "exits-DIS-1114"
@@ -40980,14 +41043,10 @@
  "open_order_ids": [
   "O00001098",
   "O00001099",
-  "O00001101",
-  "O00001102",
   "O00001108",
   "O00001109",
   "O00001112",
   "O00001113",
-  "O00001114",
-  "O00001115",
   "O00001116",
   "O00001117",
   "O00001118",
@@ -41004,7 +41063,7 @@
   "O00001129"
  ],
  "order_id_counter": 1130,
- "fill_id_counter": 231,
+ "fill_id_counter": 233,
  "rng_exec": {
   "bit_generator": "PCG64",
   "state": {
@@ -41014,7 +41073,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-31T15:42:29.543500+00:00",
+ "last_sync": "2026-12-31T16:21:49.896390+00:00",
  "bankrupt": false,
  "path_checked": {
   "ABBV": "2026-11-18T21:00:00+00:00",
@@ -41023,13 +41082,13 @@
   "AAPL": "2026-11-02T18:20:00+00:00",
   "USO": "2026-11-02T15:20:00+00:00",
   "CRM": "2026-10-29T14:20:00+00:00",
-  "PG": "2026-12-31T15:20:00+00:00",
+  "PG": "2026-12-31T16:20:00+00:00",
   "PFE": "2026-11-05T20:20:00+00:00",
   "QCOM": "2026-10-30T15:20:00+00:00",
   "LLY": "2026-12-18T15:20:00+00:00",
   "IBM": "2026-12-31T15:40:00+00:00",
   "TXN": "2026-11-19T21:00:00+00:00",
-  "TMO": "2026-12-31T15:40:00+00:00",
+  "TMO": "2026-12-31T16:20:00+00:00",
   "PLTR": "2026-11-16T21:00:00+00:00",
   "COP": "2026-11-04T15:20:00+00:00",
   "DE": "2026-11-16T21:00:00+00:00",
@@ -41044,21 +41103,21 @@
   "BCH-USD": "2026-11-10T15:20:00+00:00",
   "TSLA": "2026-12-07T15:20:00+00:00",
   "META": "2026-11-12T15:20:00+00:00",
-  "V": "2026-12-31T15:20:00+00:00",
-  "ABT": "2026-11-17T21:00:00+00:00",
+  "V": "2026-12-31T16:20:00+00:00",
+  "ABT": "2026-12-31T16:20:00+00:00",
   "XLU": "2026-12-07T16:20:00+00:00",
   "LIN": "2026-12-08T16:55:00+00:00",
-  "LMT": "2026-12-21T15:40:00+00:00",
-  "DIS": "2026-12-31T15:40:00+00:00",
+  "LMT": "2026-12-31T16:20:00+00:00",
+  "DIS": "2026-12-31T16:20:00+00:00",
   "HD": "2026-12-31T15:20:00+00:00",
   "SBUX": "2026-12-09T17:00:00+00:00",
-  "MA": "2026-12-31T15:40:00+00:00",
-  "LOW": "2026-12-31T15:40:00+00:00",
-  "MCD": "2026-12-31T15:40:00+00:00",
-  "COST": "2026-12-31T15:40:00+00:00",
+  "MA": "2026-12-31T16:20:00+00:00",
+  "LOW": "2026-12-31T16:20:00+00:00",
+  "MCD": "2026-12-31T16:20:00+00:00",
+  "COST": "2026-12-31T16:20:00+00:00",
   "TLT": "2026-12-29T15:20:00+00:00",
-  "GE": "2026-12-31T15:20:00+00:00",
+  "GE": "2026-12-31T16:20:00+00:00",
   "CSCO": "2026-12-30T15:40:00+00:00",
-  "VNQ": "2026-12-31T15:40:00+00:00"
+  "VNQ": "2026-12-31T16:20:00+00:00"
  }
 }
