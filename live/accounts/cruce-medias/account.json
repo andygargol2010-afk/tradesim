@@ -16219,6 +16219,13 @@
     "11.72492986646000000000000000000000",
     "85.589894672044344774288378",
     "85.589894672044344774288378"
+   ],
+   [
+    "2026-12-31T00:22:05.023567+00:00",
+    "97.31482453850434477428837800000000",
+    "11.72492986646000000000000000000000",
+    "85.589894672044344774288378",
+    "85.589894672044344774288378"
    ]
   ],
   "total_fees": "0.01878193",
@@ -57397,14 +57404,14 @@
    "limit_price": null,
    "stop_price": "88.96",
    "time_in_force": "gtc",
-   "status": "new",
+   "status": "cancelled",
    "filled_quantity": "0",
    "avg_fill_price": "0",
    "fees_paid": "0",
    "triggered": false,
    "created_at": "2026-12-30T15:42:22.569141+00:00",
-   "updated_at": null,
-   "reject_reason": null,
+   "updated_at": "2026-12-31T00:22:07.417035+00:00",
+   "reject_reason": "exits replaced",
    "tag": "stop-loss: 4.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-IEF-1961"
@@ -57744,6 +57751,27 @@
    "tag": "stop-loss: 4.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-COST-1977"
+  },
+  {
+   "id": "O00001978",
+   "symbol": "IEF",
+   "side": "sell",
+   "quantity": "0.09437628",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "89.08",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2026-12-31T00:22:07.417139+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 4.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-IEF-1978"
   }
  ],
  "open_order_ids": [
@@ -57767,16 +57795,16 @@
   "O00001958",
   "O00001959",
   "O00001960",
-  "O00001961",
   "O00001963",
   "O00001964",
   "O00001965",
   "O00001966",
   "O00001967",
   "O00001976",
-  "O00001977"
+  "O00001977",
+  "O00001978"
  ],
- "order_id_counter": 1978,
+ "order_id_counter": 1979,
  "fill_id_counter": 177,
  "rng_exec": {
   "bit_generator": "PCG64",
@@ -57787,7 +57815,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2026-12-30T23:49:23.734128+00:00",
+ "last_sync": "2026-12-31T00:22:05.023567+00:00",
  "bankrupt": false,
  "path_checked": {
   "AAPL": "2026-12-21T15:40:00+00:00",
