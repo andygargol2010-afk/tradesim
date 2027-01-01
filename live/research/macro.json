@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T03:20:42.912236+00:00",
+ "generated_at": "2027-01-01T04:20:58.223381+00:00",
  "indicators": {
   "fed_funds": {
    "id": "fed_funds",
@@ -30,15 +30,15 @@
   "ust_10y": {
    "id": "ust_10y",
    "name": "Bono EE. UU. 10 a\u00f1os",
-   "value": 5.07,
-   "previous": 5.04,
-   "change": 0.03,
-   "as_of": "2026-12-29",
+   "value": 5.06,
+   "previous": 5.07,
+   "change": -0.01,
+   "as_of": "2026-12-30",
    "unit": "%",
    "source": "fred",
    "series": "DGS10",
    "trend": "up",
-   "fetched_at": "2026-12-31T15:20:46.896502+00:00"
+   "fetched_at": "2027-01-01T04:20:58.223381+00:00"
   },
   "curve_10y_2y": {
    "id": "curve_10y_2y",
@@ -90,7 +90,7 @@
    "source": "fred",
    "series": "CPIAUCSL",
    "trend": "up",
-   "fetched_at": "2026-12-31T15:20:46.896502+00:00"
+   "fetched_at": "2027-01-01T04:20:58.223381+00:00"
   },
   "core_cpi_yoy": {
    "id": "core_cpi_yoy",
@@ -221,7 +221,7 @@
    "series": "^VIX",
    "change_1m_pct": -8.15,
    "trend": "up",
-   "fetched_at": "2027-01-01T03:20:42.912236+00:00"
+   "fetched_at": "2027-01-01T04:20:58.223381+00:00"
   },
   "ust_10y_live": {
    "id": "ust_10y_live",
@@ -235,7 +235,7 @@
    "series": "^TNX",
    "change_1m_pct": 2.89,
    "trend": "up",
-   "fetched_at": "2027-01-01T03:20:42.912236+00:00"
+   "fetched_at": "2027-01-01T04:20:58.223381+00:00"
   },
   "ust_3m_live": {
    "id": "ust_3m_live",
@@ -249,21 +249,21 @@
    "series": "^IRX",
    "change_1m_pct": 2.38,
    "trend": "down",
-   "fetched_at": "2027-01-01T03:20:42.912236+00:00"
+   "fetched_at": "2027-01-01T04:20:58.223381+00:00"
   },
   "dxy": {
    "id": "dxy",
    "name": "\u00cdndice d\u00f3lar (DXY)",
-   "value": 107.447,
+   "value": 107.44,
    "previous": 107.0,
-   "change": 0.447,
+   "change": 0.44,
    "as_of": "2026-12-31",
    "unit": "",
    "source": "yahoo",
    "series": "DX-Y.NYB",
    "change_1m_pct": 2.6,
    "trend": "up",
-   "fetched_at": "2027-01-01T03:20:42.912236+00:00"
+   "fetched_at": "2027-01-01T04:20:58.223381+00:00"
   },
   "wti": {
    "id": "wti",
@@ -277,7 +277,7 @@
    "series": "CL=F",
    "change_1m_pct": -6.68,
    "trend": "up",
-   "fetched_at": "2027-01-01T03:20:42.912236+00:00"
+   "fetched_at": "2027-01-01T04:20:58.223381+00:00"
   },
   "gold": {
    "id": "gold",
@@ -291,7 +291,7 @@
    "series": "GC=F",
    "change_1m_pct": -1.07,
    "trend": "down",
-   "fetched_at": "2027-01-01T03:20:42.912236+00:00"
+   "fetched_at": "2027-01-01T04:20:58.223381+00:00"
   },
   "copper": {
    "id": "copper",
@@ -305,7 +305,7 @@
    "series": "HG=F",
    "change_1m_pct": 9.48,
    "trend": "up",
-   "fetched_at": "2027-01-01T03:20:42.912236+00:00"
+   "fetched_at": "2027-01-01T04:20:58.223381+00:00"
   }
  },
  "errors": {}
