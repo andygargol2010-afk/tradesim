@@ -40,7 +40,7 @@
  },
  "portfolio": {
   "initial_cash": "100",
-  "cash": "10.92978560346000000000000000000000",
+  "cash": "9.115397115900000000000000000000000",
   "margin": {
    "max_leverage": "1",
    "maintenance_margin": "0.25",
@@ -841,6 +841,17 @@
     "fees_paid": "0",
     "mark_price": "386.8500061035156",
     "entry_order_id": "O00001702"
+   },
+   {
+    "symbol": "LTC-USD",
+    "quantity": "0.04538502",
+    "avg_price": "39.878",
+    "open_fees": "0.00452466",
+    "opened_at": "2027-01-01T15:41:51.617000+00:00",
+    "realized_pnl": "0",
+    "fees_paid": "0.00452466",
+    "mark_price": "39.8705",
+    "entry_order_id": "O00002025"
    }
   ],
   "fills": [
@@ -3363,6 +3374,20 @@
     "slippage_cost": "0.00018558",
     "realized_pnl": "0",
     "timestamp": "2026-12-31T15:41:39.518399+00:00"
+   },
+   {
+    "id": "F00000181",
+    "order_id": "O00002025",
+    "symbol": "LTC-USD",
+    "side": "buy",
+    "quantity": "0.04538502",
+    "price": "39.878",
+    "notional": "1.80986383",
+    "fee": "0.00452466",
+    "liquidity": "taker",
+    "slippage_cost": "-0.00013616",
+    "realized_pnl": "0",
+    "timestamp": "2027-01-01T15:41:51.617000+00:00"
    }
   ],
   "closed_trades": [
@@ -16632,10 +16657,31 @@
     "10.92978560346000000000000000000000",
     "85.478660701605262337404706",
     "85.478660701605262337404706"
+   ],
+   [
+    "2027-01-01T15:41:57.652009+00:00",
+    "96.40844630506526233740470600000000",
+    "10.92978560346000000000000000000000",
+    "85.478660701605262337404706",
+    "85.478660701605262337404706"
+   ],
+   [
+    "2027-01-01T15:42:00.526160+00:00",
+    "96.40844630506526233740470600000000",
+    "10.92978560346000000000000000000000",
+    "85.478660701605262337404706",
+    "85.478660701605262337404706"
+   ],
+   [
+    "2027-01-01T15:42:01.954003+00:00",
+    "96.40358125741526233740470600000000",
+    "9.115397115900000000000000000000000",
+    "87.288184141515262337404706",
+    "87.288184141515262337404706"
    ]
   ],
-  "total_fees": "0.01886808",
-  "total_slippage": "0.11458576",
+  "total_fees": "0.02339274",
+  "total_slippage": "0.11444960",
   "total_financing": "0E-46",
   "peak_equity": "100.7972100503547799794802880000000",
   "max_drawdown": "0.05438959575053973015280339453337764"
@@ -59144,6 +59190,48 @@
    "tag": "stop-loss: 4.5 ATR, din\u00e1mico, autom\u00e1tico",
    "reduce_only": true,
    "oco_group": "exits-AVGO-2024"
+  },
+  {
+   "id": "O00002025",
+   "symbol": "LTC-USD",
+   "side": "buy",
+   "quantity": "0.04538502",
+   "order_type": "market",
+   "limit_price": null,
+   "stop_price": null,
+   "time_in_force": "gtc",
+   "status": "filled",
+   "filled_quantity": "0.04538502",
+   "avg_fill_price": "39.878",
+   "fees_paid": "0.00452466",
+   "triggered": false,
+   "created_at": "2027-01-01T15:42:01.953773+00:00",
+   "updated_at": "2027-01-01T15:41:51.617000+00:00",
+   "reject_reason": null,
+   "tag": "rebalance (solo cripto)",
+   "reduce_only": false,
+   "oco_group": null
+  },
+  {
+   "id": "O00002026",
+   "symbol": "LTC-USD",
+   "side": "sell",
+   "quantity": "0.04538502",
+   "order_type": "stop",
+   "limit_price": null,
+   "stop_price": "31.3444",
+   "time_in_force": "gtc",
+   "status": "new",
+   "filled_quantity": "0",
+   "avg_fill_price": "0",
+   "fees_paid": "0",
+   "triggered": false,
+   "created_at": "2027-01-01T15:42:03.360143+00:00",
+   "updated_at": null,
+   "reject_reason": null,
+   "tag": "stop-loss: 4.5 ATR, din\u00e1mico, autom\u00e1tico",
+   "reduce_only": true,
+   "oco_group": "exits-LTC-USD-2026"
   }
  ],
  "open_order_ids": [
@@ -59173,10 +59261,11 @@
   "O00002021",
   "O00002022",
   "O00002023",
-  "O00002024"
+  "O00002024",
+  "O00002026"
  ],
- "order_id_counter": 2025,
- "fill_id_counter": 181,
+ "order_id_counter": 2027,
+ "fill_id_counter": 182,
  "rng_exec": {
   "bit_generator": "PCG64",
   "state": {
@@ -59186,7 +59275,7 @@
   "has_uint32": 0,
   "uinteger": 0
  },
- "last_sync": "2027-01-01T15:22:04.195526+00:00",
+ "last_sync": "2027-01-01T15:42:01.954003+00:00",
  "bankrupt": false,
  "path_checked": {
   "AAPL": "2026-12-21T15:40:00+00:00",
