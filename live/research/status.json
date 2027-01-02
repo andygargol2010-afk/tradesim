@@ -1,7 +1,8 @@
 {
- "started_at": "2027-01-02T03:20:39.764977+00:00",
+ "started_at": "2027-01-02T04:20:39.046638+00:00",
  "errors": {
-  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/"
+  "news:coindesk": "https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429 for https://www.coindesk.com/arc/outboundfeeds/rss/",
+  "news:google:jobs": "https://news.google.com/rss/search?q=%22jobs+report%22+OR+payrolls+OR+unemployment+rate+OR+%22jobless+claims%22+when%3A2d&hl=en-US&gl=US&ceid=US:en: HTTP 429 for https://news.google.com/rss/search?q=%"
  },
  "llm": "local",
  "engines": [
@@ -11,17 +12,17 @@
   "indicators": 23
  },
  "calendar": {
-  "events": 71,
+  "events": 72,
   "researched_at": null
  },
  "news_engines": {
-  "local": 51
+  "local": 45
  },
  "news": {
-  "fetched": 1777,
-  "new": 26,
-  "stored": 7498,
-  "triaged": 26,
+  "fetched": 1704,
+  "new": 20,
+  "stored": 7504,
+  "triaged": 20,
   "deep_analyses": 25,
   "untriaged_backlog": 0
  },
@@ -32,7 +33,7 @@
   "by_model": {},
   "cost_usd_estimate": 0.0
  },
- "duration_s": 59.2,
+ "duration_s": 70.1,
  "llm_usage_total": {
   "by_model": {},
   "cost_usd_estimate": 0.0
